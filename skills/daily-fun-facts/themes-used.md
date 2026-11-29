@@ -64,3 +64,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-11-25 · US Shopping Malls, from Biggest to Tiniest · 2026-11-25-01-top-10-us-shopping-malls-from-biggest-to-tiniest
 - 2026-11-26 · Weirdest Hotel Breakfasts · 2026-11-26-01-top-10-weirdest-hotel-breakfasts
 - 2026-11-27 · Famous, Fun and Weird Candy Shops Around the World · 2026-11-27-01-top-10-famous-fun-and-weird-candy-shops-around-the-world
+- 2026-11-28 · Building Costs of Big American Malls and Landmarks · 2026-11-28-01-top-10-building-costs-of-big-american-malls-and-landmarks
