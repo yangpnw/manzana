@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 세상에서 가장 긴 것들</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 세상에서 가장 긴 것들</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 1일</span></p>
+<hr />
+<h2>1. 🌎 팬아메리칸 하이웨이는 알래스카에서 아르헨티나까지 이어져요</h2>
+<p><img alt="페루의 길고 곧은 팬아메리칸 하이웨이, 파나마의 고속도로 다리, 그리고 티에라델푸에고의 도로 끝 표지판" src="../images/01.jpg" />
+팬아메리칸 하이웨이는 여러 도로가 사슬처럼 이어진 길인데, 길이가 약 <strong>30,000km(19,000마일)</strong> 예요. 알래스카 꼭대기의 프루도베이에서 아르헨티나 맨 아래 끝의 우수아이아까지 이어지죠. 지구를 4분의 3 바퀴쯤 도는 거리예요.</p>
+<p>가는 길에 14개 나라를 지나요. 그런데 문제가 하나 있어요. 처음부터 끝까지 차로 달릴 수는 없거든요. 파나마와 콜롬비아 사이에 길이 없는 빽빽한 열대우림, 다리엔 갭이 있어요. 106km(66마일)를 가로지르는 도로가 하나도 없어서, 운전자들은 보통 차를 화물선에 실어 돌아가요.</p>
+<p>그래도 도전하는 사람들은 있어요. 2018년, 영국의 자전거 선수 딘 스토트는 아메리카 대륙을 끝에서 끝까지 22,500km(14,000마일) 달렸는데, 100일이 채 안 걸렸어요.</p>
+<p>두 대륙을 가로지르는 자동차 여행인데, 퍼즐 한 조각이 빠져 있다고 생각하면 돼요.</p>
+<hr />
+<h2>2. 🇨🇳 역사상 가장 긴 국수는 3km가 넘었어요</h2>
+<p><img alt="손으로 반죽을 늘여 면을 뽑는 요리사, 주방에서 국수를 만드는 두 요리사, 그리고 장수면 한 접시" src="../images/02.jpg" />
+2017년 10월, 중국 허난성 난양의 한 식품 회사가 국수 한 가닥을 <strong>3,084m(10,119피트)</strong> 길이로 만들었어요. 재료는 밀가루, 물, 소금뿐이었어요. 쭉 펴서 늘어놓으면 축구장 30개쯤을 지나가요.</p>
+<p>일본에서 세운 원래 기록 548.7m를 훌쩍 넘어섰어요. 기네스 세계 기록은 공식 심판을 보내서 길이를 쟀어요.</p>
+<p>중국에서 긴 국수에는 의미가 있어요. 생일에는 오래 살라는 뜻으로 '장수면'을 먹는데, 전통적으로 요리사는 면을 자르면 안 되고 한 가닥을 통째로 먹어야 해요. 손으로 뽑는 국수(라몐)는 반죽을 늘이고 접고를 계속 반복해서 만드는데, 한 번 접을 때마다 면 가닥이 더 가늘어지고 더 많아져요.</p>
+<p>다시 말해, 후루룩 먹을 수 있는 생일 소원을 세계 기록 길이로 늘인 거예요.</p>
+<hr />
+<h2>3. 🇺🇸 켄터키의 매머드 동굴에는 686km나 되는 통로가 있어요</h2>
+<p><img alt="매머드 동굴의 옛 입구 위로 떨어지는 물줄기, 거대한 동굴 통로를 걷는 관광객들, 그리고 '얼어붙은 나이아가라'라는 거대한 바위" src="../images/03.jpg" />
+미국 켄터키주의 언덕 아래에는 지구에서 알려진 가장 긴 동굴 시스템이 있어요. 탐험가들이 지도로 그린 통로만 <strong>686km(426마일)</strong> 가 넘는데, 보스턴에서 워싱턴 D.C.까지 차로 가는 거리쯤 돼요.</p>
+<p>2등인 멕시코의 수중 동굴보다 1.5배 넘게 길어요. 게다가 계속 길어지고 있어요. 탐험가들이 해마다 몇 킬로미터씩 새로 찾아내고 연결하거든요.</p>
+<p>이렇게 생겨났어요. 약 3억 3천만 년 전, 켄터키는 옛날 바다 밑에 있었고, 그 바다가 두꺼운 석회암(물에 아주 천천히 녹는 돌) 층을 남겼어요. 물이 석회암 속에 굴을 뚫었고, 그 위를 덮은 단단한 사암 '뚜껑' 덕분에 동굴 전체가 무너지지 않았어요.</p>
+<p>한마디로, 빗방울이 파 놓은 숨겨진 고속도로망이에요.</p>
+<hr />
+<h2>4. 🇨🇭 고트하르트 베이스 터널은 알프스 아래로 57km 이어져요</h2>
+<p><img alt="고트하르트 베이스 터널을 달려오는 빨간 기차, 기관사 자리에서 본 모습, 그리고 불이 켜진 긴 터널" src="../images/04.jpg" />
+스위스의 고트하르트 베이스 터널은 세계에서 가장 긴 철도 터널이에요. <strong>57.09km(35.5마일)</strong> 의 철로가 알프스를 곧장 뚫고 지나가요.</p>
+<p>기차가 산을 오르락내리락 넘는 대신, 평평하게 산 밑으로 지나가요. 가장 깊은 곳에서는 머리 위에 2,450m(8,040피트) 두께의 바위가 있는데, 엠파이어 스테이트 빌딩 여섯 개를 쌓은 것보다 높아요.</p>
+<p>1999년부터 2016년까지 지었고, 약 120억 달러가 들었어요. 스위스 사람들이 1992년 투표로 이 계획을 찬성했고, 그 덕분에 취리히에서 밀라노까지 가는 시간이 한 시간쯤 줄었어요.</p>
+<p>산맥 한가운데를 뚫어 만든 지름길이라고 생각하면 돼요.</p>
+<hr />
+<h2>5. 🇷🇺 시베리아 횡단 철도는 시간대 8개를 지나요</h2>
+<p><img alt="파랗고 빨간 로시야호 열차, 러시아 역에 선 긴 여객 열차, 그리고 열차의 모스크바–블라디보스토크 표지판" src="../images/05.jpg" />
+시베리아 횡단 철도는 모스크바에서 러시아 태평양 바닷가의 블라디보스토크까지 이어져요. 길이가 <strong>9,289km(5,772마일)</strong> 로, 세계에서 가장 긴 철도 노선이에요.</p>
+<p>끝까지 가는 데 8일이 걸리고 시간대를 8개나 지나요. 그래서 여행하는 동안 거의 매일 시계를 다시 맞춰야 해요.</p>
+<p>짓는 데도 오래 걸렸어요. 1891년에 공사를 시작했고, 시베리아를 가로지르는 전체 노선은 1916년에야 완성됐어요.</p>
+<p>뉴욕에서 로스앤젤레스까지 기차로 갔다가, 다시 거의 다 돌아오는 셈이에요.</p>
+<hr />
+<h2>6. 🇨🇳 중국의 만리장성은 지구를 반 바퀴 넘게 감을 수 있어요</h2>
+<p><img alt="푸른 언덕 위로 구불구불 이어진 만리장성, 무톈위의 성벽 망루, 그리고 바위 능선을 타고 오르는 성벽" src="../images/06.jpg" />
+만리장성은 벽 하나가 아니라 여러 벽이에요. 처음 쌓은 벽은 기원전 7세기에 세워졌고, 그 뒤로 왕조가 바뀔 때마다 벽을 잇고 늘려서 북쪽에서 오는 침략을 막았어요.</p>
+<p>모든 구간을 다 더하면 약 <strong>21,196km(13,171마일)</strong> 예요. 지구 둘레의 절반이 넘는 길이예요.</p>
+<p>가장 유명한 구간은 명나라(1368–1644년)가 쌓았는데, 다진 흙 대신 벽돌과 돌을 썼어요. 1567년부터 1570년까지만 해도 베이징 근처의 한 구간에 망루를 1,200개나 세웠어요.</p>
+<p>한마디로, 나라 전체가 왕조에서 왕조로 이어 가며 쌓은 국경 울타리예요.</p>
+<hr />
+<h2>7. 🇪🇬 나일강은 세계에서 가장 긴 강이지만, 가장 큰 강은 아니에요</h2>
+<p><img alt="아스완의 나일강에 떠 있는 펠루카라는 돛단배들, 카이로 타워 앞의 펠루카, 그리고 아스완의 모래 언덕 근처의 배들" src="../images/07.jpg" />
+나일강은 아프리카 북동부를 따라 북쪽으로 흐르다가 이집트에서 지중해로 빠져나가요. 가장 먼 물줄기는 르완다 숲속의 작은 개울인데, 거기서부터 <strong>7,088km(4,404마일)</strong> 를 흘러요.</p>
+<p>하지만 길다고 큰 건 아니에요. 나일강이 실어 나르는 물은 아마존강의 1% 정도밖에 안 돼요.</p>
+<p>물 대부분은 에티오피아와 우간다처럼 멀리 상류 지역에 내린 비에서 와요. 그다음 강은 수단과 이집트의 사막을 지나는데, 거기서 농부들이 밭에 물을 대려고 강물을 끌어다 써요.</p>
+<p>아주 긴 정원용 호스 옆에, 아마존이라는 소방 호스가 있는 셈이에요.</p>
+<hr />
+<h2>8. 🇨🇭 스위스의 한 산에는 계단이 11,674개 있어요</h2>
+<p><img alt="툰 호수 위로 솟은 니젠산, 다리 위를 지나는 빨간 니젠 푸니쿨라, 그리고 산 아래의 푸니쿨라 역" src="../images/08.jpg" />
+스위스의 니젠 푸니쿨라(케이블로 차량을 가파른 비탈 위로 끌어 올리는 철도) 옆에는 관리용 계단이 있어요. 기네스는 이 계단을 세계에서 가장 긴 계단으로 기록했어요. 무려 <strong>11,674계단</strong>이에요.</p>
+<p>이 계단으로 1,669m(5,476피트)를 올라가는데, 엠파이어 스테이트 빌딩 네 개보다 높아요. 옆의 철도는 가장 가파른 곳의 경사가 68%나 돼요.</p>
+<p>이 계단은 평소에는 직원만 다닐 수 있어요. 하지만 일 년에 한 번, '니젠라우프'라는 경주 때는 일반 사람들도 뛰어 올라갈 수 있어요.</p>
+<p>다시 말해, 산만 한 크기의 계단 오르기 운동 기계예요.</p>
+<hr />
+<h2>9. 🇳🇿 뉴질랜드의 한 언덕은 이름이 85글자예요</h2>
+<p><img alt="언덕 아래의 긴 표지판, 표지판에 적힌 긴 이름을 가까이서 본 모습, 그리고 말을 탄 사람이 있는 옛 표지판" src="../images/09.jpg" />
+뉴질랜드 북섬의 포랑가하우 근처에는 Taumata­whakatangihanga­koauau­o­tamatea­turi­pukaka­piki­maunga­horo­nuku­pokai­whenua­ki­tana­tahu라는 언덕이 있어요. 무려 <strong>85글자</strong>로, 세계에서 가장 긴 지명일 수도 있어요.</p>
+<p>이 이름은 마오리어(뉴질랜드에 처음 살던 사람들의 말)인데, 이야기 하나가 통째로 들어 있어요. 대략 이런 뜻이에요. "무릎이 큰 사람, 미끄러지는 사람, 산을 오르는 사람, 여기저기 떠돌며 땅을 삼키는 사람 타마테아가 사랑하는 이에게 피리를 불어 준 언덕 꼭대기."</p>
+<p>대부분은 그냥 '타우마타'라고 불러요.</p>
+<p>이름이 아니라, 표지판에 쓴 문장 한 줄이에요.</p>
+<hr />
+<h2>10. 🇮🇩 그물무늬비단뱀은 세계에서 가장 긴 뱀이에요</h2>
+<p><img alt="낙엽 속에 똬리를 튼 그물무늬비단뱀, 노란 머리와 그물 무늬를 가까이서 본 모습, 그리고 밤에 길을 건너는 비단뱀" src="../images/10.jpg" />
+그물무늬비단뱀은 남아시아와 동남아시아에 살고, 지구에서 가장 긴 뱀이에요. 이름은 몸에 있는 그물 같은 무늬에서 왔어요.</p>
+<p>인도네시아 동칼리만탄의 한 야생 비단뱀은 길이가 <strong>6.95m(22피트 10인치)</strong> 였는데, 기린의 키보다 길어요. 이 뱀은 말레이곰 한 마리를 통째로 삼킨 뒤에 잡혔어요. 사람이 기른 뱀 중 가장 긴 것은 캔자스시티의 '메두사'인데, 2011년에 7.67m(25피트 2인치)였어요.</p>
+<p>독은 없어요. 대신 먹잇감을 칭칭 감아 조이고, 헤엄을 아주 잘 쳐서 육지에서 멀리 떨어진 바다에서 발견된 적도 있어요.</p>
+<p>거실보다 긴 뱀이 배 속에 곰을 넣고 있는 모습을 상상해 보세요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>시베리아 횡단 철도는 한때 중간이 끊겨 있었어요. 세계에서 가장 깊은 호수, 바이칼호 때문이었어요. 1905년 호숫가를 따라 철도가 완성되기 전까지, 기차는 통째로 '바이칼호'라는 쇄빙 열차 페리를 타고 호수를 건넜어요. 이 배는 영국에서 만든 뒤 상자 7,000개에 나눠 담아 시베리아까지 옮겼어요. 몹시 추웠던 1903~04년 겨울에는 얼음이 너무 두꺼워 쇄빙선도 깨지 못하자, 일꾼들이 얼어붙은 호수 위에 그대로 철로를 깔고 동물들에게 화물칸을 끌게 했어요. 지금도 추운 나라에서는 겨울마다 얼음 위에 길을 만드는데, 이 '얼음 도로'만으로도 멋진 한 호를 만들 수 있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:14-Pan-American_Highway_(Peru)-nX-7.jpg">14-Pan-American Highway (Peru)-nX-7.jpg</a> by PsamatheM, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#1: <a href="https://www.flickr.com/photos/35626429@N08/3304050711">Pan american highway panama (flickr)</a> by wirralwater, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:00_1901_Panamericana_(Pan_Amerika_Highway).jpg">00 1901 Panamericana (Pan Amerika Highway).jpg</a> by W. Bulach, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:202403_Hand-Pulling_Noodles_of_Yafan,_Jinhua.jpg">202403 Hand-Pulling Noodles of Yafan, Jinhua.jpg</a> by MNXANL, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Making_of_chinese_noodles_5166105.jpg">Making of chinese noodles 5166105.jpg</a> by Ermell, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://www.flickr.com/photos/10559879@N00/3265773583">Longevity Noodles (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#3: <a href="https://www.flickr.com/photos/47445767@N05/47387665521">Historic Entrance (Mammoth Cave, Kentucky, USA) 40 (flickr)</a> by James St. John, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Mammoth_cave,_Kentucky,_US,_tourists_inside.jpg">Mammoth cave, Kentucky, US, tourists inside.jpg</a> by Jud McCranie, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Travertine_flowstone_(Frozen_Niagara,_Mammoth_Cave,_Kentucky,_USA)_2_(38230671124).jpg">Travertine flowstone (Frozen Niagara, Mammoth Cave, Kentucky, USA) 2 (38230671124).jpg</a> by James St. John, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/70981241@N00/29223270723">SBB - Gotthard Base Tunnel GBT (flickr)</a> by Kecko, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/70981241@N00/30346410681">SBB - Gotthard Base Tunnel (flickr)</a> by Kecko, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:20141120_gotthard-basistunnel02-wikipedia-hannes-ortlieb.jpg">20141120 gotthard-basistunnel02-wikipedia-hannes-ortlieb.jpg</a> by Hannes Ortlieb (Diskussion), <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Trans-Siberian_train._Moscow-Vladivostok.jpg">Trans-Siberian train. Moscow-Vladivostok.jpg</a> by Marc Heiden - User: (WT-shared) Gorilla Jones at wts wikivoyage, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#5: <a href="https://www.flickr.com/photos/26781577@N07/11407612926">Train 2 The Rossiya Trans-Siberian Railway (flickr)</a> by Clay Gilliland, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Transsiberian_(4376046083).jpg">Transsiberian (4376046083).jpg</a> by fdecomite, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/51252776@N04/8082531678">Great Wall of China, Mutianyu (flickr)</a> by capelle79, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG">Great Wall of China July 2006.JPG</a> by Velatrix, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:The_Mutianyu_section_of_the_Great_Wall_of_China.jpg">The Mutianyu section of the Great Wall of China.jpg</a> by Lloyd Tudor, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Nile_River,_Felucca_boats,_Aswan,_Egypt.jpg">Nile River, Felucca boats, Aswan, Egypt.jpg</a> by Vyacheslav Argenberg, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/59367690@N00/4437155185">Cairo, Egypt (flickr)</a> by neiljs, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/79721788@N00/8611293835">Feluccas on the Nile (flickr)</a> by D-Stanley, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Niesen_mountain_and_lake_Thun_from_Gunten,_Switzerland.jpg">Niesen mountain and lake Thun from Gunten, Switzerland.jpg</a> by jokin.lacalle, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:$Niesenbahn_(1_A_W).jpg">$Niesenbahn (1 A W).jpg</a> by Joachim Lutz, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:M%C3%BClenen_Niesenbahn_02.JPG">Mülenen Niesenbahn 02.JPG</a> by Paebi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Longest_place_name_sign_and_hill,_P%C5%8Drangahau,_October_2026.jpg">Longest place name sign and hill, Pōrangahau, October 2026.jpg</a> by Jakob (TheLoyalOrder), <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Taumatawhakatangi%C2%ADhangakoauauotamatea%C2%ADturipukakapikimaunga%C2%ADhoronukupokaiwhen%C2%ADuakitanatahu_sign.jpg">Taumatawhakatangi­hangakoauauotamatea­turipukakapikimaunga­horonukupokaiwhen­uakitanatahu sign.jpg</a> by Mattgrosso at English Wikipedia, Public domain</li><li>#9: <a href="https://www.flickr.com/photos/35759981@N08/15248158076">Taumatawhakatangihangakoauauatamateapokaiwhenuakitanatahu sign as it was in 1948 (flickr)</a> by Archives New Zealand, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.inaturalist.org/photos/123838348">Malayopython reticulatus · Perak, Malaysia</a> by no rights reserved, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Malayopython_reticulatus,_Reticulated_python_-_Kaeng_Krachan_District,_Phetchaburi_Province_(47924282891).jpg">Malayopython reticulatus, Reticulated python - Kaeng Krachan District, Phetchaburi Province (47924282891).jpg</a> by Rushenb, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://www.inaturalist.org/photos/350803843">Malayopython reticulatus · Na Chom Thian, Sattahip District, Chon Buri, Thailand</a> by (c) Noah Kirkland, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li></ol></details>
+</main>
+</body>
+</html>
