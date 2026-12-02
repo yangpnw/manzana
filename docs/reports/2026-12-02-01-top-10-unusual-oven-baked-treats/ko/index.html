@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 신기한 오븐 간식</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 신기한 오븐 간식</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 2일</span></p>
+<hr />
+<h2>1. 🇺🇸 초콜릿 칩 쿠키는 매사추세츠의 한 여관에서 탄생했어요</h2>
+<p><img alt="초콜릿 칩 쿠키 한 접시, 가스레인지 위에 놓인 갓 구운 쿠키 두 판, 그리고 도마 위 다진 초콜릿 옆의 쿠키들" src="../images/01.jpg" />
+1930년대에 루스 웨이크필드는 매사추세츠주 휘트먼에서 톨 하우스 인이라는 호텔 겸 식당을 운영했어요. 그녀는 네슬레 초콜릿 바를 얼음송곳으로 깨서, 흑설탕으로 만든 쿠키 반죽에 섞었어요.</p>
+<p>이 레시피는 1938년에 나온 그녀의 요리책에 '톨 하우스 초콜릿 크런치 쿠키'라는 이름으로 처음 실렸어요. 1939년 2월쯤에는 보스턴 신문들이 벌써 이 쿠키를 '<strong>초콜릿 칩 쿠키</strong>'라고 부르고 있었어요.</p>
+<p>견과류가 떨어져서, 또는 초콜릿이 녹을 줄 알고 넣었다는 이야기가 유명해요. 하지만 요즘 음식 작가들은 그 말을 잘 믿지 않아요. 그녀는 대학에서 식품 화학을 공부했고, 부엌도 아주 꼼꼼하게 관리했거든요.</p>
+<p>같은 과학에서 나온 오븐 꿀팁도 하나 있어요. 흑설탕은 수분을 빨아들여서 쿠키를 쫀득하게 만들고, 백설탕은 바삭하게 만들어요. 그래서 대부분의 레시피에 두 가지가 다 들어가요.</p>
+<p>한마디로, 미국인이 제일 좋아하는 쿠키는 우연한 실수가 아니라 잘 계획된 실험이었어요.</p>
+<hr />
+<h2>2. 🇺🇸 베이크드 알래스카는 아이스크림을 품은 채 뜨거운 오븐에 들어가요</h2>
+<p><img alt="접시 위에 노릇하게 구운 머랭을 덮은 베이크드 알래스카, 안에 든 아이스크림이 보이는 조각, 그리고 높게 소용돌이친 머랭 돔" src="../images/02.jpg" />
+베이크드 알래스카는 스펀지케이크 위에 아이스크림을 올리고, 그 위를 두꺼운 머랭(설탕을 넣고 거품 낸 달걀흰자)으로 덮은 디저트예요. 냉동실에서 꺼내 아주 뜨거운 오븐에 넣는데, 머랭이 노릇해질 만큼만 굽고 아이스크림이 녹기 전에 꺼내요.</p>
+<p>비밀은 달걀흰자에 있어요. 달걀흰자는 <strong>열을 잘 전달하지 못해서</strong>, 머랭이 담요처럼 막아 줘요. 겉은 구워지는데 속은 꽁꽁 언 채로 남는 거죠.</p>
+<p>1867년 파리 만국 박람회에서 한 호텔 주방장이 이것을 '과학 디저트'로 만들었어요. 과학자 벤저민 톰프슨이 달걀흰자에 대해 알아낸 사실을 이용한 거예요. 톰프슨은 바이에른에 살았는데, 주방장은 바이에른이 노르웨이에 있는 줄 알고 이름을 '노르웨이 오믈렛'이라고 지었어요.</p>
+<p>'베이크드 알래스카'라는 이름은 1876년 뉴욕의 델모니코스라는 식당에서 지었다고 해요. 미국이 러시아에게서 알래스카를 산 것을 기념하려고요.</p>
+<p>머랭을 아이스크림이 입은 빵빵한 패딩 점퍼라고 생각해 보세요.</p>
+<hr />
+<h2>3. 🇫🇷 수플레는 오븐에서 부풀었다가 몇 분 만에 꺼져요</h2>
+<p><img alt="하얀 그릇 위로 높이 부풀어 오른 수플레, 초콜릿 바 옆의 초콜릿 수플레, 그리고 하얀 소스를 얹은 초콜릿 수플레" src="../images/03.jpg" />
+'수플레'는 '불다' 또는 '부풀다'라는 뜻의 프랑스어 souffler에서 왔어요. 프랑스에서 온 오븐 달걀 요리인데, 달게도 짜게도 만들 수 있고, 1700년대 초에 처음 기록됐어요.</p>
+<p>수플레는 두 부분으로 되어 있어요. 맛을 낸 바탕(초콜릿, 치즈, 과일)이 맛을 담당하고, 부드럽게 거품 낸 달걀흰자가 부풀어 오르는 힘을 담당해요.</p>
+<p>오븐에서 막 나오면 높고 폭신하지만, 보통 <strong>5~10분</strong> 안에 꺼져요. 그래서 수플레는 나오자마자 서둘러 식탁으로 가져가요.</p>
+<p>어떤 요리사들은 그릇에 버터를 바르고 설탕이나 간 치즈를 뿌려요. 그러면 수플레가 그릇 벽을 타고 더 잘 올라간다고 믿거든요.</p>
+<p>다시 말해, 카운트다운 타이머가 달린 디저트예요.</p>
+<hr />
+<h2>4. 🇺🇸 팝오버는 너무 부풀어서 머핀 틀 위로 넘쳐요</h2>
+<p><img alt="컵 위로 높이 부풀어 오른 팝오버, 노릇한 팝오버 한 판, 그리고 접시 위의 팝오버 하나" src="../images/04.jpg" />
+팝오버는 묽은 달걀 반죽으로 만드는 아주 가벼운 미국식 빵이에요. 영국의 요크셔푸딩과 많이 닮았어요. 보통 머핀 틀, 그러니까 머핀 구울 때 쓰는 그 틀이나, 옆면이 곧은 전용 틀에 구워요.</p>
+<p>이름에 무슨 일이 일어나는지 다 나와 있어요. 오븐 안에서 반죽이 부풀어 올라 틀 위로 '팝' 하고 넘쳐요(pop over). 가장 오래된 기록은 1850년이고, 처음 인쇄된 레시피는 1876년에 나왔어요.</p>
+<p>영국 사촌은 키 크는 일에 아주 진지해요. 2008년에 영국 왕립화학회는 <strong>높이가 4인치(10cm)가 안 되는 요크셔푸딩</strong>은 진짜로 쳐줄 수 없다고 했어요.</p>
+<p>팝오버는 아침에 과일과 잼을 곁들여 달게 먹을 수도 있고, 오후 티타임에 짭짤하게 먹을 수도 있어요.</p>
+<p>컵에서 기어 나오려는 머핀이에요.</p>
+<hr />
+<h2>5. 🇧🇷 브라질 치즈빵은 밀이 없어서 쫀득해요</h2>
+<p><img alt="버터 옆의 치즈빵 하나, 커피잔 옆에 쌓인 치즈빵, 그리고 작은 치즈빵 한 판" src="../images/05.jpg" />
+pão de queijo(포르투갈어로 '치즈빵')는 미나스제라이스주에서 온 작은 치즈 공 모양의 빵이에요. 브라질 사람들이 정말 좋아하는 아침 식사이자 간식이에요.</p>
+<p>1700년쯤 광산 때문에 브라질 남동부로 사람들이 엄청 몰려들었는데, 그곳에는 밀이 없었어요. 그래서 요리사들은 카사바 전분(카사바라는 식물의 뿌리에서 얻은 가루)으로 빵을 만들었어요. 그 지역의 투피니킹족이 알려 준 재료였어요. 치즈는 1800년대 후반에 더해졌어요.</p>
+<p>비밀은 바로 이 전분이에요. 이스트가 들어가지 않아요. 반죽 속 작은 공기 방울들이 오븐에서 커지고, 쫀쫀한 전분이 그 공기를 붙잡아 둬요. 그래서 <strong>겉은 바삭하고 속은 쫀득해요</strong>. 글루텐도 전혀 없어요. 하나의 지름은 약 3~5cm(1.2~2인치)로, 골프공만 해요.</p>
+<p>찹쌀떡처럼 쭉 늘어나는 치즈 공이라고 생각하면 돼요.</p>
+<hr />
+<h2>6. 🇩🇪 프레첼의 갈색 껍질은 굽기 전 목욕 덕분이에요</h2>
+<p><img alt="소금을 뿌린 소프트 프레첼, 종이 위의 소프트 프레첼 두 개, 그리고 나무 걸이에 걸린 프레첼들" src="../images/06.jpg" />
+전통 프레첼은 오븐에 들어가기 전에 잿물(양잿물)이나 세탁용 소다를 탄 물에 담가요. 잿물은 아주 강한 화학 물질이라서, 이 일은 어른이 해야 해요. 이렇게 담그면 반죽 겉면이 달라져요.</p>
+<p>오븐에 들어가면 담갔던 겉면이 진하게 갈색으로 변해요. 빵을 구울 때 노릇해지는 것과 같은 종류의 변화예요. 프레첼 특유의 <strong>진한 갈색의 반짝이는 껍질</strong>과 특별한 맛이 여기서 나와요. 독일 제빵사들은 같은 목욕물로 '잿물 롤빵'은 물론 잿물 크루아상까지 만들어요.</p>
+<p>그럼 매듭 모양은 어디서 왔을까요? 가장 유명한 이야기로는, 610년쯤 이탈리아의 한 수도사가 반죽 가닥을 교차시켜 기도하며 팔짱 낀 모양을 만들고, 학생들에게 작은 상으로 나눠 줬대요.</p>
+<p>한마디로, 오븐에 들어가기 전에 잠깐 목욕하는 빵이에요.</p>
+<hr />
+<h2>7. 🇯🇵 일본식 치즈케이크는 수플레처럼 흔들흔들해요</h2>
+<p><img alt="로고가 찍힌 둥근 일본식 치즈케이크, 접시 위의 집에서 만든 일본식 치즈케이크, 그리고 폭신한 속살을 가까이 찍은 모습" src="../images/07.jpg" />
+일본 요리사 구즈노 도모타로는 1960년대에 베를린 여행에서 독일식 치즈케이크(käsekuchen)를 맛본 뒤 이 치즈케이크를 만들었어요.</p>
+<p>비법은 이거예요. 달걀흰자와 노른자를 따로 거품 내서, 반죽에 공기가 가득 차게 해요. 수플레처럼요. 그리고 중탕(오븐 안에서 뜨거운 물을 담은 팬에 넣고 굽기)으로 구워서 천천히, 부드럽게 익혀요.</p>
+<p>오븐에서 막 나오면 <strong>흔들흔들하고 폭신해요</strong>. 차갑게 식히면 시폰 케이크처럼 탱글탱글해져요. 서양식 치즈케이크보다 치즈와 설탕도 적게 들어가요.</p>
+<p>치즈케이크와 구름을 섞은 거예요.</p>
+<hr />
+<h2>8. 🇺🇸 엔젤 푸드 케이크는 거꾸로 매달려서 식어요</h2>
+<p><img alt="높고 노릇한 엔젤 푸드 케이크, 베리로 뒤덮인 엔젤 푸드 케이크, 그리고 가운데 구멍이 난 하얀 엔젤 푸드 케이크" src="../images/08.jpg" />
+엔젤 푸드 케이크는 달걀흰자, 설탕, 밀가루만 무게로 3:3:1 비율로 넣어 만드는 미국식 스펀지케이크예요. 버터도, 노른자도, 베이킹파우더도 없어요. 부풀어 오르는 힘은 전부 거품 낸 달걀흰자에서 나와요.</p>
+<p>기름을 바르지 않은 튜브 틀(가운데에 굴뚝이 있는 틀)에 구워요. 그래야 반죽이 미끄러지지 않고 틀 옆면을 붙잡을 수 있거든요. 다 구우면 케이크를 <strong>몇 시간 동안 거꾸로 매달아</strong> 식혀요. 많은 틀에는 이걸 위해 위쪽에 작은 다리까지 달려 있어요.</p>
+<p>왜 거꾸로일까요? 매달아 두면 공기 방울이 모양을 지켜서, 케이크가 꺼지지 않고 높고 가볍게 남아요.</p>
+<p>박쥐처럼 거꾸로 매달려 쉬는 케이크예요.</p>
+<hr />
+<h2>9. 🇭🇰 홍콩의 파인애플 번에는 파인애플이 없어요</h2>
+<p><img alt="접시 위의 파인애플 번 세 개, 두꺼운 버터를 끼운 파인애플 번, 그리고 홍콩 카페의 파인애플 번" src="../images/09.jpg" />
+파인애플 번(菠蘿包, bo lo baau)은 홍콩 사람들이 사랑하는 달콤한 빵이에요. 이름과 달리, 전통 파인애플 번에는 파인애플이 하나도 안 들어가요.</p>
+<p>이름은 윗부분에서 왔어요. 설탕 쿠키 반죽 같은 반죽으로 만든, 바삭하고 달콤한 껍질이에요. 오븐에서 노릇하게 구워지면서 격자 모양으로 갈라지는데, 그게 꼭 파인애플 껍질처럼 보여요.</p>
+<p>홍콩 카페에서는 오븐에서 막 꺼낸 빵에 <strong>두꺼운 버터 한 덩이</strong>를 끼워 달라고 할 수 있어요. 이걸 菠蘿油(bo lo yau)라고 불러요. 2014년에 홍콩은 파인애플 번을 문화유산 목록에 올렸어요.</p>
+<p>쿠키를 모자로 쓴 빵이에요.</p>
+<hr />
+<h2>10. 🇵🇹 포르투갈 에그타르트는 남은 달걀노른자에서 시작됐어요</h2>
+<p><img alt="에그타르트가 가득 놓인 쟁반, 윗면이 그을린 에그타르트 하나, 그리고 갓 구운 에그타르트들이 줄지어 있는 모습" src="../images/10.jpg" />
+파스테이스 드 나타(pastéis de nata)는 포르투갈의 작은 커스터드 타르트예요. 리스본 벨렝에 있는 제로니무스 수도원에서 왔는데, 1700년대 이전에 수도사들이 처음 만들었어요.</p>
+<p>왜 수도사였을까요? 수녀원과 수도원에서는 수도사와 수녀가 입는 옷에 풀을 먹이느라 달걀흰자를 아주 많이 썼어요. 그러니 노른자가 잔뜩 남았고, 그걸로 케이크와 과자를 만들었어요.</p>
+<p>1834년에 수도원이 문을 닫자, 레시피는 근처 설탕 공장에 팔렸어요. 공장 주인들은 1837년에 빵집을 열었어요. 지금도 그 후손들이 가게를 운영하고, 원래 레시피는 비밀의 방에 보관돼 있어요. 가게에서는 <strong>하루에 2만 개가 넘는 타르트</strong>가 팔려요.</p>
+<p>다시 말해, 빨래하는 날 남은 재료가 유명한 과자가 된 거예요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>브라질 치즈빵은 깜짝 놀랄 여행을 했어요. 일본으로 일하러 간 브라질 사람들이 이 빵을 가져갔는데, 일본에서는 보통 카사바 대신 쌀가루로 만들고, 찹쌀떡과 비교하곤 해요. 그 뒤 이 빵에서 영감을 받아 도넛 체인 미스터 도넛이 폰데링을 만들었고, 덕분에 '모찌 도넛'이 인기를 끌게 됐어요. 국경을 넘으면서 모습이 바뀐 음식들도 따로 한 장으로 만들면 정말 재미있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/70757891@N00/7133349441">Browned butter chocolate chip cookies (flickr)</a> by grongar, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_fresh_from_the_oven,_July_2024.jpg">Chocolate chip cookies fresh from the oven, July 2024.jpg</a> by Infrogmation, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg">Chocolate chip cookies on cutting board.jpg</a> by Mshuang2, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Baked_Alaska.jpg">Baked Alaska.jpg</a> by Zheng Zhou, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Bombe_Alaska_slice,_Shashlik_Restaurant,_Singapore.jpg">Bombe Alaska slice, Shashlik Restaurant, Singapore.jpg</a> by Sgconlaw, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://www.flickr.com/photos/92269745@N00/14201080545">Baked Alaska (flickr)</a> by ralph and jenny, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Chocolate_souffle_at_Troquet.jpg">Chocolate souffle at Troquet.jpg</a> by Dale Cruse, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://www.flickr.com/photos/21607251@N05/7724229664">Chocolate Souffle (flickr)</a> by Carwyn Lloyd Jones - Dylunio Creadigol, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Chocolate_Souffl%C3%A9.jpg">Chocolate Soufflé.jpg</a> by ZhengZhou, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Popovers_(5479082587).jpg">Popovers (5479082587).jpg</a> by Karen and Brad Emerson, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Vegan_Popovers_Baking_(3914678046).jpg">Vegan Popovers Baking (3914678046).jpg</a> by Vegan Feast Catering, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Popover_at_the_Oak_Grill_(38094411676).jpg">Popover at the Oak Grill (38094411676).jpg</a> by August Schwerdfeger from Minneapolis, United States, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_queijo_2.jpg">Pão de queijo 2.jpg</a> by Melsj, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pao_de_queijo_brasil.jpg">Pao de queijo brasil.jpg</a> by Acfariac, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_queijo_feito_em_casa_01.jpg">Pão de queijo feito em casa 01.jpg</a> by Martin Thurnherr, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://www.flickr.com/photos/98627683@N00/7720927610">Homemade soft pretzel (plain) (flickr)</a> by bochalla, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/14771153@N04/5093610478">Philadelphia Soft Pretzels (flickr)</a> by slgckgc, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Pretzel-Prague.JPG">Pretzel-Prague.JPG</a> by Tamorlan, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Souffl%C3%A9-style_cheesecake_001.jpg">Soufflé-style cheesecake 001.jpg</a> by Ocdp, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Japanese_cheesecake_1.jpg">Japanese cheesecake 1.jpg</a> by Valereee, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/76526847@N00/2045633745">Japanese Cheesecake (flickr)</a> by JavaSquid, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/57873306@N00/4877968590">Angel Food Cake (flickr)</a> by Kim Siever, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Angel_food_cake_-_Birthday_cake_(cropped).jpg">Angel food cake - Birthday cake (cropped).jpg</a> by Helena Jacoba (original file) ; cropped by Off-shell, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Angel_food_cake_texture.jpg">Angel food cake texture.jpg</a> by boviate from Buffalo, NY, USA, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg">Pineapple buns.jpg</a> by Party Lin, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/97247234@N00/3476645160">菠蘿油 (Pineapple Bun) (flickr)</a> by Dennis Wong, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Pineapple_bun.jpg">Pineapple bun.jpg</a> by Dennis Wong from Hong Kong, Hong Kong, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Pastel_de_nata_(18616473070).jpg">Pastel de nata (18616473070).jpg</a> by fw42 from Germany, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/63311602@N08/14980134664">Pastel de Nata-puff pastry, custard, love and secrets (flickr)</a> by loustejskal.com, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg">Pastel de nata septembre 2015.jpg</a> by Photo Claude TRUONG-NGOC, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li></ol></details>
+</main>
+</body>
+</html>
