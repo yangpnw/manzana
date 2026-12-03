@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 희한하고 웃긴 자판기들</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 희한하고 웃긴 자판기들</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 3일</span></p>
+<hr />
+<h2>1. 🇯🇵 일본에는 23명당 자판기가 한 대씩 있어요</h2>
+<p><img alt="밤에 도쿄 거리에서 불을 밝힌 음료 자판기 세 대, 병에 든 국물 육수를 파는 자판기, 그리고 캔맥주가 가득한 자판기" src="../images/01.jpg" />
+일본에는 자판기가 <strong>550만 대 넘게</strong> 있어요. 23명당 한 대꼴로, 사람 수에 비해 자판기가 가장 많은 나라예요. 전국의 모든 반마다 자판기가 한 대씩 있다고 상상해 보세요.</p>
+<p>그리고 음료수만 파는 게 아니에요. 일본 자판기는 화장지부터 따끈한 식사까지 팔고, 스마트폰, 유심 카드, 심지어 옷도 팔아요.</p>
+<p>안에 뭐가 들었는지는 자판기가 어디 있느냐에 따라 달라요. 자판기마다 그곳 사람들에게 가장 필요한 물건을 채워 넣거든요.</p>
+<p>한마디로, 일본에서는 동네 가게가 자판기 한 대씩 내 쪽으로 찾아오는 셈이에요.</p>
+<hr />
+<h2>2. 🇯🇵 일본의 한 타이어 가게는 레트로 자판기 공원을 운영해요</h2>
+<p><img alt="손님들이 지나가는 오래된 자판기 줄, 우동 그릇을 채워 넣는 직원, 그리고 자판기에서 산 생강 돼지고기 덮밥을 든 손님" src="../images/02.jpg" />
+도쿄 근처 사가미하라에 있는 한 중고 타이어 가게 주차장 옆에는 <strong>오래된 자판기 100대 넘게</strong>가 줄지어 서 있어요. 주인 사이토 다쓰히로는 2016년에 겨우 다섯 대로 시작했어요. 타이어를 기다리는 손님들이 심심하지 않게 하려고요.</p>
+<p>손님들이 정말 좋아해서, 그는 온라인 경매와 입소문으로 자판기를 계속 사들였어요. 대부분 1970~80년대 자판기예요. 만든 회사가 더 이상 고쳐 주지 않아서, 사이토가 직접 고쳐요.</p>
+<p>모두 아직 작동해요. 라멘, 음료수, 장난감, 운세 쪽지를 밤낮없이 팔아요. 가게 주방에서는 자판기에 넣을 음식을 하루에 600인분 넘게 만들고, 2022년에는 주말마다 하루 약 1,000명이 찾아왔어요.</p>
+<p>전시품을 먹을 수 있는 자판기 박물관이라고 생각하면 돼요.</p>
+<hr />
+<h2>3. 🇯🇵 가샤폰은 기계가 내는 소리에서 이름을 따왔어요</h2>
+<p><img alt="아키하바라의 알록달록한 가샤폰 기계 벽, 캡슐 기계 줄을 구경하는 손님, 그리고 기차역의 샛노란 가샤폰 기계들" src="../images/03.jpg" />
+가샤폰은 손잡이를 돌리는 기계에서 플라스틱 캡슐에 담겨 나오는 작은 장난감이에요. 이름은 두 소리를 합친 거예요. '가샤'는 손잡이를 돌리는 소리, '폰'은 캡슐이 받침에 떨어지는 소리예요.</p>
+<p>이 기계는 1965년에 미국에서 일본으로 들어왔고, 1970년대에 전국으로 퍼졌어요. 이 이름은 장난감 회사 반다이가 가지고 있어요.</p>
+<p>어떤 장난감이 나올지 절대 모른다는 게 재미의 절반이에요. 2021년 3월까지 반다이는 1977년부터 가샤폰 장난감을 <strong>37억 1,100만 개</strong>나 팔았어요. 지구에 사는 사람 두 명당 하나꼴이에요.</p>
+<p>드르륵, 드르륵, 퐁! 스스로 자기를 소개하는 깜짝 장난감이에요.</p>
+<hr />
+<h2>4. 🇺🇸 카바나는 거대한 유리 탑에서 중고차를 팔아요</h2>
+<p><img alt="파란 하늘 아래 높이 솟은 댈러스의 카바나 유리 자동차 탑, 애리조나주 템피의 유리 사무실 옆 카바나 탑, 그리고 플로리다주 잭슨빌의 카바나 탑" src="../images/04.jpg" />
+2013년 11월, 온라인 자동차 판매 회사 카바나가 애틀랜타에 미국 최초의 자동차 자판기를 열었어요. 중고차가 층층이 쌓인 유리 탑인데, 선반 위의 과자처럼 진열돼 있어요.</p>
+<p>2015년에 카바나는 테네시주 내슈빌에 완전 자동 자판기를 열었는데, 특별한 기념 동전으로 작동해요. 지금은 미국 전역에서 <strong>자동차 자판기 30대 넘게</strong>를 운영해요.</p>
+<p>싱가포르는 한술 더 떴어요. 2016년 말, 그곳의 한 자동차 매장이 60대의 고급차를 담은 15층짜리 자동차 자판기를 열었는데, 페라리와 람보르기니도 들어 있었어요.</p>
+<p>다시 말해, 과자에 바퀴 네 개가 달린 과자 자판기예요.</p>
+<hr />
+<h2>5. 🇦🇪 아부다비의 한 호텔에는 금괴 자판기가 있어요</h2>
+<p><img alt="아부다비 에미레이츠 팰리스 호텔의 금으로 덮인 자판기, 두바이에서 금괴 자판기를 쓰는 남자아이, 그리고 뉴욕의 금 자판기" src="../images/05.jpg" />
+금으로 도금한 첫 번째 '골드 투 고(Gold to Go)' 자판기는 아부다비 에미레이츠 팰리스 호텔 로비에 있었어요. 10그램짜리 금괴와 금화를 포함해 금 상품이 320개 들어 있었어요.</p>
+<p>이 자판기들은 진짜 금박(종이보다 얇게 두드려 편 금)으로 덮여 있어요. 아이디어를 낸 사람은 독일인 토마스 가이슬러인데, 공항과 기차역에 끝없이 늘어선 자판기들을 보고 떠올렸대요. 그의 첫 시험용 기계는 2009년 프랑크푸르트에 있었고, 1그램짜리 금 조각을 팔았어요.</p>
+<p>금은 비싸니까, 자판기가 인터넷으로 시세를 확인해서 가격을 <strong>1분마다 바꿔요</strong>. '장갑차처럼' 튼튼하게 만들었고, 폭발물로 시험까지 했고, 보안 카메라가 모든 걸 찍어요.</p>
+<p>은행처럼 지키는 사탕 자판기라고 생각해 보세요.</p>
+<hr />
+<h2>6. 🇮🇹 이탈리아의 한 자판기는 3분 만에 피자를 처음부터 만들어요</h2>
+<p><img alt="밀라노 공항의 빨간 Let's Pizza 자판기, 프랑스의 밤에 문을 연 24시간 피자 자판기, 그리고 프랑스 식당 앞의 또 다른 피자 자판기" src="../images/06.jpg" />
+렛츠 피자(Let's Pizza)는 냉동 피자를 데우기만 하는 게 아니에요. 밀가루와 물을 섞어 반죽을 만들고, 토마토소스와 토핑을 올린 다음, 적외선 오븐(토스터 안의 빨간 열선처럼 열을 쏘아서 굽는 오븐)에서 구워요. 이 모든 게 <strong>약 3분</strong>이면 끝나요.</p>
+<p>자판기에 창문이 있어서, 내 피자가 만들어지는 걸 구경할 수 있어요. 재료를 다시 채우기 전까지 피자 100판을 만들 수 있어요.</p>
+<p>발명한 사람은 이탈리아 북부 로베레토의 사업가 클라우디오 토르겔레예요. 1990년대 중반에 개발을 시작해서 2003년에 작동하는 모델이 나왔고, 2009년부터 유럽 곳곳으로 퍼졌어요.</p>
+<p>직원이 한 명도 없는 작은 피자 가게예요.</p>
+<hr />
+<h2>7. 🇦🇺 최초의 감자튀김 자판기는 호주에서 나왔어요</h2>
+<p><img alt="몬트리올의 감자튀김 자판기, 이스라엘에서 감자튀김 자판기 옆에 선 두 사람, 그리고 큰 포스터가 붙은 벨기에의 감자튀김 자판기" src="../images/07.jpg" />
+알려진 최초의 감자튀김 자판기 '미스터 프렌치 프라이'는 1982년 1월 호주에서 등록됐어요. 약 60초 만에 뜨거운 감자튀김을 만들었고, 컵 아래에는 소금 한 봉지가 숨어 있었어요.</p>
+<p>상자 안에서 튀김을 하는 건 쉽지 않아요. 1990년에 이미 대학 캠퍼스에서 쓰이던 또 다른 자판기 '미스터 크리스피스'는 뜨거운 해바라기유로 감자를 튀겼는데, 만약을 대비해 <strong>소화기까지</strong> 안에 달려 있었어요.</p>
+<p>나중에 벨기에 브뤼셀에서 시험한 자판기는 무게가 340kg(750파운드)으로, 그랜드 피아노만큼 무거워요. 뉴욕 포스트는 이 자판기를 '자판기계의 롤스로이스'라고 불렀어요.</p>
+<p>한마디로, 상자 안에 꾹 눌러 담은 패스트푸드 주방이에요.</p>
+<hr />
+<h2>8. 🪱 미끼 자판기는 가짜 비로 지렁이를 돌봐요</h2>
+<p><img alt="항구에 있는 스페인의 산 미끼 자판기, 미시간주의 물고기 그림이 그려진 산 미끼 자판기, 그리고 'Live Bait'라고 쓰인 빨갛고 하얀 자판기" src="../images/08.jpg" />
+낚시할 미끼가 필요하다고요? 미끼 자판기에서는 살아 있는 지렁이와 귀뚜라미를 팔아요.</p>
+<p>지렁이들은 자판기 안의 흙 같은 바닥재 속에서 살아요. 작은 물통이 <strong>가짜 비를 뿌려 주고</strong> 영양 음료를 먹이며, 작은 전기 신호가 지렁이들을 표면 쪽으로 올라오게 해요.</p>
+<p>자판기 안은 따뜻하고 축축하게 유지돼서, 지렁이가 더 빨리 자라고 새끼도 더 많이 쳐요.</p>
+<p>다시 말해, 동전 넣는 구멍이 달린 지렁이 농장이에요.</p>
+<hr />
+<h2>9. 🇺🇸 한 마술사가 말하는 점술 기계에 200만 달러를 불렀어요</h2>
+<p><img alt="산타모니카 부두의 졸타 점술 기계, 코니아일랜드에 있는 졸타 얼굴을 가까이 찍은 모습, 그리고 졸타 기계 옆에서 포즈를 취한 여성" src="../images/09.jpg" />
+졸타(Zoltar) 같은 점술 기계는 동전을 받으면 생각하는 것처럼 움직이다가, 예언이 적힌 카드를 떨어뜨려요. 지금도 오락실이나 놀이공원에서 볼 수 있어요.</p>
+<p>가장 희귀한 기계는 몬태나주 버지니아시티의 한 박물관에 있을지도 몰라요. 1904년쯤 만들어진 이 기계는 카드를 주지 않고, <strong>말을 해요</strong>. 1센트 동전을 넣으면 눈이 번쩍이고 이가 딱딱 부딪치고, 숨겨진 축음기에서 나온 목소리가 문보다 높은 8피트(2.4m) 상자 밖으로 흘러나와요.</p>
+<p>마술사 데이비드 카퍼필드가 이 기계를 사려고 200만 달러를 제안했다고 해요.</p>
+<p>1센트에 미래를 알려 주는 옛날 로봇이에요.</p>
+<hr />
+<h2>10. 🇺🇸 몰드어라마는 보는 앞에서 플라스틱 장난감을 만들어 줘요</h2>
+<p><img alt="시애틀 퍼시픽 사이언스 센터의 몰드어라마 기계, 이 기계로 만든 반짝이는 파란 플라스틱 소, 그리고 몰드어라마 기계의 앞모습" src="../images/10.jpg" />
+몰드어라마(Mold-A-Rama) 기계는 바로 눈앞에서 뜨거운 플라스틱을 금속 틀에 쏘아 넣고, 따끈하고 반짝이는 작은 인형을 떨어뜨려 줘요. 공룡이나 동물원 동물 같은 것들이요.</p>
+<p>처음 등장한 건 1962년 시애틀 세계 박람회였어요. 1964년 뉴욕 세계 박람회에서는 관람객들이 <strong>25센트</strong>를 내고 기계가 장난감 공룡을 만드는 걸 구경했어요.</p>
+<p>지금도 박물관과 동물원에 남아 있어요. 2015년에는 8개 주에 124대가 있었고, 시카고 근처 브룩필드 동물원에만 13대가 있어요.</p>
+<p>복도에 쏙 들어가는 작은 장난감 공장이라고 생각해 보세요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>최초의 자판기는 약 2,000년 전에 나왔어요. 로마 시대 이집트의 기술자 알렉산드리아의 헤론은, 구멍에 동전을 넣으면 씻을 물이 나오는 기계를 설명했어요. 동전이 지렛대에 달린 작은 접시에 떨어지면 밸브가 열렸어요. 그러다 동전이 미끄러져 떨어지면, 추가 지렛대를 다시 올려서 물을 잠갔어요. 헤론은 빙글빙글 도는 증기 기관도 설명했는데, 시대를 훨씬 앞서간 고대 발명품들도 따로 한 장으로 만들면 정말 재미있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Three_Vending_Machines_Japan_Night.jpg">Three Vending Machines Japan Night.jpg</a> by mrhayata, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Dashi_Vending_Machine.jpg">Dashi Vending Machine.jpg</a> by Mr.ちゅらさん, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Beer_vending_machine.jpg">Beer vending machine.jpg</a> by James Willamor, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Sagamihara_Vending_Machine_Park_%E2%80%93_machines.jpg">Sagamihara Vending Machine Park – machines.jpg</a> by Sean Kimmons, U.S. Army Garrison Japan Public Affairs, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Sagamihara_Vending_Machine_Park_%E2%80%93_restocking_udon.jpg">Sagamihara Vending Machine Park – restocking udon.jpg</a> by Sean Kimmons, U.S. Army Garrison Japan Public Affairs, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Sagamihara_Vending_Machine_Park_%E2%80%93_ginger_and_pork_rice_dish.jpg">Sagamihara Vending Machine Park – ginger and pork rice dish.jpg</a> by Sean Kimmons, U.S. Army Garrison Japan Public Affairs, Public domain</li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Gashapon_Machines.jpg">Gashapon Machines.jpg</a> by Ominae, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/11638547@N00/41072637190">Gashapon machine Akihabara (flickr)</a> by imallergic, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Yellow_Gashapon_Machines.jpg">Yellow Gashapon Machines.jpg</a> by Ominae, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Carvana_-_Car_Vending_Machine_in_Dallas_(50235322792).jpg">Carvana - Car Vending Machine in Dallas (50235322792).jpg</a> by Tony Webster from Minneapolis, Minnesota, United States, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Carvana_Vending_Machine_Tempe_Arizona.jpg">Carvana Vending Machine Tempe Arizona.jpg</a> by Elephanthunter, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Carvana_Jacksonville,_East_face.jpg">Carvana Jacksonville, East face.jpg</a> by Michael Rivera, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Gold_vending_machine_@_Emirates_Palace_@_Abu_Dhabi_(16042091211).jpg">Gold vending machine @ Emirates Palace @ Abu Dhabi (16042091211).jpg</a> by Guilhem Vellut from Annecy, France, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Gold_Bars_ATM_in_Dubai_(7997779753).jpg">Gold Bars ATM in Dubai (7997779753).jpg</a> by Fabio Achilli from Milano, Italy, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Gold-vending_ATM_in_NYC.jpg">Gold-vending ATM in NYC.jpg</a> by victorgrigas, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Let%27s_Pizza_vending_machine_in_Italy.jpg">Let&#x27;s Pizza vending machine in Italy.jpg</a> by Javier Leiva, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Pizza_vending_machine_Eglise.jpg">Pizza vending machine Eglise.jpg</a> by Emilius123, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Pizza_Vending_Machine_in_Mothern,_France.jpg">Pizza Vending Machine in Mothern, France.jpg</a> by Imuwpal, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:French_fry_vending_machine.jpg">French fry vending machine.jpg</a> by Sandra Cohen-Rose and Colin Rose from Montreal, Canada, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:French_fry_vending_machine1.jpg">French fry vending machine1.jpg</a> by Steve Slep from Nope, The World, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Daniel_Cox_-_Fritten-Automat_(BEL).jpg">Daniel Cox - Fritten-Automat (BEL).jpg</a> by Daniel Cox, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Wurmautomat_ganz_(fcm).jpg">Wurmautomat ganz (fcm).jpg</a> by Photographer: Frank C. Müller, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Live_bait_vending_machine_Brighton_Recreation_Area.JPG">Live bait vending machine Brighton Recreation Area.JPG</a> by Dwight Burdette, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#8: <a href="https://www.flickr.com/photos/82072056@N00/4640586879">live bait vending machine (flickr)</a> by PinkMoose, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Zoltar_-_Santa_Monica_Pier.jpg">Zoltar - Santa Monica Pier.jpg</a> by APK, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Zoltar_(5857481362).jpg">Zoltar (5857481362).jpg</a> by Sarah_Ackerman from New York, USA, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/45549579@N05/51684333630">Zoltar Fortune Teller Machine (flickr)</a> by TDelCoro, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Mold-A-Rama-01.jpg">Mold-A-Rama-01.jpg</a> by Ayleen Gaspar, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Mold_O_Rama_Cow,_Museum_of_Science_and_Industry,_Jackson_Park,_Lake_Shore_Drive_and_57th_Street,_Hyde_Park,_Chicago,_IL_(54211812762).jpg">Mold O Rama Cow, Museum of Science and Industry, Jackson Park, Lake Shore Drive and 57th Street, Hyde Park, Chicago, IL (54211812762).jpg</a> by Warren LeMay from Chicago, IL, United States, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/37996580417@N01/4499144812">Mold-a-Rama, Pacific Science Center, Seattle, WA, USA.JPG (flickr)</a> by gruntzooki, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

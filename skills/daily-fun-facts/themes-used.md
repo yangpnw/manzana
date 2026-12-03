@@ -69,3 +69,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-11-30 · Animals and Plants That Look Different by Region · 2026-11-30-01-top-10-animals-and-plants-that-look-different-by-region
 - 2026-12-01 · Longest Things in the World · 2026-12-01-01-top-10-longest-things-in-the-world
 - 2026-12-02 · Unusual Oven-Baked Treats · 2026-12-02-01-top-10-unusual-oven-baked-treats
+- 2026-12-03 · Obscure and Hilarious Vending Machines · 2026-12-03-01-top-10-obscure-and-hilarious-vending-machines
