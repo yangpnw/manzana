@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 Astuces du quotidien et la science qui les explique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <a href="../ko/" hreflang="ko" lang="ko">한국어</a> · <span aria-current="page">Français</span></span><a href="../../../archive.html">Toutes les fiches</a></nav>
+<h1>🌍 Top 10 Astuces du quotidien et la science qui les explique</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>4 décembre 2026</span></p>
+<hr />
+<h2>1. 🥚 Les œufs un peu vieux s'écalent plus facilement que les frais</h2>
+<p><img alt="Une maman et sa fille qui écalent des œufs durs ensemble, des œufs écalés dans un bol vert avec des coquilles cassées et un tas d'œufs écalés bien lisses" src="../images/01.jpg" />
+Les œufs frais sont les plus durs à écaler. Pendant qu'un œuf attend au frigo, il perd peu à peu de l'eau et du gaz carbonique par de minuscules trous dans sa coquille.</p>
+<p>Ça change le blanc. Il devient <strong>plus basique</strong> (le contraire d'acide, comme le bicarbonate), et un blanc plus basique colle moins à la coquille. L'œuf rétrécit aussi un peu, ce qui laisse des poches d'air qui aident la coquille à se détacher.</p>
+<p>Deux autres astuces aident. Plonge les œufs dans une eau déjà chaude, et quand ils sont cuits, refroidis-les dans de l'eau glacée pendant 15 minutes ou plus, à peu près la durée d'un épisode de dessin animé.</p>
+<p>En gros, un œuf un peu vieux a déjà commencé à lâcher sa coquille.</p>
+<hr />
+<h2>2. 🍌 Un sac en papier fait mûrir les bananes plus vite</h2>
+<p><img alt="Des régimes de bananes vertes et jaunes, un couloir de chambres de mûrissage de bananes en Finlande et une grappe de bananes bien mûres" src="../images/02.jpg" />
+Les fruits qui mûrissent libèrent de l'éthylène, un gaz invisible qui agit comme un signal « c'est l'heure de mûrir ! ». Les fruits à côté le captent et se mettent à mûrir eux aussi.</p>
+<p>Mets les fruits dans un sac fermé, et le gaz ne peut plus s'échapper. Il s'accumule autour d'eux, alors <strong>ils mûrissent plus vite</strong>. On vend même des sacs et des saladiers à couvercle exprès pour ça.</p>
+<p>Les quantités sont minuscules. En 1934, un scientifique britannique a découvert qu'une pomme ne produit qu'environ 1 centimètre cube d'éthylène dans toute sa vie, moins qu'un morceau de sucre. Les producteurs cueillent les bananes vertes et les font mûrir à l'éthylène après le transport.</p>
+<p>Imagine des fruits qui s'envoient un message de groupe : « mûrissez maintenant ».</p>
+<hr />
+<h2>3. 🧅 Couper les oignons sous l'eau fait moins pleurer</h2>
+<p><img alt="Une main qui émince un oignon blanc sur une planche, un oignon rouge haché à côté d'un couteau et un vieux tableau hollandais d'une jeune fille qui coupe des oignons" src="../images/03.jpg" />
+Les oignons se défendent. Quand le couteau casse leurs cellules, des produits chimiques qui étaient séparés se mélangent, et une suite de réactions fabrique un gaz qui pique.</p>
+<p>Ce gaz monte jusqu'à tes yeux et réveille les nerfs qui s'y trouvent. Tes yeux fabriquent alors des larmes <strong>pour chasser ce qui les irrite</strong>.</p>
+<p>Alors empêche le gaz de t'atteindre : coupe les oignons sous l'eau du robinet ou dans un saladier d'eau. Garder la base avec les racines aide aussi, car c'est là qu'il y a le plus de produits soufrés qui fabriquent le gaz.</p>
+<p>Autrement dit, l'oignon a son propre gaz lacrymogène, et l'eau bloque le nuage.</p>
+<hr />
+<h2>4. 🍋 Le jus de citron empêche les pommes coupées de brunir</h2>
+<p><img alt="Une pomme rouge coupée en deux, un trognon de pomme qui commence à brunir après deux jours et le même trognon tout brun après neuf jours" src="../images/04.jpg" />
+Une pomme coupée brunit à cause d'une enzyme (une toute petite protéine qui aide les réactions) cachée à l'intérieur. Quand l'air touche la partie coupée, l'enzyme utilise l'oxygène pour transformer des substances naturelles du fruit en substances brunes.</p>
+<p>Cette enzyme est difficile côté acidité. Elle travaille le mieux à un pH de 5 à 7, à peu près l'acidité du café ou du lait, et <strong>s'arrête en dessous de pH 3</strong>, ce qui est très acide.</p>
+<p>Le jus de citron est plein d'acide : un filet sur des tranches de pomme les rend trop acides pour que l'enzyme travaille. On a aussi montré que le jus d'ananas empêche les pommes et les bananes de brunir.</p>
+<p>C'est un bouclier acide qui empêche l'aide « brunissante » de faire son travail.</p>
+<hr />
+<h2>5. 🥛 Le lait calme une bouche en feu mieux que l'eau</h2>
+<p><img alt="Des guirlandes de piments rouges et jaunes, un grand verre de lait et un panier rond rempli de piments rouges" src="../images/05.jpg" />
+Le piquant des piments vient de la capsaïcine, une substance qui réveille les nerfs de ta bouche qui sentent la chaleur. L'eau seule n'aide presque pas, parce que la capsaïcine se mélange mal à l'eau.</p>
+<p>Le lait froid marche mieux. Il contient des protéines appelées caséines qui aident, et le lait peut enfermer la capsaïcine dans de <strong>minuscules gouttelettes</strong> pour l'emporter.</p>
+<p>Et voici le plus fou : les oiseaux ne sentent pas du tout la capsaïcine. Leurs capteurs de chaleur l'ignorent, alors les oiseaux mangent les piments tranquillement et dispersent les graines, pendant que les mammifères comme nous ont la bouche en feu.</p>
+<p>Imagine le lait comme une serpillière à piquant, et l'eau comme une serpillière qui glisse dessus.</p>
+<hr />
+<h2>6. 🍞 Mettre le pain au frigo le fait rassir plus vite</h2>
+<p><img alt="Une grande miche de pain blanc sur une grille, un pain rond bien doré et un plateau de croûtons croustillants faits avec du vieux pain" src="../images/06.jpg" />
+Le pain rassis n'est pas juste sec. Le pain rassit même dans un air humide, parce que l'amidon à l'intérieur se réorganise peu à peu en petits paquets durs, un peu comme des cristaux.</p>
+<p>Ça va le plus vite à des températures <strong>juste au-dessus de zéro</strong>, exactement la température d'un frigo. Donc le pain au frigo rassit plus vite, alors que le pain congelé quand il est frais se décongèle très bien.</p>
+<p>Tu peux en partie réparer ça. Réchauffer du pain rassis à 60 °C (140 °F) au four ou au micro-ondes le rend en partie frais à nouveau.</p>
+<p>En gros, le frigo met le pain en avance rapide, et le four le rembobine un peu.</p>
+<hr />
+<h2>7. 🍯 Le miel cristallisé n'est pas abîmé, il suffit de le réchauffer</h2>
+<p><img alt="Un pot de miel avec un gros plan sur ses cristaux de sucre, une cuillère dans un pot de miel épais et cristallisé et des cristaux qui s'étendent dans le miel" src="../images/07.jpg" />
+Parfois, le miel devient épais et granuleux. Ce n'est pas qu'il est abîmé : une partie de son sucre, le glucose, est sortie du liquide pour former de <strong>minuscules cristaux</strong>.</p>
+<p>Le miel contient tellement de sucre qu'il ne peut pas tout garder dissous. Avec le temps, une partie se range en cristaux, comme des flocons de neige qui se forment dans le pot.</p>
+<p>Pour le réparer, réchauffe-le doucement, par exemple en posant le pot dans de l'eau tiède. Les cristaux fondent et repassent dans le liquide. Certaines personnes achètent même du miel cristallisé exprès.</p>
+<p>C'est du miel qui a eu un coup de froid, et un bain tiède le remet sur pied.</p>
+<hr />
+<h2>8. 🧂 Le sel fait fondre la glace, mais seulement jusqu'à −18 °C</h2>
+<p><img alt="Un homme qui répand du sel sur un chemin enneigé, un ouvrier en gilet orange qui sale un quai gelé et une saleuse à côté d'un tas de sel de déneigement" src="../images/08.jpg" />
+Le sel ne réchauffe pas la glace. Il se mélange à la fine couche d'eau sur la glace et <strong>abaisse son point de congélation</strong> : cette eau peut alors rester liquide à des températures où l'eau pure gèlerait.</p>
+<p>C'est pour ça que les villes salent les routes verglacées. En 2013, l'Amérique du Nord a utilisé environ 14 millions de tonnes de sel de déneigement, à peu près le poids de 100 000 baleines bleues.</p>
+<p>Mais il y a une limite. L'eau salée gèle quand même à −18 °C (0 °F), donc quand il fait plus froid, le sel ne sert plus à rien. Il fait aussi rouiller les voitures et l'acier à l'intérieur des ponts en béton.</p>
+<p>Autrement dit, le sel fait oublier à l'eau comment geler, tant qu'il ne fait pas trop froid.</p>
+<hr />
+<h2>9. 🥄 Du papier d'aluminium et de l'eau chaude peuvent nettoyer l'argenterie noircie</h2>
+<p><img alt="Une vieille cuillère en argent noircie, une cuillère en argent brillante et un ensemble de cuillères en argent polies sur fond sombre" src="../images/09.jpg" />
+L'argent noircit au contact d'un gaz soufré présent dans l'air. Seule la toute première couche change, et forme un fin <strong>film noir</strong>.</p>
+<p>Le polissage enlève ce film en frottant, et emporte un peu d'argent au passage. Mais il existe une méthode plus douce : pose l'argenterie sur du papier d'aluminium dans une casserole d'eau chaude avec un peu de sel ou de bicarbonate (avec un adulte, car l'eau est très chaude).</p>
+<p>L'aluminium, l'argent et l'eau salée fonctionnent comme une petite pile. Le noir redevient de l'argent directement sur la cuillère, donc rien n'est frotté.</p>
+<p>Imagine un tour de chimie qui rend son éclat à l'argent au lieu de le poncer.</p>
+<hr />
+<h2>10. 🍳 Une poêle en fonte devient antiadhésive grâce à de l'huile cuite</h2>
+<p><img alt="Une poêle noire en fonte, une moitié de pain de maïs dans une poêle en fonte et des oignons avec du lard qui grillent dans une poêle en fonte" src="../images/10.jpg" />
+La fonte brute rouille très vite. Alors les cuisiniers la « culottent » : ils enduisent la poêle d'une fine couche d'huile et la chauffent jusqu'à ce que l'huile devienne un revêtement dur et glissant.</p>
+<p>La chaleur fait s'accrocher les molécules d'huile en longues chaînes, comme un <strong>bouclier proche du plastique</strong> collé au fer. Cette couche tient l'eau loin du métal et aide les aliments à glisser.</p>
+<p>Contrairement aux revêtements antiadhésifs du commerce, le culottage se répare tout seul quand tu continues à cuisiner avec de l'huile, alors les spatules en métal ne posent pas de problème. Évite juste de laisser tremper la poêle longtemps, sinon la couche peut commencer à s'écailler.</p>
+<p>C'est une poêle antiadhésive que tu fabriques toi-même, un repas après l'autre.</p>
+<hr />
+<h3>Le saviez-vous ?</h3>
+<p>On utilisait le gaz qui fait mûrir les fruits bien avant de savoir qu'il existait. Dans la Chine ancienne, on brûlait de l'encens dans des pièces fermées pour faire mûrir les poires. En 1874, des agriculteurs ont remarqué que la fumée faisait fleurir les champs d'ananas, et les scientifiques ont compris plus tard que la fumée contient de l'éthylène, le même gaz que libèrent les bananes. La façon dont les plantes utilisent des signaux chimiques pour se parler mériterait une fiche rien qu'à elle.</p>
+<details class="credits"><summary>Crédits photo (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/13658857@N05/4735499301">peeling eggs with Deana (flickr)</a> by maximalideal, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/41993463@N08/6030618367">peeled-hard-boiled-eggs (flickr)</a> by Andrea_Nguyen, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Hard_boiled_eggs_for_thit_heo_kho,_peeled.jpg">Hard boiled eggs for thit heo kho, peeled.jpg</a> by HungryHuy, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Ripening_bananas_(Unsplash).jpg">Ripening bananas (Unsplash).jpg</a> by Scott Webb scottwebb, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Keran_Hallit_banana_ripening_rooms_01.jpg">Keran Hallit banana ripening rooms 01.jpg</a> by Antti Leppänen, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Cluster_of_ripening_banana_01.jpg">Cluster of ripening banana 01.jpg</a> by Geossegawa, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/55098830@N04/5157062745">Chopping Onions (flickr)</a> by TheDarkThing, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Chopped_red_onion.jpg">Chopped red onion.jpg</a> by Robert Loescher, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Gerrit_Dou_1646_painting_Girl_Chopping_Onions.jpg">Gerrit Dou 1646 painting Girl Chopping Onions.jpg</a> by Gerrit Dou, Public domain</li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Red_apple_cut.jpg">Red apple cut.jpg</a> by Basingo, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://www.flickr.com/photos/36291048@N06/3392131784">red apple core two days (flickr)</a> by roger.karlsson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/36291048@N06/3409642414">Red apple core nine days (flickr)</a> by roger.karlsson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/21756912@N00/4996252665">Red (and Yellow) Hot Chili Peppers (flickr)</a> by Will Clayton, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/52743784@N05/6331771638">Glass of milk (flickr)</a> by Marina Shemesh, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Basket_of_chili_peppers_in_Laos.jpg">Basket of chili peppers in Laos.jpg</a> by Gzzz, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://www.flickr.com/photos/13261823@N05/2104039823">Bread Loaf (flickr)</a> by Teuobk, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/54741099@N00/8224279272">Breadmaker Slow Fermented Bread Loaf (flickr)</a> by Bods, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Croutons_(1).jpg">Croutons (1).jpg</a> by Rick McCharles from Calgary, Canada, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Crystallized_honey_with_close-up.jpg">Crystallized honey with close-up.jpg</a> by Zaereth, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://www.flickr.com/photos/26344495@N05/51205515182">Teaspoon in a jar of crystallized honey (flickr)</a> by Ivan Radic, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Crystallized_honey.jpg">Crystallized honey.jpg</a> by Stevo-88, Public domain</li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Maintenance_man_spreading_road_salt_in_Tuntorp.jpg">Maintenance man spreading road salt in Tuntorp.jpg</a> by W.carter, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:MTA_Crews_Respond_to_Winter_Storm_(50730205161).jpg">MTA Crews Respond to Winter Storm (50730205161).jpg</a> by Metropolitan Transportation Authority of the State of New York from United States of America, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Road_gritting_depot_-_geograph.org.uk_-_1371975.jpg">Road gritting depot - geograph.org.uk - 1371975.jpg</a> by John Allan, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.rawpixel.com/image/12568349/spoon">Vintage tarnished silver spoon (rawpixel)</a> by unknown, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#9: <a href="https://www.flickr.com/photos/40566216@N04/50215484863">Silver Spoons (flickr)</a> by JamiSings, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/40566216@N04/50216367437">Silver Spoons (flickr)</a> by JamiSings, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Griswold_cast_iron_skillet.jpg">Griswold cast iron skillet.jpg</a> by NMorales (WMF), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Cornbread_in_cast_iron_pan.jpg">Cornbread in cast iron pan.jpg</a> by Douglas P Perkins (Douglaspperkins (talk)), <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#10: <a href="https://www.flickr.com/photos/67238971@N04/6703101947">Onions &amp; garlic fried with bacon in cast iron skillet (flickr)</a> by SaucyGlo, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

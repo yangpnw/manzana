@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 생활 꿀팁과 그 속에 숨은 과학</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 생활 꿀팁과 그 속에 숨은 과학</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 4일</span></p>
+<hr />
+<h2>1. 🥚 조금 오래된 달걀이 갓 낳은 달걀보다 껍질이 잘 벗겨져요</h2>
+<p><img alt="엄마와 딸이 함께 삶은 달걀을 까는 모습, 깨진 껍질과 함께 초록 그릇에 담긴 깐 달걀, 그리고 매끈하게 깐 달걀 한 무더기" src="../images/01.jpg" />
+신선한 달걀일수록 껍질 까기가 제일 어려워요. 달걀이 냉장고에 있는 동안, 껍질의 아주 작은 구멍들로 수분과 이산화탄소가 조금씩 빠져나가거든요.</p>
+<p>그러면 흰자가 달라져요. 흰자가 <strong>더 염기성</strong>(산성의 반대, 베이킹소다 같은 성질)이 되는데, 염기성이 강한 흰자는 껍질에 덜 달라붙어요. 달걀이 살짝 줄어들면서 공기 주머니도 생겨서, 껍질이 쏙 벗겨지도록 도와줘요.</p>
+<p>꿀팁이 두 가지 더 있어요. 달걀을 이미 뜨거워진 물에 넣어 삶고, 다 익으면 얼음물에 15분 이상 담가 식히세요. 만화 한 편 보는 시간쯤이에요.</p>
+<p>한마디로, 조금 오래된 달걀은 이미 껍질과 헤어질 준비를 하고 있는 거예요.</p>
+<hr />
+<h2>2. 🍌 종이봉투에 넣으면 바나나가 더 빨리 익어요</h2>
+<p><img alt="초록색과 노란색이 섞인 바나나 송이들, 핀란드의 바나나 숙성실 복도, 그리고 잘 익은 노란 바나나 한 송이" src="../images/02.jpg" />
+익어 가는 과일은 에틸렌이라는 눈에 보이지 않는 기체를 내뿜어요. 이 기체는 "이제 익을 시간이야!"라는 신호 같은 거예요. 옆에 있는 과일이 이 신호를 받으면 같이 익기 시작해요.</p>
+<p>과일을 닫힌 봉투에 넣으면 기체가 빠져나가지 못해요. 과일 주변에 기체가 모이니까 <strong>더 빨리 익어요</strong>. 이걸 위한 숙성용 봉투와 뚜껑 달린 그릇도 팔아요.</p>
+<p>양은 정말 조금이에요. 1934년에 한 영국 과학자는 사과 하나가 평생 만드는 에틸렌이 약 1세제곱센티미터뿐이라는 걸 알아냈어요. 각설탕 하나보다도 적은 양이에요. 바나나 회사들은 바나나를 초록색일 때 따서, 배로 옮긴 뒤 에틸렌으로 익혀요.</p>
+<p>과일들끼리 단톡방에 "지금 익어!"라고 메시지를 보내는 거라고 생각해 보세요.</p>
+<hr />
+<h2>3. 🧅 물속에서 양파를 썰면 눈물이 덜 나요</h2>
+<p><img alt="도마 위에서 흰 양파를 써는 손, 칼 옆의 다진 적양파, 그리고 양파를 써는 소녀를 그린 옛 네덜란드 그림" src="../images/03.jpg" />
+양파는 반격을 해요. 칼이 양파 세포를 깨뜨리면, 따로 있던 화학 물질들이 섞이고, 연달아 반응이 일어나서 따가운 기체가 만들어져요.</p>
+<p>이 기체가 눈까지 올라와서 신경을 자극해요. 그러면 눈은 <strong>자극하는 물질을 씻어 내려고</strong> 눈물을 만들어요.</p>
+<p>그러니 기체가 나한테 오지 못하게 하면 돼요. 흐르는 물 아래에서 썰거나, 물을 담은 그릇 안에서 썰어 보세요. 뿌리 쪽 끝을 남겨 두는 것도 도움이 돼요. 그 부분에 기체를 만드는 황 성분이 더 많거든요.</p>
+<p>다시 말해, 양파가 자기만의 최루 가스를 쓰는데, 물이 그 구름을 막아 주는 거예요.</p>
+<hr />
+<h2>4. 🍋 레몬즙을 뿌리면 자른 사과가 갈색으로 변하지 않아요</h2>
+<p><img alt="반으로 자른 빨간 사과, 이틀 지나 갈색으로 변하기 시작한 사과 심, 그리고 아흐레 지나 짙은 갈색이 된 같은 사과 심" src="../images/04.jpg" />
+자른 사과가 갈색으로 변하는 건 사과 속에 있는 효소(작은 도우미 단백질) 때문이에요. 공기가 자른 면에 닿으면, 효소가 산소를 이용해서 과일 속 천연 물질을 갈색 물질로 바꿔요.</p>
+<p>이 효소는 신맛에 까다로워요. pH 5~7, 그러니까 커피나 우유 정도의 산도에서 가장 일을 잘하고, <strong>pH 3보다 낮으면 일을 멈춰요</strong>. pH 3은 아주 신 거예요.</p>
+<p>레몬즙에는 산이 가득해서, 사과 조각 위에 조금 짜 주면 효소가 일하기에는 너무 시게 돼요. 파인애플 주스도 사과와 바나나가 갈색으로 변하는 걸 막는다는 사실이 밝혀졌어요.</p>
+<p>갈색 도우미가 일을 못 하게 막는 새콤한 방패예요.</p>
+<hr />
+<h2>5. 🥛 매운 걸 먹었을 땐 물보다 우유가 더 좋아요</h2>
+<p><img alt="줄줄이 매달린 빨갛고 노란 고추, 키 큰 우유 한 잔, 그리고 빨간 고추가 가득 담긴 둥근 바구니" src="../images/05.jpg" />
+고추의 매운맛은 캡사이신에서 나와요. 이 물질이 입안에서 뜨거움을 느끼는 신경을 자극하거든요. 맹물은 거의 도움이 안 돼요. 캡사이신은 물과 잘 섞이지 않기 때문이에요.</p>
+<p>차가운 우유가 더 잘 들어요. 우유에는 카세인이라는 단백질이 들어 있어서 도움이 되고, 우유는 캡사이신을 <strong>아주 작은 방울</strong>로 감싸서 씻어 낼 수 있어요.</p>
+<p>그리고 놀라운 사실: 새는 캡사이신을 전혀 못 느껴요. 새의 열 감지기는 캡사이신을 무시해서, 새는 고추를 맛있게 먹고 씨앗을 퍼뜨려요. 반면 우리 같은 포유동물은 입에 불이 나죠.</p>
+<p>우유는 매운맛을 닦아 내는 걸레, 물은 그 위에서 미끄러지는 걸레라고 생각해 보세요.</p>
+<hr />
+<h2>6. 🍞 빵을 냉장고에 넣으면 더 빨리 딱딱해져요</h2>
+<p><img alt="식힘망 위의 키 큰 흰 식빵, 둥근 갈색 빵, 그리고 오래된 빵으로 만든 바삭한 크루통 한 판" src="../images/06.jpg" />
+딱딱해진 빵은 그냥 마른 게 아니에요. 습한 곳에서도 빵은 딱딱해지는데, 빵 속 녹말이 천천히 다시 줄을 서서 단단한 결정 같은 덩어리가 되기 때문이에요.</p>
+<p>이 변화는 <strong>어는점보다 살짝 높은</strong> 온도에서 가장 빨리 일어나요. 냉장고 온도가 딱 그래요. 그래서 냉장고에 넣은 빵은 더 빨리 딱딱해지고, 신선할 때 얼려 둔 빵은 녹여도 괜찮아요.</p>
+<p>어느 정도는 되돌릴 수 있어요. 딱딱해진 빵을 오븐이나 전자레인지로 60°C(140°F)까지 데우면 다시 조금 말랑해져요.</p>
+<p>한마디로, 냉장고는 빵을 빨리 감기 하고, 오븐은 살짝 되감기 해 줘요.</p>
+<hr />
+<h2>7. 🍯 꿀이 굳었다고 상한 게 아니에요, 따뜻하게 데우면 돼요</h2>
+<p><img alt="꿀 한 병과 설탕 결정을 가까이 찍은 모습, 굳은 꿀이 담긴 병에 꽂힌 숟가락, 그리고 꿀 속으로 퍼져 나가는 결정" src="../images/07.jpg" />
+꿀이 가끔 걸쭉하고 알갱이처럼 변할 때가 있어요. 상한 게 아니에요. 꿀 속 포도당이라는 당이 액체에서 빠져나와 <strong>아주 작은 결정</strong>을 만든 거예요.</p>
+<p>꿀에는 설탕이 너무 많이 들어 있어서 전부 녹아 있을 수가 없어요. 시간이 지나면 일부가 결정으로 자리를 잡아요. 병 안에서 눈송이가 생기는 것처럼요.</p>
+<p>되돌리려면 꿀을 살살 데우면 돼요. 예를 들어 병을 따뜻한 물에 담가 두세요. 결정이 다시 녹아서 액체로 돌아가요. 일부러 굳힌 꿀을 사 먹는 사람도 있어요.</p>
+<p>추위에 몸이 굳은 꿀이, 따뜻한 목욕으로 다시 풀리는 거예요.</p>
+<hr />
+<h2>8. 🧂 소금은 얼음을 녹이지만, 영하 18°C까지만이에요</h2>
+<p><img alt="눈 덮인 길에 소금을 뿌리는 남자, 얼어붙은 승강장에 소금을 뿌리는 주황색 조끼를 입은 작업자, 그리고 제설용 소금 더미 옆의 살포기" src="../images/08.jpg" />
+소금이 얼음을 데우는 건 아니에요. 소금은 얼음 위의 얇은 물층과 섞여서 <strong>어는점을 낮춰요</strong>. 그래서 맹물이라면 얼었을 온도에서도 그 물은 액체로 남을 수 있어요.</p>
+<p>그래서 도시에서는 언 길에 소금을 뿌려요. 2013년 북아메리카에서는 제설용 소금을 약 1,400만 톤이나 썼어요. 대왕고래 10만 마리쯤의 무게예요.</p>
+<p>하지만 한계가 있어요. 소금물도 −18°C(0°F)에서는 얼어서, 그보다 추워지면 소금은 소용이 없어요. 게다가 자동차와 콘크리트 다리 속 철근을 녹슬게 해요.</p>
+<p>다시 말해, 소금은 물이 어는 법을 잊게 만들어요. 너무 춥지만 않다면요.</p>
+<hr />
+<h2>9. 🥄 알루미늄 포일과 뜨거운 물로 까매진 은을 닦을 수 있어요</h2>
+<p><img alt="까맣게 변한 오래된 은 숟가락, 반짝이는 은 숟가락, 그리고 어두운 배경 위의 광낸 은 숟가락 세트" src="../images/09.jpg" />
+은은 공기 속 황이 든 기체를 만나면 까맣게 변해요. 바뀌는 건 맨 위 얇은 층뿐이고, 얇은 <strong>검은 막</strong>이 생겨요.</p>
+<p>광택제로 닦으면 이 막을 문질러 벗겨 내는데, 은도 조금 같이 닳아요. 하지만 더 부드러운 방법이 있어요. 소금이나 베이킹소다를 조금 넣은 뜨거운 물 냄비에 알루미늄 포일을 깔고 은을 올려놓는 거예요(물이 아주 뜨거우니 꼭 어른과 함께 하세요).</p>
+<p>포일, 은, 소금물이 함께 작은 전지처럼 작동해요. 검은 부분이 숟가락 위에서 바로 은으로 되돌아가서, 문질러 없어지는 게 하나도 없어요.</p>
+<p>은을 갈아 내는 대신 반짝임을 돌려주는 화학 마술이라고 생각해 보세요.</p>
+<hr />
+<h2>10. 🍳 무쇠 팬은 구워 낸 기름 덕분에 눌어붙지 않아요</h2>
+<p><img alt="검은 무쇠 프라이팬, 무쇠 팬 안의 옥수수빵 반 덩이, 그리고 무쇠 팬에서 볶아지는 양파와 베이컨" src="../images/10.jpg" />
+아무 처리도 안 한 무쇠는 금방 녹슬어요. 그래서 요리사들은 팬을 '길들여요'. 팬에 기름을 얇게 바르고, 기름이 단단하고 매끈한 코팅이 될 때까지 가열하는 거예요.</p>
+<p>열을 받으면 기름 분자들이 길게 사슬처럼 이어져서, 쇠에 착 달라붙은 <strong>플라스틱 같은 방패</strong>가 돼요. 이 막이 물이 쇠에 닿지 않게 막고, 음식이 미끄러지게 도와줘요.</p>
+<p>가게에서 파는 코팅 팬과 달리, 이 막은 기름으로 계속 요리하면 스스로 고쳐져요. 그래서 쇠 뒤집개를 써도 괜찮아요. 다만 팬을 물에 오래 담가 두지는 마세요. 막이 벗겨지기 시작할 수 있거든요.</p>
+<p>한 끼 한 끼 요리하면서 직접 만들어 가는 코팅 팬이에요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>사람들은 과일을 익히는 기체가 있다는 걸 알기 훨씬 전부터 그걸 쓰고 있었어요. 고대 중국에서는 문을 닫은 방에서 향을 피워 배를 익혔어요. 1874년에는 농부들이 연기 때문에 파인애플 밭에 꽃이 핀다는 걸 발견했는데, 나중에 과학자들이 연기 속에 에틸렌, 바로 바나나가 내뿜는 그 기체가 들어 있다는 걸 알아냈어요. 식물들이 화학 신호로 서로 '대화'하는 방법도 따로 한 장으로 만들면 정말 재미있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/13658857@N05/4735499301">peeling eggs with Deana (flickr)</a> by maximalideal, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/41993463@N08/6030618367">peeled-hard-boiled-eggs (flickr)</a> by Andrea_Nguyen, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Hard_boiled_eggs_for_thit_heo_kho,_peeled.jpg">Hard boiled eggs for thit heo kho, peeled.jpg</a> by HungryHuy, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Ripening_bananas_(Unsplash).jpg">Ripening bananas (Unsplash).jpg</a> by Scott Webb scottwebb, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Keran_Hallit_banana_ripening_rooms_01.jpg">Keran Hallit banana ripening rooms 01.jpg</a> by Antti Leppänen, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Cluster_of_ripening_banana_01.jpg">Cluster of ripening banana 01.jpg</a> by Geossegawa, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/55098830@N04/5157062745">Chopping Onions (flickr)</a> by TheDarkThing, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Chopped_red_onion.jpg">Chopped red onion.jpg</a> by Robert Loescher, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Gerrit_Dou_1646_painting_Girl_Chopping_Onions.jpg">Gerrit Dou 1646 painting Girl Chopping Onions.jpg</a> by Gerrit Dou, Public domain</li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Red_apple_cut.jpg">Red apple cut.jpg</a> by Basingo, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://www.flickr.com/photos/36291048@N06/3392131784">red apple core two days (flickr)</a> by roger.karlsson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/36291048@N06/3409642414">Red apple core nine days (flickr)</a> by roger.karlsson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/21756912@N00/4996252665">Red (and Yellow) Hot Chili Peppers (flickr)</a> by Will Clayton, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/52743784@N05/6331771638">Glass of milk (flickr)</a> by Marina Shemesh, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Basket_of_chili_peppers_in_Laos.jpg">Basket of chili peppers in Laos.jpg</a> by Gzzz, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://www.flickr.com/photos/13261823@N05/2104039823">Bread Loaf (flickr)</a> by Teuobk, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/54741099@N00/8224279272">Breadmaker Slow Fermented Bread Loaf (flickr)</a> by Bods, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Croutons_(1).jpg">Croutons (1).jpg</a> by Rick McCharles from Calgary, Canada, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Crystallized_honey_with_close-up.jpg">Crystallized honey with close-up.jpg</a> by Zaereth, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://www.flickr.com/photos/26344495@N05/51205515182">Teaspoon in a jar of crystallized honey (flickr)</a> by Ivan Radic, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Crystallized_honey.jpg">Crystallized honey.jpg</a> by Stevo-88, Public domain</li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Maintenance_man_spreading_road_salt_in_Tuntorp.jpg">Maintenance man spreading road salt in Tuntorp.jpg</a> by W.carter, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:MTA_Crews_Respond_to_Winter_Storm_(50730205161).jpg">MTA Crews Respond to Winter Storm (50730205161).jpg</a> by Metropolitan Transportation Authority of the State of New York from United States of America, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Road_gritting_depot_-_geograph.org.uk_-_1371975.jpg">Road gritting depot - geograph.org.uk - 1371975.jpg</a> by John Allan, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.rawpixel.com/image/12568349/spoon">Vintage tarnished silver spoon (rawpixel)</a> by unknown, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#9: <a href="https://www.flickr.com/photos/40566216@N04/50215484863">Silver Spoons (flickr)</a> by JamiSings, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/40566216@N04/50216367437">Silver Spoons (flickr)</a> by JamiSings, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Griswold_cast_iron_skillet.jpg">Griswold cast iron skillet.jpg</a> by NMorales (WMF), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Cornbread_in_cast_iron_pan.jpg">Cornbread in cast iron pan.jpg</a> by Douglas P Perkins (Douglaspperkins (talk)), <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#10: <a href="https://www.flickr.com/photos/67238971@N04/6703101947">Onions &amp; garlic fried with bacon in cast iron skillet (flickr)</a> by SaucyGlo, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>
