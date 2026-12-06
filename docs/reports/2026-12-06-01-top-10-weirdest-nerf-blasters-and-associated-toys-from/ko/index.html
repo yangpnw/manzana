@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 역사 속 가장 기묘한 너프 블래스터와 관련 장난감</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 역사 속 가장 기묘한 너프 블래스터와 관련 장난감</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 6일</span></p>
+<hr />
+<h2>1. 🇺🇸 최초의 너프 장난감은 평범한 스펀지 공이었어요</h2>
+<p><img alt="“세계 최초의 실내용 공”이라고 적힌 옛날 너프 공 상자, 수영장에 첨벙 떨어지는 스펀지 공, 그리고 바닥에 조각조각 씹혀 있는 스펀지 공" src="../images/01.jpg" />
+1969년, 장난감 발명가 레인 가이어가 파커 브라더스라는 회사에 실내에서 안전하게 할 수 있는 미식축구 게임을 가져왔어요. 회사는 그 게임을 꼼꼼히 살펴본 뒤 스펀지 공만 남기고 나머지는 다 빼 버렸어요. 공 지름은 약 10cm(4인치)로, 자몽 하나 크기쯤이에요.</p>
+<p>이름은 ‘너프 바’에서 따왔어요. 오프로드 차량에 달아서 작은 충돌을 막아 주는 보호용 관이에요. 1970년에 “세계 최초의 공식 실내용 공”으로 나왔고, 광고에서는 “아기나 할머니 할아버지를 다치게 할 수 없어요”라고 약속했어요. 그해 말까지 <strong>400만 개 넘게</strong> 팔렸어요.</p>
+<p>그리고 놀라운 사실: 가이어는 그보다 2년 전에 이미 아주 유명한 게임을 하나 더 발명했어요. 바로 트위스터예요.</p>
+<p>드디어 거실에서 놀아도 되는 공이 생긴 거예요.</p>
+<hr />
+<h2>2. 🏈 NFL 키커가 너프 미식축구공 발명을 도왔어요</h2>
+<p><img alt="맑은 하늘 높이 날아가는 너프 미식축구공, 미식축구 유니폼을 입고 너프 공을 든 채 웃는 남자아이, 그리고 해변에서 너프 미식축구공을 던지는 사람들" src="../images/02.jpg" />
+프레드 콕스는 NFL 미네소타 바이킹스의 키커였어요. 1969년에 레인 가이어와 함께 실내용 미식축구 게임을 들고 파커 브라더스를 찾아갔는데, 그게 바로 최초의 너프 공이 된 게임이에요.</p>
+<p>콕스는 그 아이디어를 계속 다듬었어요. 1972년에는 그가 개발한 너프 미식축구공이 ‘너푸프(Nerfoop)’라는 스펀지 농구 게임과 함께 나왔어요. 이 미식축구공은 <strong>금세 너프에서 가장 인기 있는 공</strong>이 됐어요.</p>
+<p>그때쯤 원래의 공에게는 이미 형님이 하나 생겼어요. 바로 ‘슈퍼 너프 볼’이에요.</p>
+<p>진짜 키커의 공에서 ‘아야!’만 쏙 뺀 거라고 생각해 보세요.</p>
+<hr />
+<h2>3. 🎈 최초의 너프 블래스터는 다트가 아니라 공을 쐈어요</h2>
+<p><img alt="한 장난감 수집가가 모은 옛날 너프 블래스트어볼 상자, 초록색 스펀지 공 두 개 옆에 놓인 스펀지 다트, 그리고 주황색 스펀지 다트를 가까이 찍은 모습" src="../images/03.jpg" />
+너프의 첫 블래스터인 블래스트어볼은 1989년에 나왔는데, 스펀지 공을 쐈어요. 첫 스펀지 다트 블래스터인 샤프슈터는 3년 뒤인 1992년에야 나왔어요.</p>
+<p>간단한 블래스터는 대부분 공기 펌프처럼 작동해요. 손잡이를 당기면 스프링이 눌려서 걸려요. 방아쇠를 당기면 스프링이 탁 풀리고 → 관 속으로 공기를 확 밀어내고 → <strong>그 공기가 탄알을 밀어내요</strong>.</p>
+<p>다트는 스프링에 닿지도 않아요. 빨대로 콩을 불어 날리듯, 공기 바람을 타고 날아가요.</p>
+<p>다시 말해, 너프는 다트보다 공 쏘는 법을 먼저 배운 거예요.</p>
+<hr />
+<h2>4. 🇺🇸 슈퍼 소커는 욕실에서 일어난 사고에서 시작됐어요</h2>
+<p><img alt="정장을 입은 발명가 로니 존슨, 작은 물놀이 풀 옆에서 커다란 슈퍼 소커를 든 남자아이, 그리고 보라색 지느러미가 달린 알록달록한 플라스틱 물총" src="../images/04.jpg" />
+1985년, 미국 공군과 NASA에서 일한 엔지니어 로니 존슨은 새로운 냉각 장치를 실험하고 있었어요. 실험 중에 욕실에서 엄청나게 센 물줄기가 뿜어져 나왔고, 그걸 보고 압력을 넣은 물총 아이디어를 떠올렸어요.</p>
+<p>그는 지하실에서 플라스틱 관, 투명한 플라스틱 판, 그리고 물통으로 쓸 <strong>2리터 페트병</strong>으로 시제품을 만들었어요. 1990년에 ‘파워 드렌처’라는 이름으로 나왔고, 1991년에 슈퍼 소커로 이름을 바꾼 뒤 TV 광고 덕분에 200만 개가 팔렸어요.</p>
+<p>슈퍼 소커는 지금까지 10억 달러 넘게 벌어들였고, 2010년부터는 너프 브랜드의 식구가 됐어요.</p>
+<p>한마디로, 물이 새어 버린 과학 실험이 여름 인기 장난감이 된 거예요.</p>
+<hr />
+<h2>5. 🇺🇸 대학생들이 너프 블래스터로 거대한 좀비 술래잡기를 만들었어요</h2>
+<p><img alt="캠퍼스 잔디밭에서 ‘인간 대 좀비’ 게임을 하는 대학생들, 너프 블래스터를 들고 공원을 걷는 참가자들, 그리고 도서관에서 주황색 좀비 머리띠를 한 참가자" src="../images/05.jpg" />
+‘인간 대 좀비’는 2005년 가을, 미국 가우처 칼리지 학생들이 만든 게임이에요. 처음에는 ‘좀비’가 한두 명뿐이에요. 좀비에게 잡힌 인간은 한 시간 뒤에 좀비가 돼요.</p>
+<p>인간은 둥글게 만 양말, 마시멜로, 스펀지 다트 블래스터로 맞서요. 맞은 좀비는 <strong>15분 동안 기절</strong> 상태가 돼서, 시간이 다 될 때까지 아무것도 못 해요. 참가자들에게는 밥 먹고 잠잘 수 있는 안전 구역도 있어요.</p>
+<p>그 뒤로 이 게임은 6개 대륙, 1,000곳이 넘는 곳에서 열렸고, 2013년에는 너프가 이 게임 팬들을 위한 블래스터 시리즈까지 내놓았어요.</p>
+<p>술래가 점점 늘어나는 술래잡기예요.</p>
+<hr />
+<h2>6. 🛍️ 어떤 너프 블래스터는 블랙 프라이데이에만 팔렸어요</h2>
+<p><img alt="탁자 위에 놓인 너프 롱샷과 다른 블래스터들, 삼각대 위에 선 너프 벌컨, 그리고 스펀지 다트와 블래스터 부품 더미" src="../images/06.jpg" />
+2009년 블랙 프라이데이, 그러니까 미국 추수감사절 다음 날의 큰 쇼핑 날에, 너프는 블래스터 세 개를 빨강, 검정, 회색으로 새로 칠했어요. 이 ‘레드 스트라이크’ 세트는 롱샷, 리콘, 벌컨이었어요.</p>
+<p><strong>딱 그 하루만</strong> 팔았기 때문에 수가 많지 않았어요. 지금은 아주 희귀하고 비싸서, 수집가들이 서로 갖고 싶어 해요.</p>
+<p>롱샷은 원래부터 인기였어요. 안에 아주 큰 플런저, 그러니까 스프링과 공기로 다트를 쏘는 부품이 숨어 있거든요.</p>
+<p>다트를 쏘는 한정판 운동화라고 생각해 보세요.</p>
+<hr />
+<h2>7. 🥏 너프 보텍스 블래스터는 벽에 튕기는 스펀지 원반을 쏴요</h2>
+<p><img alt="가게 진열대에 있는 너프 보텍스 프로톤 상자, 스펀지 전투를 앞두고 줄지어 놓인 보텍스 원반 블래스터들, 그리고 빙글빙글 도는 원반이 그려진 또 다른 보텍스 상자" src="../images/07.jpg" />
+2011년, 너프는 새로운 걸 시도했어요. 다트 대신 빙글빙글 도는 스펀지 원반을 쏘는 블래스터예요. 이 원반은 ‘엑스트라 롱 레인지(Xtra Long Range)’의 줄임말인 XLR 원반이라고 불러요.</p>
+<p>원반은 최대 20미터(65피트)까지 날 수 있었어요. 그 시절 N-스트라이크 블래스터의 다트보다 멀리 가는 거리로, 볼링 레인 하나 길이쯤이에요. 게다가 납작하고 빙빙 돌기 때문에 <strong>벽에 맞고 튕겨 나올</strong> 수 있어요.</p>
+<p>보텍스 블래스터 중 하나인 다이아트론은 한술 더 떠서, 한 번에 두 개를 쏠 수 있다고 광고했어요.</p>
+<p>한마디로, 방아쇠 달린 프리스비예요.</p>
+<hr />
+<h2>8. 🔋 래피드스트라이크는 돌아가는 바퀴 두 개 사이로 다트를 날려요</h2>
+<p><img alt="‘전동 연발 사격’이라고 적힌 상자 속 너프 래피드스트라이크, 사무실에서 스펀지 다트 세례를 맞는 두 사람, 그리고 하얀 탁자 위의 파란 스펀지 다트 세 개" src="../images/08.jpg" />
+모든 블래스터가 스프링을 쓰는 건 아니에요. 래피드스트라이크는 큰 C형 건전지 네 개로 모터 두 개를 돌리고, 각 모터가 바퀴 하나씩을 돌려요. 이걸 플라이휠이라고 해요.</p>
+<p>방아쇠를 당기면 모터가 달린 밀대가 다트 하나를 돌고 있는 두 바퀴 사이로 밀어 넣어요. 바퀴가 다트를 꽉 잡고 → 속도를 올려서 → <strong>총구 밖으로 휙 던져요</strong>.</p>
+<p>건전지로 움직이는 너프 블래스터는 대부분 이런 플라이휠을 써요.</p>
+<p>스펀지 다트용 꼬마 야구 피칭 머신이에요.</p>
+<hr />
+<h2>9. 📯 너프 메가 다트는 날아가면서 휘파람 소리를 내요</h2>
+<p><img alt="동그란 다트 드럼이 달린 커다란 주황색 너프 메가 마스토돈, 빨간 너프 메가 로토퓨리, 그리고 가게 진열대의 상자에 든 너프 메가 매그너스" src="../images/09.jpg" />
+너프의 메가 시리즈는 보통 다트보다 더 크고 굵은 빨간 다트를 쏴요. 너프는 이 다트가 최대 30미터(100피트)까지 난다고 광고하는데, 농구 코트 길이쯤이에요.</p>
+<p>게다가 소리도 나요. 메가 다트는 쏘면 공기를 가르며 <strong>휘파람 소리를 내도록 만들어져서</strong>, 맞을 사람이 다트가 오는 소리를 들을 수 있어요.</p>
+<p>나중에 너프는 더 크게 만든 메가 XL 다트도 내놓았는데, 보통 메가 다트보다 더 커요.</p>
+<p>다시 말해, 스스로 “나 간다!” 하고 외치는 다트예요.</p>
+<hr />
+<h2>10. 🧟 좀비 스트라이크 블래스터는 파티 스프레이를 뿌릴 수 있었어요</h2>
+<p><img alt="가게 진열대의 너프 좀비 스트라이크 블래스터 상자들, 톱날 무늬가 있는 초록색 좀비 스트라이크 크로스컷, 그리고 가게에 걸린 초록색 좀비 스트라이크 더블스트라이크" src="../images/10.jpg" />
+너프의 좀비 스트라이크 시리즈는 ‘인간 대 좀비’ 같은 좀비 술래잡기 게임 팬들을 위해 2013년에 나왔어요. 처음 나온 것들은 카우보이 장비처럼 생겼는데, 해머샷이라는 리볼버와 슬링파이어라는 레버식 소총이 있었어요. 나중 것들은 고철로 직접 만든 것 같은 모양이었어요.</p>
+<p>가장 기묘한 건 바이오스쿼드 블래스터였어요. 다트, 물, 아니면 ‘좀비 퇴치제’, 이렇게 세 가지 탄을 쏠 수 있었는데, 이 좀비 퇴치제는 <strong>파티용 끈 스프레이랑 아주 비슷해요</strong>. 다트는 펌프질로 쏘고, 물이나 끈 스프레이는 방아쇠를 당겨서 뿌렸어요.</p>
+<p>또 다른 좀비 스트라이크 장난감인 크로스파이어 보우는 2014년 영국 장난감 박람회에서 ‘최고의 액션 장난감’ 상을 받았어요.</p>
+<p>좀비 영화 의상을 입은 파티용 끈 스프레이예요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>너프 장난감은 말랑말랑한 걸로 너무 유명해서, 그 이름이 비디오 게임에서 동사가 됐어요. 게임 제작자가 무기나 캐릭터를 ‘너프’한다는 건, 너무 세서 약하게 만든다는 뜻이에요. 반대로 더 세게 만드는 건 ‘버프’라고 해요. 우리가 매일 쓰는 말 중에도 브랜드나 장난감 이름에서 시작된 게 많은데, 그것도 따로 한 장으로 만들면 정말 재미있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/39160147@N03/10830304296">The Very FIRST Nerf Branded Product, the Nerf Ball from 1969. With Mike Mozart (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/49503129802@N01/26242440">Nerf ball (flickr)</a> by rmahle, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/23206546@N04/7575954836">zippy&#x27;s ex-nerf ball (flickr)</a> by Rusty Clark ~ 100K Photos, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/57066639@N00/2210967115">Dramatic Nerf football II (flickr)</a> by dground, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/20705618@N00/10217263155">Nerf football + Briggs jersey = 1 happy 7 yr old #happybirthday (flickr)</a> by Jax House, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/57066639@N00/2211765468">Dramatic Nerf football I (flickr)</a> by dground, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#3: <a href="https://www.flickr.com/photos/39160147@N03/10830443185">Very FIRST Nerf Gun, the Nerf Blast-A-Ball from Mike Mozart&#x27;s Collection! (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Nerf_dart_and_balls_(2409039532).jpg">Nerf dart and balls (2409039532).jpg</a> by Helen Cook, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Nerf_Clip_System_Dart_(Nerf_Streamline_Dart).jpg">Nerf Clip System Dart (Nerf Streamline Dart).jpg</a> by Andrew Gould, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Lonnie_Johnson,_Office_of_Naval_Research_(crop).jpg">Lonnie Johnson, Office of Naval Research (crop).jpg</a> by Office of Naval Research, Public domain</li><li>#4: <a href="https://www.flickr.com/photos/26308915@N00/729779736">Paxton &amp; Super Soaker (flickr)</a> by mhanson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/37511568@N03/5653390473">Water guns (04) (flickr)</a> by Graham S Dean Photography, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Hvzplayers.jpg">Hvzplayers.jpg</a> by Maxistentialist, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:HvZ_Nerf_War.jpg">HvZ Nerf War.jpg</a> by OzAdr1an from Canberra, Australia, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#5: <a href="https://www.flickr.com/photos/95586566@N03/8725632541">Humans vs Zombies 2012 (flickr)</a> by Rod Library@UNI, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Nerf_Longshot_CS-6.JPG">Nerf Longshot CS-6.JPG</a> by unknown, Public domain</li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Nerf_N-Strike_Vulcan.jpeg">Nerf N-Strike Vulcan.jpeg</a> by JKDesigns, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#6: <a href="https://www.flickr.com/photos/7320302@N07/4712116676">Automatic NERF EBF-25 Turret (flickr)</a> by Adam Greig, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/39160147@N03/12572559335">Nerf Proton Vortex 2014 (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/20724439@N00/9158607432">#Nerf war ready #vortex #nerforsuitablealternatives #PicFrame (flickr)</a> by Dr Stephen Dann, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/39160147@N03/12573001194">Nerf Proton Vortex 2014 (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/39160147@N03/26781226772">Nerf Rapidstrike CS-18 (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/41898857@N04/8684058728">Suprise, hail of nerf darts (flickr)</a> by SparkFunElectronics, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/12173213@N00/25783270625">Nerf darts (flickr)</a> by matsuyuki, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/42405591@N02/22762113118">NERF N-Strike Elite MEGA Mastodon (flickr)</a> by Marco Hazard, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/42405591@N02/22762114718">NERF N-Strike Elite MEGA RotoFury (flickr)</a> by Marco Hazard, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/39160147@N03/12572736004">Nerf Mega Magnus (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/39160147@N03/26874709425">Nerf Zombie Strike Dominator and Crossbow (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/39160147@N03/26781248702">Nerf Zombie Strike Crosscut (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/39160147@N03/26840542146">Nerf Zombie Strike DoubleStrike (flickr)</a> by JeepersMedia, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

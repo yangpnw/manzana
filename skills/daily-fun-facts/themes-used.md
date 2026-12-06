@@ -72,3 +72,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-03 · Obscure and Hilarious Vending Machines · 2026-12-03-01-top-10-obscure-and-hilarious-vending-machines
 - 2026-12-04 · Everyday Life Hacks and the Science Behind Them · 2026-12-04-01-top-10-everyday-life-hacks-and-the-science-behind-them
 - 2026-12-05 · Most Nutritious Vegetables and Their Obscure Fun Facts · 2026-12-05-01-top-10-most-nutritious-vegetables-and-their-obscure-fun
+- 2026-12-06 · Weirdest Nerf Blasters and Associated Toys from History · 2026-12-06-01-top-10-weirdest-nerf-blasters-and-associated-toys-from
