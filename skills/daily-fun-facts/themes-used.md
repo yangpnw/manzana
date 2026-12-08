@@ -74,3 +74,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-05 · Most Nutritious Vegetables and Their Obscure Fun Facts · 2026-12-05-01-top-10-most-nutritious-vegetables-and-their-obscure-fun
 - 2026-12-06 · Weirdest Nerf Blasters and Associated Toys from History · 2026-12-06-01-top-10-weirdest-nerf-blasters-and-associated-toys-from
 - 2026-12-07 · Weirdest Pizza Flavors in the World · 2026-12-07-01-top-10-weirdest-pizza-flavors-in-the-world
+- 2026-12-08 · Foods Companies Made Famous to Sell Their Products · 2026-12-08-01-top-10-foods-companies-made-famous-to-sell-their-products

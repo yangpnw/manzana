@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 회사들이 제품을 팔려고 유명하게 만든 음식</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 회사들이 제품을 팔려고 유명하게 만든 음식</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 8일</span></p>
+<hr />
+<h2>1. 🇫🇷 세계에서 가장 유명한 맛집 안내서는 타이어 회사가 만들었어요</h2>
+<p><img alt="1900년에 나온 첫 미쉐린 가이드의 빨간 표지, 1929년 프랑스 미쉐린 가이드의 표지, 그리고 미쉐린 스타 식당의 고급 요리들을 모은 사진" src="../images/01.jpg" />
+1900년, 프랑스 전체에 자동차가 3,000대도 안 됐어요. 에두아르와 앙드레 미쉐린 형제는 타이어를 만들었으니, 더 많은 사람이 운전하길 바랐어요. 그래서 지도, 타이어 수리 요령, 정비소, 호텔, 주유소를 담은 운전자용 무료 안내서를 찍어서 거의 <strong>3만 5천 부</strong>를 나눠 줬어요.</p>
+<p>계획은 간단했어요. 운전을 많이 할수록 → 타이어가 더 닳고 → 타이어가 더 팔리니까요.</p>
+<p>그런데 반전이 있어요. 몇 년 뒤, 앙드레는 한 타이어 가게에서 무료 안내서가 작업대 다리 밑에 괴어져 있는 걸 봤어요. 사람은 돈을 낸 것만 진짜로 귀하게 여긴다고 생각한 앙드레는 1922년부터 안내서를 돈 받고 팔았어요. 식당 소개 부분이 큰 인기를 끌자 미쉐린은 비밀 평가원들을 뽑았고, 1926년부터 식당에 별을 주기 시작했어요. 별 세 개는 "일부러 여행을 떠날 만한 곳"이라는 뜻이에요.</p>
+<p>한마디로, 타이어 회사가 세계에서 가장 유명한 음식 평론가가 된 거예요.</p>
+<hr />
+<h2>2. 🇺🇸 베이컨과 달걀이 미국의 대표 아침밥이 된 건 광고 전문가 덕분이에요</h2>
+<p><img alt="커피잔 옆 토스트 위에 올린 달걀프라이와 베이컨, 와플 옆에 놓인 스크램블드에그와 베이컨 한 접시, 그리고 달걀프라이, 베이컨, 소시지, 콩, 토마토가 담긴 한 접시" src="../images/02.jpg" />
+에드워드 버네이스는 미국의 광고·홍보 전문가였고, 유명한 마음 의사 지그문트 프로이트의 조카였어요. 그는 베이컨을 더 많이 파는 일을 맡았는데, 그때 미국 사람들은 대부분 아침을 아주 조금 먹었어요. 커피 한 잔, 어쩌면 빵 하나, 그리고 오렌지 주스 정도였죠.</p>
+<p>그래서 버네이스는 자기 주치의에게 물어봤고, 의사는 아침을 든든히 먹는 게 더 건강하다고 했어요. 그다음 그 의사에게 <strong>다른 의사 5,000명</strong>에게 편지를 써서 동의하는지 물어봐 달라고 했어요. 약 4,500명이 그렇다고 답했어요.</p>
+<p>전국의 신문에 "의사 4,500명, 아침을 더 든든히 먹으라고 권해" 같은 제목이 실렸고, 기사들은 베이컨과 달걀이 아침 식사의 중심이 돼야 한다고 했어요. 그러자 베이컨 판매가 늘었어요.</p>
+<p>광고가 써 준 아침 메뉴판이라고 생각해 보세요.</p>
+<hr />
+<h2>3. 🇨🇭 스위스의 국민 음식은 치즈 단체가 밀어줬어요</h2>
+<p><img alt="제네바에서 빵 조각과 함께 나온 빨간 냄비의 치즈 퐁뒤, 녹은 치즈에 찍고 있는 빵 한 조각, 그리고 스위스의 식탁 위에 빵과 함께 차려진 퐁뒤 한 세트" src="../images/03.jpg" />
+치즈 퐁뒤는 치즈와 와인을 함께 녹인 냄비를 여럿이 같이 쓰면서, 긴 포크에 빵을 꽂아 찍어 먹는 음식이에요. 오랫동안 이건 스위스에서 프랑스어를 쓰는 지역의 지방 음식일 뿐이었어요.</p>
+<p>그러다 스위스 치즈 연합이 등장했어요. 1914년부터 1999년까지 나라의 치즈를 관리한 단체예요. 스위스는 원래 <strong>1,000가지가 넘는 치즈</strong>를 만들었는데, 이 단체는 그중 일곱 가지만 밀어줬어요. 그러자 곧 새로운 문제가 생겼어요. 치즈는 너무 많은데 살 사람이 모자랐거든요.</p>
+<p>해결책은 퐁뒤였어요. 1930년대에 이 단체는 퐁뒤를 스위스의 국민 음식으로 홍보하고, 1939년 뉴욕 세계 박람회에서 선보였고, 나중에는 군부대에 퐁뒤 세트까지 보냈어요. 1981년의 한 광고 문구는 줄여서 "figugegl"이라고 불렸는데, "퐁뒤는 맛있고 기분을 좋게 해 준다"는 뜻이에요.</p>
+<p>치즈를 팔려던 홍보가 나라를 대표하는 음식이 된 거예요.</p>
+<hr />
+<h2>4. 🇺🇸 라이스 크리스피 트리츠는 시리얼 회사 부엌에서 태어났어요</h2>
+<p><img alt="접시에 담긴 네모난 라이스 크리스피 트리츠, 기름종이를 깐 팬에 가득 찬 트리츠, 그리고 네모난 트리츠 한 조각" src="../images/04.jpg" />
+라이스 크리스피 트리츠는 1939년, 켈로그에서 일하던 말리타 젠슨과 밀드레드 데이가 미시간주 배틀크리크에 있는 회사 부엌에서 만들었어요. 시리얼을 더 많이 팔려고 만든 간식이에요.</p>
+<p>만드는 법은 녹인 버터와 마시멜로를 시리얼에 섞기만 하면 돼요. 1950년 버전은 <strong>라이스 크리스피 5컵</strong>, 마시멜로 반 파운드, 버터 4분의 1컵이 들어갔어요. 켈로그는 이 조리법을 슈퍼마켓과 신문 광고에 실었어요.</p>
+<p>수십 년 동안 사람들은 이걸 집에서 만들어 먹었어요. 켈로그가 포장된 완제품을 팔기 시작한 건 1995년, 조리법이 나오고 56년이나 지난 뒤였어요.</p>
+<p>다시 말해, 이 디저트는 사실 먹을 수 있는 시리얼 광고였어요.</p>
+<hr />
+<h2>5. 🇺🇸 첵스 파티 믹스는 잡지 광고 속 조리법에서 시작됐어요</h2>
+<p><img alt="프레첼 스틱과 견과류가 들어간 집에서 만든 첵스 파티 믹스를 가까이 찍은 모습, 호밀 칩과 베이글 조각이 섞인 가게표 첵스 믹스 한 무더기, 그리고 첵스 시리얼, 치리오스, 프레첼로 만든 믹스" src="../images/05.jpg" />
+랄스턴 퓨리나라는 회사는 작은 네모 모양의 첵스 시리얼을 팔았어요. 1952년, 이 회사는 ‘라이프’ 잡지에 광고를 냈는데, 거기에 휘트 첵스와 라이스 첵스로 만드는 파티 간식 조리법이 들어 있었어요.</p>
+<p>시리얼 상자에도 조리법이 찍혀 있어서, 이 간식을 만들려면 시리얼을 사야 했어요. 1958년에 콘 첵스가 나오자 그것도 조리법에 들어갔어요.</p>
+<p>사람들은 <strong>30년 넘게</strong> 이 간식을 집에서 만들어 먹었고, 봉지에 든 완제품은 1985년에야 나왔어요. 첵스를 팔지 않는 캐나다에서는 집에서 만든 버전을 ‘너츠 앤드 볼츠’(나사와 볼트)라고 불러요.</p>
+<p>아침밥을 팔려고 태어난 간식이에요.</p>
+<hr />
+<h2>6. 🇺🇸 그린빈 캐서롤은 통조림 수프를 팔려고 만들어졌어요</h2>
+<p><img alt="바삭한 튀긴 양파를 올린 그린빈 캐서롤, 크림이 듬뿍 든 그린빈 캐서롤 한 그릇, 그리고 하얀 그릇에 구운 그린빈과 양파 캐서롤" src="../images/06.jpg" />
+1955년, 도카스 라일리는 뉴저지주 캠던에 있는 캠벨 수프 회사의 부엌에서 일했어요. 회사의 수프를 쓰는 요리법을 만드는 게 라일리가 맡은 일이었어요. 라일리는 껍질콩에 크림 오브 머시룸 수프를 섞고, 위에 바삭한 튀긴 양파를 올렸어요.</p>
+<p>처음 이름은 ‘그린 빈 베이크’였고, 조리법이 수프 캔에 바로 찍혀 나왔어요. 1960년대에는 추수감사절 곁들이 요리로 인기를 끌었어요.</p>
+<p>지금 캠벨은 자기네 <strong>크림 오브 머시룸 수프의 약 40퍼센트</strong>가 이 요리 하나에 쓰이고, 해마다 추수감사절 저녁 약 2천만 끼에 이 요리가 오른다고 해요. 2002년, 라일리는 처음 쓴 조리법 카드를 미국 국립 발명가 명예의 전당에 기증했어요.</p>
+<p>한마디로, 수프 캔 라벨 하나가 명절 전통을 만든 거예요.</p>
+<hr />
+<h2>7. 🇬🇧 ‘전통’ 농부의 점심은 사실 치즈 홍보였어요</h2>
+<p><img alt="빵, 치즈, 샐러드, 돼지고기 파이를 올린 농부의 점심 나무판, 도마 위에 늘어놓은 농부의 점심 재료, 그리고 머그잔 옆 접시에 담긴 빵과 치즈" src="../images/07.jpg" />
+농부의 점심(플라우먼스 런치)은 영국 펍에서 파는 간단한 식사로, 빵과 치즈에 양파 절임이나 피클을 곁들여요. 농부들이 몇백 년 동안 먹어 온 음식처럼 들리죠. 하지만 이 이름이 퍼진 건 <strong>1950년대</strong>예요.</p>
+<p>제2차 세계 대전 동안 영국에서는 치즈가 배급제였어요(한 사람이 조금씩만 받을 수 있었어요). 배급이 끝나자 ‘치즈 뷰로’라는 홍보 단체가 치즈를 더 팔려고 펍에서 농부의 점심을 밀기 시작했어요. 1960년대에는 우유 마케팅 위원회가 이걸 전국에 퍼뜨렸어요.</p>
+<p>사람들은 수백 년 전부터 여관에서 빵과 치즈를 먹었어요. 홍보하는 사람들은 거기에 귀에 쏙 들어오고 옛날 느낌 나는 이름을 붙였을 뿐이에요.</p>
+<p>오래된 전통에 새 이름표를 붙였다고 생각해 보세요.</p>
+<hr />
+<h2>8. 🇯🇵 일본에서는 크리스마스 저녁이 KFC예요</h2>
+<p><img alt="산타 옷을 입은 커넬 샌더스 동상, 크리스마스 장식을 한 일본의 KFC 매장, 그리고 도쿄 아키하바라의 KFC 매장" src="../images/08.jpg" />
+1970년, 오카와라 다케시는 일본의 첫 KFC 매장을 맡고 있었어요. 그때 일본에는 크리스마스 전통이 별로 없었어요. 그래서 오카와라는 미국식 칠면조 저녁 대신 먹을 크리스마스 식사로 프라이드치킨 ‘파티 바렐’을 팔기 시작했어요.</p>
+<p>1974년, KFC 재팬은 <strong>크리스마스엔 켄터키</strong>라는 광고로 이 아이디어를 전국에 퍼뜨렸어요. 그리고 성공했어요. 크리스마스에 KFC를 먹는 게 일본 곳곳에서 흔한 풍습이 됐어요.</p>
+<p>지금은 규모가 엄청나서, 2019년 일본 KFC의 크리스마스 매출이 1년 전체 매출의 5% 가까이나 됐어요.</p>
+<p>치킨 가게가 비어 있던 크리스마스 전통 자리를 채운 거예요.</p>
+<hr />
+<h2>9. 🇯🇵 일본의 행운 김밥은 편의점이 퍼뜨렸어요</h2>
+<p><img alt="일본 가게에서 포장해 파는 에호마키, 집에서 만든 굵은 김초밥 여러 줄, 그리고 세쓰분을 위해 포장한 행운의 김초밥" src="../images/09.jpg" />
+세쓰분은 <strong>2월 3일</strong> 무렵에 열리는 일본의 명절로, 옛 달력으로 봄이 시작되기 바로 전날이에요. 오사카 지역 사람들은 이날 에호마키(썰지 않은 굵은 김초밥)를 먹어요.</p>
+<p>규칙이 재미있어요. 그해의 행운의 방향을 바라보고, 김초밥 한 줄을 통째로 말없이 먹으면서 좋은 한 해를 빌어요.</p>
+<p>오랫동안 이건 주로 그 지역의 풍습이었어요. 그러다 1989년, 일본의 한 편의점 체인이 이 김초밥에 ‘에호마키’라는 이름을 붙여 팔기 시작했고, 아마 이렇게 이 이름이 일본 전체로 퍼졌을 거예요. 슈퍼마켓과 편의점이 계속 홍보하면서 풍습도 함께 퍼져 나갔어요.</p>
+<p>다시 말해, 가게들이 동네의 행운 간식을 전국 간식으로 만든 거예요.</p>
+<hr />
+<h2>10. 🇰🇷 한국에는 초콜릿 과자 막대만을 위한 날이 있어요</h2>
+<p><img alt="초콜릿을 입힌 빼빼로가 나란히 놓인 모습, 아몬드를 묻힌 빼빼로 한 무더기, 그리고 아몬드 빼빼로 한 개를 가까이 찍은 모습" src="../images/10.jpg" />
+빼빼로는 롯데에서 만드는 과자로, 가는 과자 막대에 초콜릿을 입힌 거예요. 해마다 <strong>11월 11일</strong>(11/11)이 되면 한국 사람들은 서로 빼빼로를 주고받아요. 날짜에 있는 1 네 개가 빼빼로 네 개처럼 보이거든요.</p>
+<p>정확히 어떻게 시작됐는지는 아무도 몰라요. 1983년에 두 여중생이 키가 크고 날씬해지길 바라며 빼빼로를 주고받았다는 이야기가 있어요. 이 이야기를 의심하는 사람도 있지만, 롯데는 1997년부터 이 이야기로 빼빼로 데이를 홍보했어요.</p>
+<p>효과가 정말 커서, 2012년 롯데는 1년 매출의 50%를 이 하루에 올렸어요. 그냥 마케팅 수법일 뿐이라고 말하는 사람들도 있고, 대신 가래떡(길쭉한 흰 떡)을 주고받자고 하는 사람들도 있어요.</p>
+<p>과자 막대 모양을 한 밸런타인데이예요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>미쉐린 가이드는 전쟁에도 나갔어요. 1944년, 연합군은 미쉐린에 1939년판 프랑스 가이드를 군인들을 위해 다시 찍어 달라고 했어요. 그 지도가 당시 구할 수 있는 것 중 가장 좋고 가장 최신이라고 여겨졌거든요. 운전자들이 타이어 가게와 식당을 찾도록 만든 책이 군인들 손에 들어간 거예요. 전쟁 때 뜻밖에 큰 도움이 된 일상 물건들도 따로 한 장으로 만들면 정말 재미있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Guidem_michelin_1900.jpg">Guidem michelin 1900.jpg</a> by Unknown authorUnknown author, Public domain</li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Guide_michelin_1929_couverture_2.png">Guide michelin 1929 couverture 2.png</a> by File:Guide michelin 1929 couverture.png: User:Trou 1st derivative work: Guide_michelin_1929_couverture-edit.png: User:Eric CLEMENS 2nd derivative work: User:Neumeier, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Dishes_made_by_Michelin_star_restaurants.jpg">Dishes made by Michelin star restaurants.jpg</a> by All pictures made by Charles Haynes except File:Jacques Lameloise DSCF6546.jpg made by User:Arnaud 25, File:Sound Of The Sea.jpg made by andrew and File:Salmon in Licorice Gel.jpg made by misskoslow., <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/58301516@N00/40272987013">The last bacon and egg breakfast at Flagstaff before moving out the Monday after (flickr)</a> by David Jackmanson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:2018-07-21_06_21_04_Scrambled_eggs,_bacon_and_a_waffle_served_as_part_of_breakfast_at_the_Ramada_by_Wyndham_Rochelle_Park_Near_Paramus_in_Rochelle_Park_Township,_Bergen_County,_New_Jersey.jpg">2018-07-21 06 21 04 Scrambled eggs, bacon and a waffle served as part of breakfast at the Ramada by Wyndham Rochelle Park Near Paramus in Rochelle Park Township, Bergen County, New Jersey.jpg</a> by Famartin, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:English_breakfast_-_bacon,_egg,_sausage,_beans,_mushrooms_and_tomatoes.jpg">English breakfast - bacon, egg, sausage, beans, mushrooms and tomatoes.jpg</a> by Acabashi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG">Swiss cheese fondue.JPG</a> by Brücke-Osteuropa, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#3: <a href="https://www.flickr.com/photos/27346873@N04/14797910101">Cheese Fondue (flickr)</a> by Javcon117*, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Full_cheese_fondue_set_-_in_Switzerland.JPG">Full cheese fondue set - in Switzerland.JPG</a> by EquatorialSky at English Wikipedia, Public domain</li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:RKTsquares.jpg">RKTsquares.jpg</a> by ImGz, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Krispietreat.jpg">Krispietreat.jpg</a> by ImGz, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:2020-03-29_03_01_20_A_Rice_Krispies_Treat_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg">2020-03-29 03 01 20 A Rice Krispies Treat in the Dulles section of Sterling, Loudoun County, Virginia.jpg</a> by Famartin, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://www.flickr.com/photos/46286575@N00/6506552919">Chex Party Mix (flickr)</a> by Pen Waggener, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Chex-Mix-Pile.jpg">Chex-Mix-Pile.jpg</a> by Evan-Amos, Public domain</li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Chex_Mix_Party_Mix.jpg">Chex Mix Party Mix.jpg</a> by ParentingPatch, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Green_bean_casserole.jpg">Green bean casserole.jpg</a> by Rick Kimpel from Spring, TX, USA, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/73534135@N00/3063849589">Green Bean Casserole (flickr)</a> by LaurenKates, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/58819758@N00/1711741612">Green Bean Casserole (flickr)</a> by arnold | inuyaki, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:An_Elsecar_Ploughman%27s_Lunch.jpg">An Elsecar Ploughman&#x27;s Lunch.jpg</a> by Glammmur, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/44282411@N04/8576723975">The Makings of a Ploughman&#x27;s Lunch (flickr)</a> by LearningLark, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Ploughmans_lunch.jpg">Ploughmans lunch.jpg</a> by Clothahump (talk), Public domain</li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Colonel_Sanders_Santa_(4137712229).jpg">Colonel Sanders Santa (4137712229).jpg</a> by rumpleteaser from Nagoya, Japan, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:KFC_interior_in_Japan_Christmas_2015.jpg">KFC interior in Japan Christmas 2015.jpg</a> by kennejima, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Kentucky_Fried_Chicken_Akihabara_-_west_side_(2010-09-25_17.19.39).jpg">Kentucky Fried Chicken Akihabara - west side (2010-09-25 17.19.39).jpg</a> by street viewer, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Ehomaki_2024.jpg">Ehomaki 2024.jpg</a> by Mr.ちゅらさん, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Eho-maki_by_zenjiro.jpg">Eho-maki by zenjiro.jpg</a> by zenjiro, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Ehou-maki_(4327267410).jpg">Ehou-maki (4327267410).jpg</a> by emi moriya from Tokyo, Japan, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Lotte_pepero_original_chocolate_flavored_biscuit_sticks.jpg">Lotte pepero original chocolate flavored biscuit sticks.jpg</a> by Fumikas Sagisavas, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Pepero-Almond-Sticks.jpg">Pepero-Almond-Sticks.jpg</a> by Evan-Amos, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:LOTTE_PEPERO_ALMOND_CHINA_VERSION_(4).jpg">LOTTE PEPERO ALMOND CHINA VERSION (4).jpg</a> by Dinkun Chen, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li></ol></details>
+</main>
+</body>
+</html>
