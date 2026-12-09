@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 사람과 동물 몸속에 숨은 과학</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 사람과 동물 몸속에 숨은 과학</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 9일</span></p>
+<hr />
+<h2>1. 🦷 치아는 아주 작은 밧줄로 턱뼈에 매달려 있어요</h2>
+<p><img alt="치과 엑스레이 사진과 사람 두개골과 이를 그린 옛 그림" src="../images/01.jpg" />
+치아는 턱뼈에 붙어 있거나 뼈랑 하나로 붙어 있는 게 아니에요. 이뿌리는 뼈에 난 작은 구멍에 들어앉아 있고, <strong>치주인대</strong>가 꽉 잡아 주고 있어요. 치주인대는 질긴 섬유가 모인 층인데, 한쪽은 이뿌리를, 다른 쪽은 뼈를 붙잡아요.</p>
+<p>이 쿠션은 아주 얇아요. 0.15~0.38mm 정도로, 프린터 종이 두 장에서 네 장 정도 겹친 두께예요. 섬유 대부분이 비스듬하게 뻗어 있어서, 꽉 깨물면 섬유가 팽팽하게 당겨지면서 이가 뼈 속으로 쾅 박히지 않게 막아 줘요.</p>
+<p>그리고 여기서 반전! 이게 바로 치아 교정기가 효과 있는 이유예요. 이를 몇 달 동안 살살 밀면, 눌리는 쪽 뼈는 녹아 없어지고 당겨지는 쪽에는 새 뼈가 생겨요. 그래서 이가 턱뼈 속을 천천히 걸어서 옮겨 가요.</p>
+<p>이 하나하나가 자기만의 해먹에 누워 있다고 생각해 보세요.</p>
+<hr />
+<h2>2. ☕ 혀는 사실 커피 맛도, 초콜릿 맛도 못 느껴요</h2>
+<p><img alt="에스프레소 한 잔, 다크 초콜릿 바, 그리고 커피와 브라우니" src="../images/02.jpg" />
+혀가 느끼는 건 딱 다섯 가지예요. 단맛, 짠맛, 신맛, 쓴맛, 그리고 감칠맛(우마미)이요. 혀한테 블랙커피는 그냥 "쓴맛"이고, 다크 초콜릿은 "쓴맛에 단맛 조금"이에요.</p>
+<p>진짜 "커피 맛"과 "초콜릿 맛"은 코의 뒷문으로 들어와요. 씹고 삼키는 동안 냄새 분자가 입 안쪽에서 코로 올라가거든요. 이걸 <strong>비후각</strong>(입 뒤쪽에서 코로 맡는 냄새)이라고 하고, 뇌가 이걸 혀의 맛이랑 섞어서 하나의 풍미로 만들어요. 코에는 냄새 센서가 약 400가지나 있지만, 혀에는 맛이 다섯 가지뿐이에요.</p>
+<p>한번 해 보세요. 코를 막고 초콜릿을 한 조각 먹어 보면, 초콜릿 향은 사라지고 그냥 달고 쓴 맛만 남아요. 손을 떼야 다시 돌아오죠. 감기 걸렸을 때 좋아하는 음식도 밍밍한 게 바로 이 때문이에요.</p>
+<p>결국 우리는 맛을 거의 코로 느끼는 셈이에요.</p>
+<hr />
+<h2>3. 🍋 서아프리카의 작은 열매가 레몬을 달게 만들어요</h2>
+<p><img alt="덤불에 달린 빨간 기적의 열매" src="../images/03.jpg" />
+기적의 열매는 서아프리카에서 온 작고 빨간 열매예요. 그 자체로는 별로 달지 않지만, <strong>미라쿨린</strong>이라는 단백질이 들어 있어서 혀의 단맛 센서에 착 달라붙어요.</p>
+<p>평소에는 미라쿨린이 그냥 센서를 막고 가만히 있어요. 그런데 레몬을 한 입 깨물면 신맛이 스위치를 켜요. 단맛 센서가 작동해서 신 음식이 달게 느껴지는 거예요. 이 마법은 30분쯤에서 두 시간까지 가고, 침이 씻어 내면 끝나요.</p>
+<p>서아프리카에서는 이 열매로 야자술이나 시큼해진 옥수수빵을 달게 만들어 먹었어요. 약 300년 전인 1725년에는 프랑스 탐험가 슈발리에 데 마르셰(Chevalier des Marchais)가 현지 사람들이 밥 먹기 전에 이 열매를 씹는다고 기록했어요.</p>
+<p>한마디로, 혀를 속이는 치트키예요.</p>
+<hr />
+<h2>4. 🐱 고양이는 단맛을 전혀 못 느껴요</h2>
+<p><img alt="혀를 내밀고 하품하는 고양이, 까슬까슬한 고양이 혀를 가까이 찍은 사진, 입맛을 다시는 고양이" src="../images/04.jpg" />
+집고양이부터 야생 고양이까지, 모든 고양이는 단맛 센서를 만드는 유전자가 똑같이 고장 나 있어요. 단맛 미뢰가 설탕 분자를 붙잡지 못해서, 과자도 고양이한테는 별 감흥이 없어요.</p>
+<p>미뢰 수도 우리보다 훨씬 적어요. 약 470개인데, 사람 혀에는 수천 개가 있거든요. 대신 고양이의 감칠맛(고기 맛) 센서는 우리랑 다르게 맞춰져 있어서, 특히 참치에 많이 들어 있는 물질에 반응해요. 고양이가 참치에 사족을 못 쓰는 큰 이유예요.</p>
+<p>그럼 우유 한 접시는요? 다 큰 고양이는 대부분 우유 속 당을 잘 소화하지 못하고, 많은 고양이가 단 음식을 아예 피해요.</p>
+<p>고양이 혀는 "고기만 먹는 메뉴"에 딱 맞게 만들어졌어요.</p>
+<hr />
+<h2>5. 🐟 메기는 그냥 헤엄치는 혀예요</h2>
+<p><img alt="바닥에서 쉬는 메기, 수초 사이에서 긴 수염을 단 메기, 샘물에서 헤엄치는 메기들" src="../images/05.jpg" />
+메기는 영어로 catfish(고양이 물고기)인데, 입 주변에 고양이 수염처럼 생긴 긴 수염 때문에 붙은 이름이에요. 덩치 큰 메기들은 몸 전체에 맛 센서가 있는데, 그 수염에 가장 빽빽하게 모여 있어요.</p>
+<p>그래서 메기는 스치는 건 뭐든 "맛보고", 물속을 떠다니는 화학 물질 냄새도 맡아요. 메기한테는 맛이 먹이를 찾는 가장 중요한 방법이에요. 다른 물고기들이 눈으로 하는 일을 맛으로 하는 거죠.</p>
+<p>그래서 많은 메기가 눈이 작고, 땅속 물로 들어가 살게 된 몇몇 종은 아예 눈을 잃고 동굴 물고기가 됐어요.</p>
+<p>부엌을 그냥 걸어서 지나가기만 해도 부엌 전체를 맛본다고 상상해 보세요.</p>
+<hr />
+<h2>6. 🦋 나비는 발로 맛을 봐요</h2>
+<p><img alt="과일을 먹는 나비들, 꽃에 앉은 나비, 거북이 눈물을 마시는 나비들" src="../images/06.jpg" />
+나비의 맛 센서는 발과 입 옆의 작은 더듬이 같은 수염(입수염)에 있어요. 꽃이나 과일 조각에 내려앉으면, 그냥 서 있기만 해도 맛이 느껴져요.</p>
+<p>맛이 괜찮으면 긴 빨대 같은 입, <strong>주둥이</strong>를 쭉 펴요. 안 쓸 때는 정원용 호스처럼 돌돌 말아 둬요.</p>
+<p>네발나비과 나비들은 앞다리 한 쌍이 너무 작아서, 다리 네 개로만 걸어 다녀요.</p>
+<p>저녁밥을 발로 밟아 보고 맛을 아는 거랑 비슷해요.</p>
+<hr />
+<h2>7. 🦫 비버 이빨은 철이 들어 있어서 주황색이에요</h2>
+<p><img alt="주황색 앞니가 있는 비버 두개골, 풀밭의 비버, 박물관에 있는 비버 두개골들" src="../images/07.jpg" />
+비버 앞니는 두꺼운 법랑질로 덮여 있는데, <strong>철</strong> 성분 때문에 주황색이나 붉은 갈색을 띠어요. 끌처럼 생긴 앞니 네 개는 평생 자라요. 날마다 나무를 갉아 먹는 동물한테는 정말 다행이죠.</p>
+<p>아래 앞니의 뿌리는 아래턱 전체 길이만큼이나 길어요. 그리고 비버는 앞니 뒤에서 입술을 다물 수 있어서, 물속에서 갉아도 강물을 한가득 마시지 않아요.</p>
+<p>비버 이는 모두 20개예요. 앞쪽의 끌 네 개, 그리고 뒤쪽에 구불구불한 주름이 있어서 딱딱한 나무 음식을 가는 어금니들이요.</p>
+<p>쉽게 말해, 끝에 철을 씌운 절대 닳아 없어지지 않는 나무 끌이에요.</p>
+<hr />
+<h2>8. 🐚 삿갓조개 이빨은 거미줄보다 튼튼해요</h2>
+<p><img alt="바닷가 바위에 딱 붙어 있는 삿갓조개들" src="../images/08.jpg" />
+삿갓조개는 원뿔 모양 껍데기를 가진 작은 바다 고둥인데, 바위에 착 달라붙어 살아요. 바위의 조류를 <strong>치설</strong>로 긁어 먹어요. 치설은 혀처럼 생긴 띠인데, 작은 이빨이 100줄 넘게 늘어서 있어요.</p>
+<p>이 이빨 안에는 침철석이라는 철 광물이 아주 가는 섬유 모양으로 꽉 차 있어요. 유럽삿갓조개의 이빨은 끊어지기 전까지 약 6.5GPa의 당기는 힘을 버티는데, 거미줄은 많아야 약 4.5GPa예요. 그러니까 약 45% 더 튼튼하고, 지금까지 알려진 생물이 만든 재료 중 가장 튼튼해요.</p>
+<p>그래도 바위를 긁다 보면 닳기 때문에, 맨 앞 10줄만 일을 해요. 약 47시간(이틀)마다 새 줄이 하나씩 자라서 컨베이어 벨트처럼 앞으로 밀려 나오고, 낡은 이빨은 버려져요.</p>
+<p>이틀마다 저절로 새것으로 바뀌는 쇠 손톱 줄이라고 생각해 보세요.</p>
+<hr />
+<h2>9. 🦈 상어는 평생 이빨을 30,000개나 갈아 치워요</h2>
+<p><img alt="백상아리 이빨 클로즈업, 귀상어 턱뼈, 거대한 상어 화석 턱" src="../images/09.jpg" />
+우리 이와 달리, 상어 이빨은 뼈에 박혀 있지 않고 잇몸에 붙어 있어요. 예비 이빨이 턱 안쪽 홈에서 줄줄이 자라나서 컨베이어 벨트처럼 계속 앞으로 나와요.</p>
+<p>앞니가 부러지거나 빠지면 뒤에 있던 이빨이 앞으로 나오는데, 하루 만에 채워지기도 해요. 상어는 일주일에 적어도 한 개씩 이빨을 잃고, 어떤 상어는 평생 30,000개 넘게 빠져요. 어른 이 전체 세트로 치면 약 940세트예요.</p>
+<p>쿠키커터상어는 예외예요. 한 개씩 바꾸는 대신, 한 줄을 통째로 한꺼번에 갈아요.</p>
+<p>다시 말해, 상어 입은 이빨이 끝없이 나오는 자판기예요.</p>
+<hr />
+<h2>10. 🐘 코끼리는 어금니가 여섯 세트뿐이고, 그게 끝이에요</h2>
+<p><img alt="코끼리 어금니, 걸어가는 아시아코끼리, 코끼리 어금니 모형" src="../images/10.jpg" />
+코끼리는 우리처럼 밑에서 새 이가 올라오지 않아요. 새 어금니가 턱 맨 뒤에서 생겨서 천천히 앞으로 밀고 나오고, 닳은 이는 앞쪽으로 밀려 빠져요.</p>
+<p>첫 세트는 두세 살 때 빠져요. 그다음은 대략 4~6살, 9~15살, 18~28살, 그리고 마지막으로 40대 초반에 바뀌어요.</p>
+<p>그 마지막 세트, 보통 여섯 번째 세트로 남은 평생을 버텨야 해요. 이마다 식물을 갈기 위한 고리 모양 주름이 있는데, 아프리카코끼리는 그 주름이 마름모에 더 가까워요.</p>
+<p>자동차 한 대에 평생 타이어 여섯 세트만 주는 거랑 같아요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>학교에서 배운 "혀 지도", 혀끝은 단맛이고 뒤쪽은 쓴맛이라는 그 그림은 틀렸어요. 혀의 어느 부분이든 모든 맛을 다 느낄 수 있거든요. 이 지도는 1901년 독일의 데이비드 헤니히(David Hänig)가 쓴 논문에서 나왔는데, 그 논문은 아주 작은 민감도 차이만 발견했어요. 1942년 하버드 심리학자 에드윈 보링(Edwin Boring)이 그 그래프를 다시 그렸고, 다른 저자들이 이걸 구역마다 한 가지 맛만 느낀다고 잘못 읽었어요. 그래서 학교에서는 1990년대 말까지 이 실수를 가르쳤어요. 과학 시간에 배운 "사실" 중에는 알고 보니 잘못된 것들이 꽤 많아요. 다음에 하나씩 찾아보면 멋진 목록이 될 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/15977536@N06/5443947055">Dental X-ray (flickr)</a> by icethim, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Inside_and_outside_view_of_human_skull_Wellcome_V0008808.jpg">Inside and outside view of human skull Wellcome V0008808.jpg</a> by unknown, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#1: <a href="https://www.flickr.com/photos/87569910@N00/456498004">Dental X-Ray (flickr)</a> by schoschie, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Espresso_Coffee_01.jpg">Espresso Coffee 01.jpg</a> by Jubair1985, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg">Green and Black&#x27;s dark chocolate bar 2.jpg</a> by Mx. Granger, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://www.flickr.com/photos/64401168@N00/12324303755">Coffee and a brownie (flickr)</a> by Average Jane, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Synsepalum_Dulcificum_-_Miracle_Fruit_Farm.JPG">Synsepalum Dulcificum - Miracle Fruit Farm.JPG</a> by MiracleFruitFarm, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Synsepalum_dulcificum_-miracle_fruit_-_Vijayanrajapuram_05.jpg">Synsepalum dulcificum -miracle fruit - Vijayanrajapuram 05.jpg</a> by Vijayanrajapuram, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Synsepalum_dulcificum_-miracle_fruit_-_Vijayanrajapuram_01.jpg">Synsepalum dulcificum -miracle fruit - Vijayanrajapuram 01.jpg</a> by Vijayanrajapuram, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Cat_tongue_teeth_yawn.jpg">Cat tongue teeth yawn.jpg</a> by Arria Belli, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Cat_tongue_macro.jpg">Cat tongue macro.jpg</a> by Jennifer Leigh, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Tabby_cat_licking.jpg">Tabby cat licking.jpg</a> by RussianA, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:It%27s_a_small_catfish_(33690308664).jpg">It&#x27;s a small catfish (33690308664).jpg</a> by USFWS/Southeast, Public domain</li><li>#5: <a href="https://www.flickr.com/photos/50457550@N00/2857177161">whiskered (flickr)</a> by Genista, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Blue_catfish_at_Silver_Springs_-_DPLA_-_932453479f8583355425b5e25984f506.jpg">Blue catfish at Silver Springs - DPLA - 932453479f8583355425b5e25984f506.jpg</a> by Garst, Warren, 1922-2016, photographer, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Butterflies_feeding_on_fruit.jpg">Butterflies feeding on fruit.jpg</a> by Gogerr, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://www.flickr.com/photos/94359914@N06/43414524851">Butterfly Feeding on Nectar (flickr)</a> by John Brighenti, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:A_butterfly_feeding_on_the_tears_of_a_turtle_in_Ecuador.jpg">A butterfly feeding on the tears of a turtle in Ecuador.jpg</a> by amalavida.tv (Dirección de Información Turística del Ministerio de Turismo del Ecuador), <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Castor_canadensis_(North_American_beaver)_skull_3_(32633249927).jpg">Castor canadensis (North American beaver) skull 3 (32633249927).jpg</a> by James St. John, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Bever_-_Eurasian_beaver_-_Castor_fiber_4.jpg">Bever - Eurasian beaver - Castor fiber 4.jpg</a> by Bouke ten Cate, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Beaver_skull.jpg">Beaver skull.jpg</a> by Tiia Monto, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Lapa_com%C3%BAn_(Patella_vulgata),_Set%C3%BAbal,_Portugal,_2020-08-01,_DD_02.jpg">Lapa común (Patella vulgata), Setúbal, Portugal, 2020-08-01, DD 02.jpg</a> by Diego Delso, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://www.flickr.com/photos/35142635@N05/5041149585">Common European Limpet (Patella vulgata) (flickr)</a> by S. Rae, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Common_European_Limpet_(Patella_vulgata)_-_Bergen,_Norway_2021-07-31.jpg">Common European Limpet (Patella vulgata) - Bergen, Norway 2021-07-31.jpg</a> by Ryan Hodnett, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:White_shark_teeth_closeup_Florida.jpg">White shark teeth closeup Florida.jpg</a> by NOAA Fisheries/Michelle Passeroti, Public domain</li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Day_16_-_Hammerhead_Shark_Jaw_(7991337790).jpg">Day 16 - Hammerhead Shark Jaw (7991337790).jpg</a> by akhenatenator, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Carcharodon_megalodon_fossil_shark_jaw_(reconstruction)_(late_Cenozoic)_3.jpg">Carcharodon megalodon fossil shark jaw (reconstruction) (late Cenozoic) 3.jpg</a> by James St. John, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Elephant_molar_tooth.jpg">Elephant molar tooth.jpg</a> by unknown, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Indian_Elephant_(Elephas_maximus_indicus)_(2855002866).jpg">Indian Elephant (Elephas maximus indicus) (2855002866).jpg</a> by Cliff from Arlington, Virginia, USA, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Elephant.tooth.replica.1.jpg">Elephant.tooth.replica.1.jpg</a> by Sarefo, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li></ol></details>
+</main>
+</body>
+</html>
