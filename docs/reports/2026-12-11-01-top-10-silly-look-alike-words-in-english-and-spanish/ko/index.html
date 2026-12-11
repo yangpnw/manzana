@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 영어와 스페인어에서 똑같이 생겼지만 뜻이 엉뚱한 단어</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 영어와 스페인어에서 똑같이 생겼지만 뜻이 엉뚱한 단어</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 11일</span></p>
+<hr />
+<h2>1. 🦶 스페인어로 "pie"는 디저트가 아니라 발이에요</h2>
+<p><img alt="애플파이 한 조각, 아기의 맨발, 모래 위의 발자국" src="../images/01.jpg" />
+영어로 pie는 애플파이 같은 파이예요. 그런데 스페인어 빵집에서 "un pie"를 달라고 하면 발 하나를 주문한 셈이에요! 스페인어 <strong>pie</strong>는 "발"을 뜻하는 라틴어 <em>pedem</em>에서 왔어요. 영어의 pedal(페달), pedestrian(보행자)도 같은 뿌리예요.</p>
+<p>이 "pie"(걷는 쪽)에는 부품이 가득해요. 한쪽 발에만 뼈가 26개, 관절이 33개 있어요. 스페인어에서는 "pie"를 길이 단위인 "피트"로도 써요. 약 30cm예요.</p>
+<p>디저트를 뜻하는 영어 pie는 발과 아무 상관이 없어요. 1303년 영국 요크셔에 있는 한 수도원의 지출 장부에 처음 적혀 있는데, 어디서 온 말인지는 아직 아무도 확실히 몰라요.</p>
+<p>그러니까 "pie de manzana"는 애플파이가 아니라 "사과 발"이에요.</p>
+<hr />
+<h2>2. 🍞 스페인어 "pan"은 프라이팬이 아니라 빵이에요</h2>
+<p><img alt="프라이팬 하나, 선반 가득한 빵, 겉이 바삭한 작은 빵 더미" src="../images/02.jpg" />
+영어로 pan은 가스레인지 위에 올리는 금속 팬이에요. 보통 폭이 20~30cm(8~12인치)예요. 스페인어로 <strong>pan</strong>은 빵이에요.</p>
+<p>두 단어가 닮은 건 그냥 우연이에요. 스페인어 pan은 "빵"을 뜻하는 라틴어 <em>panem</em>에서 왔고, 영어 부엌의 pan은 고대 영어 <em>panna</em>에서 왔어요. 완전히 다른 집안이에요.</p>
+<p>그래서 멕시코 빵집에서는 "pan dulce"(달콤한 빵)를 팔고, 스페인 식탁에는 끼니마다 "pan"이 올라와요.</p>
+<p>쉽게 말해, 스페인어에서 pan은 음식을 담는 게 아니라 음식 그 자체예요.</p>
+<hr />
+<h2>3. 🎣 스페인어 "red"는 색깔이 아니라 그물이에요</h2>
+<p><img alt="반짝이는 빨간 사과, 부표가 달린 어망 더미, 축구 골대 그물" src="../images/03.jpg" />
+영어 red는 빨간색이에요. 스페인어 <strong>red</strong>는 그물이에요. 고기잡이 그물, 배구 네트, 축구 골대 그물 모두 red예요. "그물"을 뜻하는 라틴어 <em>rete</em>에서 왔어요.</p>
+<p>사람들은 정말 오래전부터 그물을 만들었어요. 지금까지 발견된 가장 오래된 어망은 핀란드의 안트레아 그물인데, 버드나무로 짰고 기원전 8300년쯤 것이에요. 1만 년도 넘었어요.</p>
+<p>스페인어로 빨간색은 <em>rojo</em>예요. 그래서 빨간 그물은 "una red roja"라고 해요.</p>
+<p>색깔 이름이 고기잡이 도구로 변신했다고 생각하면 돼요.</p>
+<hr />
+<h2>4. 🌵 멕시코에서 "tuna"는 선인장에 열려요</h2>
+<p><img alt="시장에 놓인 참치 살, 접시마다 쌓인 백년초 열매, 반으로 자른 백년초 열매" src="../images/04.jpg" />
+영어로 tuna는 크고 빠른 바닷물고기 참치예요. 그런데 멕시코 스페인어로 <strong>tuna</strong>는 백년초(부채선인장)의 달콤한 열매예요. 초록, 주황, 빨강, 보라색이 있어요.</p>
+<p>이 말은 스페인 사람들이 왔을 때 카리브해 섬에 살던 타이노족의 말이에요. 스페인어를 쓰는 사람들은 1500년쯤 이 말을 받아들였어요. 이 선인장은 12~16피트(3.7~4.9m)까지 자라서 거의 2층 집만 해요. 열매에는 과일 중에서도 손꼽히게 비타민 C가 많아요.</p>
+<p>그럼 참치는 스페인어로 뭐라고 할까요? <em>atún</em>이에요. 이 단어는 그리스어에서 라틴어, 아랍어를 거쳐 스페인어까지 긴 여행을 했어요.</p>
+<p>다시 말해, 스페인어 tuna는 바다가 아니라 사막에 살아요.</p>
+<hr />
+<h2>5. 🐿️ 스페인어 "cola"는 탄산음료가 아니라 꼬리예요</h2>
+<p><img alt="얼음과 레몬을 넣은 콜라 한 잔, 붉은다람쥐의 복슬복슬한 꼬리, 뒤에서 본 공작 꼬리깃" src="../images/05.jpg" />
+스페인어로 <strong>cola</strong>는 꼬리예요. 강아지 꼬리, 다람쥐 꼬리, 공작 꼬리 모두 cola예요. "꼬리"를 뜻하는 라틴어 <em>cauda</em>에서 왔어요. 그리고 줄 선 사람들이 긴 꼬리처럼 보여서 "hacer cola"는 "줄을 서다"라는 뜻이에요.</p>
+<p>탄산음료 cola는 전혀 다른 데서 왔어요. 아프리카 열대우림에 사는 나무의 씨앗인 콜라나무 열매예요. 크기는 5cm(2인치)쯤이고 카페인이 들어 있어서, 탄산음료에 그 이름이 붙었어요. 코카콜라는 1886년 5월 8일 애틀랜타의 한 약국에서 처음 팔렸어요.</p>
+<p>그래서 스페인에서 "una cola larga"는 복슬복슬한 긴 꼬리이거나 가게 앞의 긴 줄이지, 큰 콜라는 절대 아니에요.</p>
+<p>영어로는 음료수, 스페인어로는 꼬리예요.</p>
+<hr />
+<h2>6. 🏜️ 사막의 "mesa"는 부엌 식탁에서 이름을 따왔어요</h2>
+<p><img alt="모뉴먼트 밸리의 꼭대기가 평평한 메사, 의자가 놓인 나무 식탁, 평원 위의 메사들" src="../images/06.jpg" />
+스페인어로 <strong>mesa</strong>는 저녁을 먹는 식탁이에요. 라틴어 <em>mensa</em>에서 왔어요.</p>
+<p>영어는 이 말을 빌려 훨씬 큰 것을 부르는 데 썼어요. 옆면은 가파르고 꼭대기는 평평한 외딴 언덕, 바로 미국 남서부 모뉴먼트 밸리에 있는 것 같은 언덕이에요. 1922년 지질학자 커크 브라이언은 메사가 주변 땅 위에 서 있는 모습이 "탁자가 놓인 바닥 위에 서 있는 것 같다"고 했어요.</p>
+<p>평평한 꼭대기는 단단한 바위층이에요. 바람과 물이 주변을 모두 깎아 내는 동안, 이 층이 아래의 무른 바위를 지켜 줘요.</p>
+<p>쉽게 말해, 사막에는 올라설 수 있을 만큼 큰 식탁이 있어요.</p>
+<hr />
+<h2>7. ⚽ 스페인어 "once"는 숫자 11이에요</h2>
+<p><img alt="단체 사진을 찍는 축구팀, 11시를 가리키는 시계, 경기장에 줄지어 선 두 축구팀" src="../images/07.jpg" />
+영어 once는 "한 번"이에요. 스페인어 <strong>once</strong>(발음은 "온세")는 11이에요. 라틴어 <em>undecim</em>에서 왔는데, 말 그대로 "하나-열"이라는 뜻이에요.</p>
+<p>그래서 축구와 딱 어울리는 말이에요. 팀마다 경기장에 선수가 11명 있거든요. 스페인어로는 팀의 선발 명단을 그냥 "el once", 즉 "그 열한 명"이라고 부를 때가 많아요.</p>
+<p>영어 동화의 첫마디 "once upon a time"은 스페인어로 once가 아니라 <em>Había una vez</em>예요.</p>
+<p>영어로는 "한 번", 스페인어로는 "열하나"인 단어라고 생각하면 돼요.</p>
+<hr />
+<h2>8. 🐟 스페인어 "fin"은 물고기 지느러미가 아니라 "끝"이에요</h2>
+<p><img alt="물 위로 보이는 범고래 등지느러미, 바닷속 바닥에서 쉬는 흰지느러미상어, 등대 옆 범고래 지느러미" src="../images/08.jpg" />
+영어 fin은 물고기 지느러미예요. 스페인어 <strong>fin</strong>은 "끝"이라는 뜻이에요. 라틴어 <em>finis</em>에서 왔고, 영어 finish(끝내다), final(마지막)과 같은 뿌리예요.</p>
+<p>그래서 옛날 스페인어 영화는 화면에 커다란 "FIN"이 뜨면서 끝나요. 주말은 "el fin de semana", 말 그대로 "한 주의 끝"이에요.</p>
+<p>지느러미 fin은 오래된 영어 단어로, 고대 영어 <em>finn</em>에서 왔어요. 물고기에게는 주요 지느러미가 다섯 종류 있어요(등, 꼬리, 아래쪽, 그리고 옆과 배에 한 쌍씩). 그중 꼬리지느러미만 등뼈에 바로 붙어 있어요.</p>
+<p>그러니까 상어 지느러미는 스페인어로 <em>aleta</em>예요. 그럼 이 항목의 "fin"은요? 네, 끝이에요.</p>
+<hr />
+<h2>9. 📁 "carpeta"는 밟는 카펫이 아니라 서류철이에요</h2>
+<p><img alt="알록달록한 무늬 카펫, 색색의 서류철 더미, 이름표 붙은 걸이식 서류철이 든 상자" src="../images/09.jpg" />
+영어 carpet(카펫)과 스페인어 <strong>carpeta</strong>는 사실 사촌이에요. 그런데 뜻은 서로 다르게 자랐어요. 스페인어로 carpeta는 종이를 넣는 서류철이고, 컴퓨터에서는 폴더예요.</p>
+<p>그런데 반전이 있어요. 영어 carpet도 처음부터 바닥 깔개는 아니었어요. 1200년대 후반에는 거친 천을 뜻했고, 1300년대 중반에는 <strong>식탁보나 침대 덮개</strong>를 뜻했어요. 두 단어 모두 "덮는 것"으로 시작해서 각자 다른 길로 간 거예요.</p>
+<p>스페인어로 카펫을 달라고 하려면 <em>alfombra</em>라고 하세요.</p>
+<p>한 단어는 바닥으로, 다른 단어는 사무실로 갔어요.</p>
+<hr />
+<h2>10. 🧼 "sopa"는 수프니까 몸 씻을 때 쓰면 안 돼요</h2>
+<p><img alt="초록색 알레포 비누 더미, 렌틸콩 수프 한 그릇, 수건 위의 알록달록한 비누들" src="../images/10.jpg" />
+스페인어 <strong>sopa</strong>는 영어 soap(비누)과 소리가 비슷하지만 뜻은 수프예요. 스페인어로 비누는 <em>jabón</em>이에요.</p>
+<p>sopa는 후기 라틴어 <em>suppa</em>에서 왔는데, 국물에 적신 빵이라는 뜻이에요. 이 "적시다"라는 생각에서 영어 soup(수프), sup(홀짝이다), supper(저녁밥)도 나왔어요. soap는 다른 라틴어 <em>sapo</em>에서 왔어요. 비누를 만든 역사도 길어요. 기원전 2500년쯤 고대 메소포타미아의 점토판에 비누 비슷한 것을 만드는 방법이 적혀 있어요. 약 4,500년 전이에요.</p>
+<p>그래서 "sopa de pollo"는 닭고기 수프이고, 아무도 비누를 숟가락이랑 같이 주지 않아요.</p>
+<p>헷갈리면 거품 목욕을 먹겠다고 주문하는 셈이에요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>이런 단어들에는 별명이 있어요. 바로 "가짜 친구"예요. 아는 단어처럼 생겼는데 몰래 다른 뜻을 갖고 있거든요. 이 이름은 1928년 프랑스 책 《Les Faux Amis》(가짜 친구들)에서 나왔어요. 영어와 스페인어 사이에서 가장 유명한 가짜 친구는 "embarazada"인데, embarrassed(창피한)가 아니라 "아기를 가진"이라는 뜻이에요. 영어에는 mesa, kindergarten(유치원), tsunami(쓰나미)처럼 다른 언어에서 통째로 빌려 온 단어도 많아요. 그 단어들이 어디서 왔는지 찾아보면 다음에 탐험할 멋진 목록이 될 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Apple_pie_24.jpg">Apple pie 24.jpg</a> by Shisma, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Newborn_baby_feet_(Unsplash).jpg">Newborn baby feet (Unsplash).jpg</a> by Janko Ferlič thepootphotographer, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Human_footprint.jpg">Human footprint.jpg</a> by Kritzolina, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Frying_pan_with_black_handle.jpg">Frying pan with black handle.jpg</a> by User:Lcarsdata, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg">Loaves of Bread (Unsplash).jpg</a> by Clark Young clark1, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://www.flickr.com/photos/26406919@N00/4511498998">Real food - fresh bread (flickr)</a> by Unhindered by Talent, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Red_Apple.jpg">Red Apple.jpg</a> by Abhijit Tembhekar from Mumbai, India, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Fishing_net_Karystos_Euboea_Greece.jpg">Fishing net Karystos Euboea Greece.jpg</a> by Jebulon, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Goalkeeper_through_the_soccer_goal_net_(Unsplash).jpg">Goalkeeper through the soccer goal net (Unsplash).jpg</a> by Dan Gold danielcgold, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#4: <a href="https://www.flickr.com/photos/61533954@N00/37643127894">Minami-maguro (Southern Bluefin tuna) - Tsukiji market, Tokyo (flickr)</a> by Dimitry B, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Prickly_pears.jpg">Prickly pears.jpg</a> by Tomás Castelazo, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#4: <a href="https://www.flickr.com/photos/88164721@N00/7179575484">Prickly pear fruit. (flickr)</a> by miheco, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Glass_cola.jpg">Glass cola.jpg</a> by pic_p_ter, Public domain</li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Red_squirrel_tail.jpg">Red squirrel tail.jpg</a> by Evas-naturfotografie, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Peacock_displaying_tail_feathers_in_Mildred_Kanipe_Memorial_County_Park.jpg">Peacock displaying tail feathers in Mildred Kanipe Memorial County Park.jpg</a> by Rick Obst, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Eagle_Mesa_in_Monument_Valley,_Utah,_USA.jpg">Eagle Mesa in Monument Valley, Utah, USA.jpg</a> by Domenico Convertini, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg">Wooden table and chairs over the Mekong at sunrise in Don Det Si Phan Don Laos.jpg</a> by Basile Morin, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://www.flickr.com/photos/59081381@N03/53934825272">Monument Valley Mesas from Main Monument Valley Road, Oljato-Monument Valley, AZ (flickr)</a> by w_lemay, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Houston_FC_Lineup.jpg">Houston FC Lineup.jpg</a> by Uwantsomegum, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://www.flickr.com/photos/46102325@N06/11790301914">Eleven O&#x27;Clock (flickr)</a> by Mark Morgan Trinidad B, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:SoundersFC_vs_FC_Barcelona_friendly_(August_2009)_-_teams_lineup.jpg">SoundersFC vs FC Barcelona friendly (August 2009) - teams lineup.jpg</a> by Skotywa at en.wikipedia, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Dorsal_fin_of_a_killer_whale_03.jpg">Dorsal fin of a killer whale 03.jpg</a> by Buiobuione, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://www.flickr.com/photos/40467171@N00/2072305639">White-Tipped Fin (flickr)</a> by laszlo-photo, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/48268815@N02/21960765683">orca dorsal fin with West Point lighthouse in background (flickr)</a> by Seattle Parks &amp; Recreation, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Persian_Carpet.jpg">Persian Carpet.jpg</a> by Garry Knight, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/23797059@N02/3803364366">files (flickr)</a> by EvelynGiggles, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/40536074@N04/3985839229">25/365 - Organization. (flickr)</a> by BLW Photography, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Aleppo_soap_01.jpg">Aleppo soap 01.jpg</a> by Bernard Gagnon, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg">Bowl of lentil soup with green and red lentils.jpg</a> by Whoisjohngalt, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://www.flickr.com/photos/10361931@N06/4263958356">Colorful bars of soap on white towel (flickr)</a> by Horia Varlan, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>
