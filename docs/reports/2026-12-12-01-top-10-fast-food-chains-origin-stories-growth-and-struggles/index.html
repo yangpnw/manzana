@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 Fast Food Chains: Origin Stories, Growth and Struggles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><span aria-current="page">English</span> · <a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="es-419/" hreflang="es-419" lang="es-419">Español</a> · <a href="ko/" hreflang="ko" lang="ko">한국어</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../archive.html">All sheets</a></nav>
+<h1>🌍 Top 10 Fast Food Chains: Origin Stories, Growth and Struggles</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>Dec 12, 2026</span></p>
+<hr />
+<h2>1. 🇺🇸 Starbucks sold only coffee beans for its first 10 years</h2>
+<p><img alt="Inside the original Starbucks in the 1970s, the Pike Place store in Seattle today, and a latte in a red holiday cup" src="images/01.jpg" />
+Starbucks opened in 1971 at Pike Place Market in Seattle, and you couldn't buy a cup of coffee there. It sold beans and coffee gear. The name came from Starbuck, a sailor in the book <em>Moby-Dick</em>, picked partly because the founders thought words starting with "st" sounded strong.</p>
+<p>Then in 1982 it hired Howard Schultz, who had fallen for the espresso bars he saw in Milan, Italy. He pushed it to sell drinks, later took over the company, and spread it everywhere. By September 2026 there were <strong>41,607 Starbucks stores</strong>, so visiting one a day would take you more than 110 years.</p>
+<p>Lately it's been struggling to stay fast and simple. In 2025 it cut 30% of its menu and started asking people to buy something before using the seats or restrooms, and in 2026 it agreed to hand control of most of its China business to a partner company.</p>
+<p>Think of it as a bean shop that turned into the world's morning routine.</p>
+<hr />
+<h2>2. 🇺🇸 Dunkin' started with doughnuts for factory workers</h2>
+<p><img alt="The original Dunkin' Donuts store in Quincy, Massachusetts, a case of doughnuts, and a Dunkin' Donuts shop" src="images/02.jpg" />
+Bill Rosenberg sold food at factories and construction sites, and he noticed two things always sold best: coffee and doughnuts. So in 1948 he opened a shop selling just those in Quincy, Massachusetts, and in 1950 he renamed it Dunkin' Donuts. One early worker even got him to make a doughnut with a handle, just for dunking.</p>
+<p>He started selling franchises (letting other people open their own copies of the shop) in 1955. By 1963 there were 100 stores, and today there are about 14,200 in 39 countries, all running on the slogan "America Runs on Dunkin'."</p>
+<p>And here's the twist: in 2019 it dropped "Donuts" from its name, to show it was now a drinks-first company. Then the pandemic hit, and in 2020 it closed 800 U.S. stores after sales fell 20%.</p>
+<p>Basically, it's a coffee shop that just happens to sell doughnuts.</p>
+<hr />
+<h2>3. 🇺🇸 McDonald's got fast by getting rid of plates</h2>
+<p><img alt="The oldest McDonald's still open, in Downey, California, its old Golden Arches sign, and a Big Mac meal" src="images/03.jpg" />
+Brothers Richard and Maurice McDonald opened their restaurant in San Bernardino, California, in 1940. In 1948 they rebuilt it for speed: they let go of their 20 carhops (waiters who brought food to cars), swapped plates for paper wrappers so they didn't need a dishwasher, and cut the menu down to just nine items.</p>
+<p>A milkshake-machine salesman named Ray Kroc noticed they were using eight of his mixers at once and flew out to see why. He started opening franchises in 1955 and bought the brothers out in 1961 for $2.7 million. The Big Mac was invented in 1967 by one of the franchise owners.</p>
+<p>At the end of 2025 there were <strong>45,356 McDonald's</strong> in more than 100 countries, with over 2 million people working in them. Now its big fight is keeping food cheap enough, with deals like a meal bundle and items under $3.</p>
+<p>In other words, McDonald's turned a restaurant into an assembly line.</p>
+<hr />
+<h2>4. 🇺🇸 KFC began at a gas station in Kentucky</h2>
+<p><img alt="The Harland Sanders Café in Corbin, Kentucky, Colonel Sanders' old business card, and a bucket of fried chicken" src="images/04.jpg" />
+In 1930, Harland Sanders took over a gas station outside Corbin, Kentucky, and started cooking fried chicken for travelers. By 1940 he had his "Original Recipe" of <strong>11 herbs and spices</strong>, which is still a secret.</p>
+<p>When a new highway skipped right past his restaurant in 1955, he sold it and drove around the U.S. selling his recipe to other restaurants. He was about 65 years old. One of those owners, in Utah, came up with the cardboard chicken bucket in 1957.</p>
+<p>Sanders sold the company in 1964 for $2 million, and by 1970 it had 3,000 restaurants in 48 countries. Today there are more than 31,980 in 150 countries. But in the U.S., Chick-fil-A passed it as the top chicken chain in 2012. And in 2018 a delivery mix-up left KFC in the U.K. so short on chicken that hundreds of restaurants had to close for a while.</p>
+<p>It's a chicken empire that started because a highway passed it by.</p>
+<hr />
+<h2>5. 🇺🇸 Subway started with a $1,000 loan to pay for medical school</h2>
+<p><img alt="A Subway restaurant in Kent, Washington, a turkey sub, and a Subway shop in Tokyo" src="images/05.jpg" />
+In 1965, Fred DeLuca borrowed $1,000 from his friend Peter Buck and opened a sandwich shop in Bridgeport, Connecticut. Their company was named Doctor's Associates, because DeLuca hoped the shop would pay for medical school and Buck had a doctorate in physics.</p>
+<p>The shop became Subway in 1972 and grew like crazy. By the end of 2010 it was the biggest fast food chain in the world, with 33,749 shops, 1,012 more than McDonald's.</p>
+<p>Then things went stale. Profits fell three years in a row, visits dropped by a quarter after 2012, owners complained that deep discounts ate their profits, and Subway closed more than 800 U.S. shops in 2017 alone. In 2024 the founding families sold the company to an investment firm.</p>
+<p>Basically, the shop meant to pay for med school ended up paying for an empire.</p>
+<hr />
+<h2>6. 🇨🇦 Tim Hortons was started by a hockey player</h2>
+<p><img alt="A Tim Hortons in Winnipeg, a coffee and doughnut on a tray, and a doughnut case at Tim Hortons" src="images/06.jpg" />
+Tim Horton was a pro hockey player who played in the NHL for over 20 years. In 1964 he opened a doughnut shop in Hamilton, Ontario, and soon teamed up with Ron Joyce, a former police officer, who kept growing it after Horton died in a car crash in 1974.</p>
+<p>It became so Canadian that by 2006 it served <strong>62% of Canada's coffee</strong>, while Starbucks had just 7%. Mornings are its whole game: in 2009, about 60% of its sales happened in the morning, and more than half of those were coffee.</p>
+<p>In 2014, though, Burger King bought it for US$11.4 billion. By 2018 it had dropped from 13th to 67th on a list of Canada's most trusted companies.</p>
+<p>Think of it as Canada's kitchen table, with a drive-thru.</p>
+<hr />
+<h2>7. 🇵🇭 Jollibee began as an ice cream shop</h2>
+<p><img alt="A Jollibee restaurant in Cebu City, Philippines, a Chickenjoy meal with noodles, and Jollibee's 900th store" src="images/07.jpg" />
+In 1975, Tony Tan Caktiong's family opened an ice cream parlor in Quezon City, in the Philippines. Customers liked their hot sandwiches and meals more than the ice cream, so in 1978 they turned it into a burger place called Jollibee.</p>
+<p>When McDonald's arrived in the Philippines in 1981, Jollibee didn't fold. It leaned into Filipino tastes: crispy Chickenjoy fried chicken and a sweet spaghetti with chunks of hot dog. Today it's the country's top fast food chain.</p>
+<p>Going abroad was harder. Its first overseas shop, in Singapore, closed after just one year. But it kept trying, and by 2024 it had more than 400 shops outside the Philippines, in 17 countries.</p>
+<p>In other words, it beat the world's biggest burger chain by tasting like home.</p>
+<hr />
+<h2>8. 🇺🇸 Pizza Hut got its name from a tiny sign</h2>
+<p><img alt="A classic red-roof Pizza Hut in Athens, Ohio, a Pizza Hut pizza, and another red-roof Pizza Hut" src="images/08.jpg" />
+In 1958, two college brothers in Wichita, Kansas, Dan and Frank Carney, borrowed $600 from their mom to open a pizza place. They called it Pizza Hut because the sign only had room for eight letters.</p>
+<p>Within a year they had six shops. The famous red-roof buildings arrived in 1969, by 1971 it was the biggest pizza chain around, and in 1994 it even tested ordering pizza over the internet.</p>
+<p>Now it's shrinking. Domino's passed it in the U.S. by 2018, about 130 shops closed in 2025 and 250 more were set to close in 2026, and its owner sold the chain in 2026.</p>
+<p>It's a pizza empire named by a sign that was too small.</p>
+<hr />
+<h2>9. 🇺🇸 Chipotle grew up on money from McDonald's</h2>
+<p><img alt="A Chipotle restaurant in Albany, Oregon, a chicken burrito bowl, and a Chipotle in Miami" src="images/09.jpg" />
+Steve Ells was a chef in San Francisco who loved the burrito shops in the city's Mission District. In 1993 he opened his own in Colorado to prove fresh food could still be fast.</p>
+<p>In 1998, when Chipotle had just 16 restaurants, McDonald's bought a big piece of it. By the time McDonald's sold out in 2006, there were more than 500. McDonald's put in about $360 million and took out $1.5 billion, roughly four times its money.</p>
+<p>The fresh food is also its weak spot. Chipotle's own reports say fresh meat and vegetables carry a higher risk of food poisoning than frozen food, and in 2015 several outbreaks made headlines. Today it has 4,000 restaurants, and in 2024 its boss, Brian Niccol, left to run Starbucks.</p>
+<p>It's a burrito shop that a burger giant helped raise.</p>
+<hr />
+<h2>10. 🇺🇸 Taco Bell's founder learned tacos from the shop across the street</h2>
+<p><img alt="A Taco Bell in Sydney, Australia, Doritos Locos Tacos, and a Taco Bell lit up at night" src="images/10.jpg" />
+Glen Bell ran a hot dog stand in San Bernardino, California, starting in 1948. Across the street, a Mexican restaurant called the Mitla Cafe had long lines for its crispy tacos. Bell tried to copy them, and eventually the cafe's head chef, Gloria Hoyle, showed him how they were made.</p>
+<p>He opened the first Taco Bell in 1962 in Downey, California, in a building of 400 square feet (37 m²), about the size of a two-car garage. Today it serves more than 2 billion customers a year at 8,212 restaurants, and in 2012 it even made a taco shell out of Doritos.</p>
+<p>Its funniest struggle is Mexico. Taco Bell opened in Mexico City in 1992 and closed two years later, then tried again in Monterrey in 2007 and closed in 2010.</p>
+<p>Selling tacos in Mexico turned out to be like selling ice to penguins.</p>
+<hr />
+<h3>Fun fact</h3>
+<p>McDonald's is so everywhere that a newspaper, <em>The Economist</em>, uses the price of a Big Mac to compare money around the world. It's called the Big Mac Index: if a Big Mac costs a lot more in one country than another, that hints one country's money is worth more than it "should" be. In 2015, Switzerland had the most expensive Big Mac on Earth. How much everyday things like a burger, a bus ride or a movie ticket cost in different countries would make a great list to explore next.</p>
+<details class="credits"><summary>Photo credits (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Pike_Place_Market_-_Starbucks_circa_1977.jpg">Pike Place Market - Starbucks circa 1977.jpg</a> by Pike Place Market. See File talk:Pike Place Market - Starbucks circa 1977.jpg for further discussion., <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/66801522@N00/14576988969">Original Starbucks, Pike Place Market 2014 (flickr)</a> by ray_explores, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Starbucks_caramel_brulee_latte.jpg">Starbucks caramel brulee latte.jpg</a> by c w, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/66489750@N00/6409287729">The Original Dunkin Donuts Store (flickr)</a> by shinya, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Dunkin%27_Donuts_case_September_2013.png">Dunkin&#x27; Donuts case September 2013.png</a> by Dunkin337, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Dunkin%27_Donuts_in_Green_Island,_New_York.jpg">Dunkin&#x27; Donuts in Green Island, New York.jpg</a> by Tyler A. McNeil, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:McDonalds_Restaurant,_Downey,_CA.jpg">McDonalds Restaurant, Downey, CA.jpg</a> by Andrew Blackburn, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_Hamburgers_Sign.jpg">Historic Downey McDonalds Hamburgers Sign.jpg</a> by Northwalker, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_Big_Mac_Set_in_Japan_2022.06.02.jpg">McDonald’s Big Mac Set in Japan 2022.06.02.jpg</a> by はらまち, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Harland_Sanders_Cafe_in_Corbin,_Kentucky_(25552587963).png">Harland Sanders Cafe in Corbin, Kentucky (25552587963).png</a> by Ka!zen, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/108982746@N06/36306711474">Colonel Sanders&#x27; business card (flickr)</a> by Blue MauMau, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Looking_down_into_KFC_bucket_of_fried_chicken_(34956588243).jpg">Looking down into KFC bucket of fried chicken (34956588243).jpg</a> by Willis Lam, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Subway_storefront_in_Kent,_Washington.jpg">Subway storefront in Kent, Washington.jpg</a> by Roc0ast3r, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:6_inch_Subway_turkey_sandwich_-_September_2022_-_Sarah_Stierch.jpg">6 inch Subway turkey sandwich - September 2022 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Subway_storefront_in_Tokyo,_2019_-_314.jpg">Subway storefront in Tokyo, 2019 - 314.jpg</a> by Another Believer, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Tim_Hortons_in_Winnipeg,_MB,_Canada.jpg">Tim Hortons in Winnipeg, MB, Canada.jpg</a> by Quintin Soloviev, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Breakfast_from_Tim_Hortons.jpg">Breakfast from Tim Hortons.jpg</a> by LingLass, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Donuts_displayed_for_sale_in_Tim_Hortons_2025-06-12.jpg">Donuts displayed for sale in Tim Hortons 2025-06-12.jpg</a> by Andy Li, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Jollibee_store_in_Cebu_City.jpg">Jollibee store in Cebu City.jpg</a> by Aerous, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Jollibee_Chickenjoy_with_Palabok.jpg">Jollibee Chickenjoy with Palabok.jpg</a> by Jeff, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:900th_store_of_Jollibee.JPG">900th store of Jollibee.JPG</a> by Jojit Ballesteros, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Pizza_Hut_Athens_OH_USA.JPG">Pizza Hut Athens OH USA.JPG</a> by Ed!(talk)(Hall of Fame), <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#8: <a href="https://www.flickr.com/photos/34046467@N06/4038422066">Pizza Hut pizza (flickr)</a> by chordmonkey, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/30512529@N00/2600949501">Pizza Hut Restaurant, Miles City (flickr)</a> by dave_mcmt, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_restaurant_in_Albany,_Oregon.jpg">Chipotle restaurant in Albany, Oregon.jpg</a> by Rick Obst, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_burrito_bowl_-_October_2024_-_Sarah_Stierch.jpg">Chipotle burrito bowl - October 2024 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Brickell,_Miami_Florida_Sept_2022.jpg">Chipotle Mexican Grill Brickell, Miami Florida Sept 2022.jpg</a> by Phillip Pessar, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_bell_sydney.jpg">Taco bell sydney.jpg</a> by WhisperToMe, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_Bell_Doritos_Locos_Tacos_(6871486668).jpg">Taco Bell Doritos Locos Tacos (6871486668).jpg</a> by zombieite, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_Bell_restaurant_in_Clemmons,_NC,_at_night.jpg">Taco Bell restaurant in Clemmons, NC, at night.jpg</a> by Candeadly, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li></ol></details>
+</main>
+</body>
+</html>

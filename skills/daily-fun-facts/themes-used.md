@@ -78,3 +78,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-09 · Hidden Body Science in Humans and Animals · 2026-12-09-01-top-10-hidden-body-science-in-humans-and-animals
 - 2026-12-10 · Giant Ice and Snow Buildings · 2026-12-10-01-top-10-giant-ice-and-snow-buildings
 - 2026-12-11 · Silly Look-Alike Words in English and Spanish · 2026-12-11-01-top-10-silly-look-alike-words-in-english-and-spanish
+- 2026-12-12 · Fast Food Chains: Origin Stories, Growth and Struggles · 2026-12-12-01-top-10-fast-food-chains-origin-stories-growth-and-struggles

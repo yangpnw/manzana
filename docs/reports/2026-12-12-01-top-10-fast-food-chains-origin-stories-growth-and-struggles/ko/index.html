@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 패스트푸드 체인: 시작 이야기, 성장, 그리고 요즘 고민</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 패스트푸드 체인: 시작 이야기, 성장, 그리고 요즘 고민</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 12일</span></p>
+<hr />
+<h2>1. 🇺🇸 스타벅스는 처음 10년 동안 원두만 팔았어요</h2>
+<p><img alt="1970년대 첫 스타벅스 매장 안, 지금의 시애틀 파이크 플레이스 매장, 빨간 연말 컵에 담긴 라테" src="../images/01.jpg" />
+스타벅스는 1971년 시애틀 파이크 플레이스 마켓에서 문을 열었는데, 그때는 커피 한 잔을 사 마실 수가 없었어요. 원두랑 커피 도구만 팔았거든요. 이름은 소설 《모비 딕》에 나오는 선원 스타벅에서 따왔어요. 창업자들이 "st"로 시작하는 말이 힘 있게 들린다고 생각한 것도 이유 중 하나였어요.</p>
+<p>그러다 1982년에 하워드 슐츠를 데려왔어요. 슐츠는 이탈리아 밀라노에서 본 에스프레소 바에 푹 빠져 있었어요. 그는 음료를 팔자고 밀어붙였고, 나중에 회사를 넘겨받아 전 세계로 퍼뜨렸어요. 2026년 9월 기준으로 스타벅스는 <strong>41,607개 매장</strong>이 있어요. 하루에 한 곳씩 가도 110년이 넘게 걸려요.</p>
+<p>요즘은 다시 빠르고 단순해지려고 애쓰고 있어요. 2025년에는 메뉴의 30%를 없애고, 좌석이나 화장실을 쓰려면 먼저 뭔가를 사야 한다고 바꿨어요. 2026년에는 중국 사업 대부분의 경영권을 파트너 회사에 넘기기로 했어요.</p>
+<p>원두 가게가 전 세계의 아침 습관이 된 거라고 생각하면 돼요.</p>
+<hr />
+<h2>2. 🇺🇸 던킨은 공장 노동자들을 위한 도넛에서 시작했어요</h2>
+<p><img alt="매사추세츠주 퀸시에 있는 첫 던킨 도너츠 매장, 도넛 진열장, 던킨 도너츠 가게" src="../images/02.jpg" />
+빌 로젠버그는 공장과 공사장에서 음식을 팔았는데, 늘 제일 잘 팔리는 건 커피와 도넛 두 가지라는 걸 알게 됐어요. 그래서 1948년 매사추세츠주 퀸시에 그 두 가지만 파는 가게를 열었고, 1950년에 이름을 던킨 도너츠로 바꿨어요. 초창기 직원 한 명은 커피에 찍어 먹기 좋게 손잡이가 달린 도넛을 만들자고 설득하기도 했어요.</p>
+<p>1955년부터는 가맹점(다른 사람이 똑같은 가게를 열 수 있게 해 주는 것)을 팔기 시작했어요. 1963년에는 매장이 100개가 됐고, 지금은 39개국에 약 14,200개가 있어요. 구호는 "America Runs on Dunkin'"(미국은 던킨으로 움직인다)예요.</p>
+<p>그런데 반전이 있어요. 2019년에 이름에서 "Donuts"를 뺐어요. 이제는 음료가 먼저인 회사라는 걸 보여 주려고요. 그 뒤 코로나19가 닥쳤고, 매출이 20% 줄자 2020년에 미국 매장 800곳을 닫았어요.</p>
+<p>쉽게 말해, 도넛도 파는 커피 가게예요.</p>
+<hr />
+<h2>3. 🇺🇸 맥도날드는 접시를 없애서 빨라졌어요</h2>
+<p><img alt="캘리포니아주 다우니에 있는 아직 영업 중인 가장 오래된 맥도날드, 옛날 황금 아치 간판, 빅맥 세트" src="../images/03.jpg" />
+리처드와 모리스 맥도날드 형제는 1940년 캘리포니아주 샌버너디노에 식당을 열었어요. 1948년에는 속도를 위해 가게를 확 바꿨어요. 카홉(차까지 음식을 가져다주는 직원) 20명을 내보내고, 접시 대신 종이 포장을 써서 설거지할 사람이 필요 없게 했고, 메뉴를 딱 9가지로 줄였어요.</p>
+<p>밀크셰이크 기계를 팔던 레이 크록은 이 가게가 자기 믹서 8대를 한꺼번에 쓰고 있다는 걸 알고, 이유가 궁금해 직접 비행기를 타고 찾아갔어요. 그는 1955년부터 가맹점을 열기 시작했고, 1961년에 270만 달러를 주고 형제에게서 회사를 사들였어요. 빅맥은 1967년에 한 가맹점 주인이 만들었어요.</p>
+<p>2025년 말 기준으로 <strong>맥도날드는 45,356곳</strong>이 100개국이 넘는 나라에 있고, 200만 명이 넘는 사람이 일해요. 요즘 가장 큰 숙제는 음식값을 싸게 유지하는 거예요. 묶음 세트나 3달러도 안 되는 메뉴 같은 할인을 내놓고 있어요.</p>
+<p>다시 말해, 맥도날드는 식당을 공장 조립 라인처럼 바꿨어요.</p>
+<hr />
+<h2>4. 🇺🇸 KFC는 켄터키의 주유소에서 시작했어요</h2>
+<p><img alt="켄터키주 코빈의 할랜드 샌더스 카페, 샌더스 대령의 옛 명함, 프라이드치킨 한 버킷" src="../images/04.jpg" />
+1930년, 할랜드 샌더스는 켄터키주 코빈 외곽의 주유소를 맡아 지나가는 여행자들에게 프라이드치킨을 만들어 주기 시작했어요. 1940년쯤 <strong>11가지 허브와 향신료</strong>로 만든 "오리지널 레시피"를 완성했는데, 지금도 비밀이에요.</p>
+<p>1955년 새 고속도로가 그의 식당을 그냥 비켜 가자, 그는 가게를 팔고 차를 몰고 미국 곳곳을 다니며 다른 식당에 자기 레시피를 팔았어요. 그때 나이가 65살쯤이었어요. 그 식당 주인 중 유타주의 한 사람이 1957년에 종이 치킨 버킷을 생각해 냈어요.</p>
+<p>샌더스는 1964년에 회사를 200만 달러에 팔았고, 1970년에는 48개국에 3,000개 매장이 생겼어요. 지금은 150개국에 31,980곳이 넘어요. 하지만 미국에서는 2012년에 칙필레가 KFC를 제치고 1등 치킨 체인이 됐어요. 2018년에는 영국 KFC가 배송 실수로 닭고기가 모자라서 수백 곳이 잠시 문을 닫아야 했어요.</p>
+<p>고속도로가 비켜 간 덕분에 생긴 치킨 제국이에요.</p>
+<hr />
+<h2>5. 🇺🇸 서브웨이는 의대 학비를 벌려고 빌린 1,000달러로 시작했어요</h2>
+<p><img alt="워싱턴주 켄트의 서브웨이 매장, 칠면조 샌드위치, 도쿄의 서브웨이 가게" src="../images/05.jpg" />
+1965년 프레드 드루카는 친구 피터 벅에게 1,000달러를 빌려 코네티컷주 브리지포트에 샌드위치 가게를 열었어요. 회사 이름은 Doctor's Associates("의사 동업자들")였어요. 드루카는 이 가게로 의대 학비를 벌고 싶었고, 벅은 물리학 박사였거든요.</p>
+<p>가게는 1972년에 서브웨이가 됐고, 엄청나게 커졌어요. 2010년 말에는 33,749개 매장으로 맥도날드보다 1,012곳이 더 많은, 세계에서 가장 큰 패스트푸드 체인이 됐어요.</p>
+<p>그 뒤로는 시들해졌어요. 이익이 3년 연속 줄고, 2012년 이후 손님 방문이 4분의 1이나 줄었고, 가맹점주들은 큰 할인 때문에 이익이 깎인다고 불평했어요. 2017년 한 해에만 미국 매장 800곳 넘게 문을 닫았어요. 2024년에는 창업자 가족들이 회사를 투자 회사에 팔았어요.</p>
+<p>쉽게 말해, 의대 학비를 벌려던 가게가 제국을 세운 거예요.</p>
+<hr />
+<h2>6. 🇨🇦 팀 홀튼은 하키 선수가 세웠어요</h2>
+<p><img alt="위니펙의 팀 홀튼 매장, 쟁반 위의 커피와 도넛, 팀 홀튼의 도넛 진열장" src="../images/06.jpg" />
+팀 홀튼은 NHL에서 20년 넘게 뛴 프로 하키 선수였어요. 1964년 온타리오주 해밀턴에 도넛 가게를 열었고, 곧 전직 경찰관 론 조이스와 손을 잡았어요. 1974년 홀튼이 교통사고로 세상을 떠난 뒤에도 조이스가 가게를 계속 키웠어요.</p>
+<p>어찌나 캐나다다워졌는지, 2006년에는 <strong>캐나다 커피 시장의 62%</strong>를 차지했어요. 스타벅스는 고작 7%였고요. 아침이 이 가게의 무대예요. 2009년에는 매출의 약 60%가 아침에 나왔고, 그중 절반 넘게가 커피였어요.</p>
+<p>그런데 2014년에 버거킹이 114억 미국 달러에 팀 홀튼을 사들였어요. 2018년에는 캐나다에서 가장 믿을 만한 회사 순위에서 13위에서 67위로 떨어졌어요.</p>
+<p>캐나다의 부엌 식탁에 드라이브스루가 달렸다고 생각하면 돼요.</p>
+<hr />
+<h2>7. 🇵🇭 졸리비는 아이스크림 가게로 시작했어요</h2>
+<p><img alt="필리핀 세부시의 졸리비 매장, 면 요리를 곁들인 치킨조이, 졸리비 900번째 매장" src="../images/07.jpg" />
+1975년, 토니 탄 칵티옹의 가족은 필리핀 케손시티에 아이스크림 가게를 열었어요. 그런데 손님들이 아이스크림보다 따뜻한 샌드위치와 식사를 더 좋아해서, 1978년에 가게를 졸리비라는 햄버거 가게로 바꿨어요.</p>
+<p>1981년 맥도날드가 필리핀에 들어왔을 때도 졸리비는 무너지지 않았어요. 필리핀 사람 입맛에 집중했거든요. 바삭한 치킨조이 프라이드치킨과 핫도그 조각이 들어간 달콤한 스파게티 같은 메뉴로요. 지금은 필리핀 1등 패스트푸드 체인이에요.</p>
+<p>해외 진출은 더 어려웠어요. 첫 해외 매장이었던 싱가포르 가게는 겨우 1년 만에 문을 닫았어요. 그래도 계속 도전해서, 2024년에는 필리핀 밖 17개국에 400곳이 넘는 매장이 생겼어요.</p>
+<p>다시 말해, 집밥 같은 맛으로 세계 최대 햄버거 체인을 이긴 거예요.</p>
+<hr />
+<h2>8. 🇺🇸 피자헛이라는 이름은 작은 간판 때문에 생겼어요</h2>
+<p><img alt="오하이오주 애선스의 빨간 지붕 피자헛, 피자헛 피자, 또 다른 빨간 지붕 피자헛" src="../images/08.jpg" />
+1958년, 캔자스주 위치토의 대학생 형제 댄과 프랭크 카니는 엄마에게 600달러를 빌려 피자 가게를 열었어요. 간판에 글자가 8개밖에 안 들어가서 이름을 Pizza Hut(피자헛)으로 지었어요.</p>
+<p>1년도 안 돼 가게가 6곳이 됐어요. 1969년에는 유명한 빨간 지붕 건물이 등장했고, 1971년에는 가장 큰 피자 체인이 됐어요. 1994년에는 인터넷으로 피자를 주문하는 것까지 시험해 봤어요.</p>
+<p>지금은 작아지고 있어요. 2018년쯤 미국에서 도미노피자에 따라잡혔고, 2025년에 약 130곳이 문을 닫았고 2026년에도 250곳을 더 닫을 계획이었어요. 그리고 2026년에 주인 회사가 이 체인을 팔았어요.</p>
+<p>너무 작은 간판이 이름을 지어 준 피자 제국이에요.</p>
+<hr />
+<h2>9. 🇺🇸 치폴레는 맥도날드의 돈으로 컸어요</h2>
+<p><img alt="오리건주 올버니의 치폴레 매장, 치킨 부리토 볼, 마이애미의 치폴레" src="../images/09.jpg" />
+스티브 엘스는 샌프란시스코의 요리사였는데, 그 도시 미션 지구의 부리토 가게들을 정말 좋아했어요. 1993년에 콜로라도주에 자기 가게를 열었어요. 신선한 음식도 빨리 나올 수 있다는 걸 보여 주고 싶었거든요.</p>
+<p>1998년, 치폴레 매장이 겨우 16곳일 때 맥도날드가 회사의 큰 몫을 사들였어요. 2006년 맥도날드가 지분을 다 팔았을 때는 매장이 500곳이 넘었어요. 맥도날드는 약 3억 6,000만 달러를 넣고 15억 달러를 가져갔어요. 거의 네 배예요.</p>
+<p>신선한 음식은 약점이기도 해요. 치폴레가 직접 낸 보고서에도 신선한 고기와 채소는 냉동 식품보다 식중독 위험이 높다고 나와 있고, 2015년에는 여러 건의 식중독 사고가 뉴스에 나왔어요. 지금은 매장이 4,000곳이고, 2024년에는 대표였던 브라이언 니콜이 스타벅스를 이끌러 떠났어요.</p>
+<p>햄버거 거인이 키워 준 부리토 가게예요.</p>
+<hr />
+<h2>10. 🇺🇸 타코벨 창업자는 길 건너 식당에서 타코를 배웠어요</h2>
+<p><img alt="호주 시드니의 타코벨, 도리토스 로코스 타코, 밤에 불이 켜진 타코벨" src="../images/10.jpg" />
+글렌 벨은 1948년부터 캘리포니아주 샌버너디노에서 핫도그 가게를 했어요. 길 건너편에는 바삭한 타코로 줄이 길게 늘어서는 멕시코 식당 미틀라 카페가 있었어요. 벨은 그 타코를 따라 만들어 보려 했고, 결국 카페의 주방장 글로리아 호일이 만드는 법을 보여 줬어요.</p>
+<p>그는 1962년 캘리포니아주 다우니에 첫 타코벨을 열었어요. 건물은 400제곱피트(37㎡)로 차 두 대가 들어가는 차고만 했어요. 지금은 8,212개 매장에서 1년에 20억 명이 넘는 손님을 받고, 2012년에는 도리토스 과자로 타코 껍질까지 만들었어요.</p>
+<p>가장 웃긴 고민은 멕시코예요. 타코벨은 1992년 멕시코시티에 문을 열었다가 2년 만에 닫았고, 2007년 몬테레이에서 다시 도전했지만 2010년에 또 닫았어요.</p>
+<p>멕시코에서 타코를 파는 건 펭귄에게 얼음을 파는 것 같았어요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>맥도날드는 어디에나 있어서, 《이코노미스트》라는 신문은 빅맥 가격으로 나라마다 돈의 가치를 비교해요. 이걸 빅맥 지수라고 해요. 어떤 나라의 빅맥이 다른 나라보다 훨씬 비싸면, 그 나라 돈이 "원래보다" 더 비싸게 평가돼 있다는 힌트가 돼요. 2015년에는 스위스의 빅맥이 세계에서 가장 비쌌어요. 햄버거, 버스표, 영화표 같은 일상의 물건이 나라마다 얼마인지 알아보면 다음에 탐험할 멋진 목록이 될 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Pike_Place_Market_-_Starbucks_circa_1977.jpg">Pike Place Market - Starbucks circa 1977.jpg</a> by Pike Place Market. See File talk:Pike Place Market - Starbucks circa 1977.jpg for further discussion., <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/66801522@N00/14576988969">Original Starbucks, Pike Place Market 2014 (flickr)</a> by ray_explores, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Starbucks_caramel_brulee_latte.jpg">Starbucks caramel brulee latte.jpg</a> by c w, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://www.flickr.com/photos/66489750@N00/6409287729">The Original Dunkin Donuts Store (flickr)</a> by shinya, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Dunkin%27_Donuts_case_September_2013.png">Dunkin&#x27; Donuts case September 2013.png</a> by Dunkin337, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Dunkin%27_Donuts_in_Green_Island,_New_York.jpg">Dunkin&#x27; Donuts in Green Island, New York.jpg</a> by Tyler A. McNeil, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:McDonalds_Restaurant,_Downey,_CA.jpg">McDonalds Restaurant, Downey, CA.jpg</a> by Andrew Blackburn, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_Hamburgers_Sign.jpg">Historic Downey McDonalds Hamburgers Sign.jpg</a> by Northwalker, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_Big_Mac_Set_in_Japan_2022.06.02.jpg">McDonald’s Big Mac Set in Japan 2022.06.02.jpg</a> by はらまち, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Harland_Sanders_Cafe_in_Corbin,_Kentucky_(25552587963).png">Harland Sanders Cafe in Corbin, Kentucky (25552587963).png</a> by Ka!zen, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/108982746@N06/36306711474">Colonel Sanders&#x27; business card (flickr)</a> by Blue MauMau, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Looking_down_into_KFC_bucket_of_fried_chicken_(34956588243).jpg">Looking down into KFC bucket of fried chicken (34956588243).jpg</a> by Willis Lam, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Subway_storefront_in_Kent,_Washington.jpg">Subway storefront in Kent, Washington.jpg</a> by Roc0ast3r, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:6_inch_Subway_turkey_sandwich_-_September_2022_-_Sarah_Stierch.jpg">6 inch Subway turkey sandwich - September 2022 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Subway_storefront_in_Tokyo,_2019_-_314.jpg">Subway storefront in Tokyo, 2019 - 314.jpg</a> by Another Believer, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Tim_Hortons_in_Winnipeg,_MB,_Canada.jpg">Tim Hortons in Winnipeg, MB, Canada.jpg</a> by Quintin Soloviev, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Breakfast_from_Tim_Hortons.jpg">Breakfast from Tim Hortons.jpg</a> by LingLass, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Donuts_displayed_for_sale_in_Tim_Hortons_2025-06-12.jpg">Donuts displayed for sale in Tim Hortons 2025-06-12.jpg</a> by Andy Li, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Jollibee_store_in_Cebu_City.jpg">Jollibee store in Cebu City.jpg</a> by Aerous, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Jollibee_Chickenjoy_with_Palabok.jpg">Jollibee Chickenjoy with Palabok.jpg</a> by Jeff, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:900th_store_of_Jollibee.JPG">900th store of Jollibee.JPG</a> by Jojit Ballesteros, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Pizza_Hut_Athens_OH_USA.JPG">Pizza Hut Athens OH USA.JPG</a> by Ed!(talk)(Hall of Fame), <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#8: <a href="https://www.flickr.com/photos/34046467@N06/4038422066">Pizza Hut pizza (flickr)</a> by chordmonkey, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/30512529@N00/2600949501">Pizza Hut Restaurant, Miles City (flickr)</a> by dave_mcmt, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_restaurant_in_Albany,_Oregon.jpg">Chipotle restaurant in Albany, Oregon.jpg</a> by Rick Obst, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_burrito_bowl_-_October_2024_-_Sarah_Stierch.jpg">Chipotle burrito bowl - October 2024 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_Brickell,_Miami_Florida_Sept_2022.jpg">Chipotle Mexican Grill Brickell, Miami Florida Sept 2022.jpg</a> by Phillip Pessar, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_bell_sydney.jpg">Taco bell sydney.jpg</a> by WhisperToMe, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_Bell_Doritos_Locos_Tacos_(6871486668).jpg">Taco Bell Doritos Locos Tacos (6871486668).jpg</a> by zombieite, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Taco_Bell_restaurant_in_Clemmons,_NC,_at_night.jpg">Taco Bell restaurant in Clemmons, NC, at night.jpg</a> by Candeadly, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li></ol></details>
+</main>
+</body>
+</html>
