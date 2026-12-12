@@ -116,6 +116,14 @@ Everything is local: no Claude Docs or online artifacts. Let `O` = `<home>/outpu
    - `python3 <skill>/scripts/photos.py build <builddir> plan.json` writes `images/`, `credits.json` and `sheet.jpg`. A failed download is skipped and the next candidate used. Downloads go to a cache shared by every sheet (`<home>/.photo-cache`, gitignored), so reruns and repeat photos are never fetched twice. Exit code 2 means an entry ran out of candidates: add more and rerun.
    - **Read `sheet.jpg` and look at it.** Reorder or replace dark, blurry, badly cropped, off-topic or inappropriate photos, then rerun.
 3. **Write the report**: create `O`, copy `<builddir>/images/` and `<builddir>/credits.json` into it (not `sheet.jpg`), and write `O/<base>.md` in the frozen format. Reread it against the voice rules and the sources before moving on.
+   - **Audit (required, before translating)**: go through the finished English draft one sentence at a time and check every date, number, name, place and claim against the extract or source it came from. Look out for:
+     - the wrong year: when a deal was agreed versus when it closed, or the year it was announced versus the year it happened;
+     - "as of" figures given as if they were current;
+     - order of events that the sentence gets wrong (who did what before what);
+     - words stronger than the source ("trusted" when the source says "reputable");
+     - a figure that is ambiguous (does "17 countries" include the home country?).
+     
+     For recent events (the last two years), confirm with a web search, since Wikipedia can lag. Fix or soften anything the sources don't support, or cut it. Then tell the user in one line how many fixes the audit made. Translate only the audited text. If a published sheet is corrected later, apply the same fixes to every translation.
 4. **Translate**: for each non-main language in `languages.json`, write `O/<base>.<code>.md` following *Languages* above. Reread each one against the English, entry by entry, so nothing is missing or changed.
 5. **Render**: `python3 <skill>/scripts/render.py O --credits` writes `O/<base>.html` and one `O/<base>.<code>.html` per translation. Leave out `--credits` only if the user says the page won't be public.
 6. **PDF** (if Google Chrome is installed), once per language: `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=5000 --print-to-pdf=O/<base>.pdf "file://O/<base>.html"`, and the same with `<base>.<code>` for each translation. Without Chrome, skip it and tell the user to print the HTML from a browser.
