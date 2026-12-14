@@ -80,3 +80,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-11 · Silly Look-Alike Words in English and Spanish · 2026-12-11-01-top-10-silly-look-alike-words-in-english-and-spanish
 - 2026-12-12 · Fast Food Chains: Origin Stories, Growth and Struggles · 2026-12-12-01-top-10-fast-food-chains-origin-stories-growth-and-struggles
 - 2026-12-13 · Chocolate Brands and Their Surprising Stories · 2026-12-13-01-top-10-chocolate-brands-and-their-surprising-stories
+- 2026-12-14 · Happy Accidents and Side Projects in Video Game History · 2026-12-14-01-top-10-happy-accidents-and-side-projects-in-video-game
