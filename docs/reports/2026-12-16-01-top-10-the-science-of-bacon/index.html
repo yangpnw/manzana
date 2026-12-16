@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 The Science of Bacon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><span aria-current="page">English</span> · <a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="es-419/" hreflang="es-419" lang="es-419">Español</a> · <a href="ko/" hreflang="ko" lang="ko">한국어</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../archive.html">All sheets</a></nav>
+<h1>🌍 Top 10 The Science of Bacon</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>Dec 16, 2026</span></p>
+<hr />
+<h2>1. 🍳 Bacon's smell comes from the Maillard reaction</h2>
+<p><img alt="Bacon pieces sizzling in a frying pan, a burger stacked with crispy bacon, and an egg baked in a bacon cup" src="images/01.jpg" />
+When bacon hits a hot pan, its protein building blocks (amino acids) and sugars, some from the cure, start reacting with each other. This is the <strong>Maillard reaction</strong>, named after French chemist Louis Camille Maillard, who described it in 1912.</p>
+<p>It kicks in fast at about 140 to 165 °C (280 to 330 °F), which is half again as hot as boiling water. That's one reason bacon browns in a hot pan but not in a pot of boiling water.</p>
+<p>The reaction makes hundreds of different flavor and smell chemicals at once. A Nobel Prize-winning chemist called it "by far the most widely practiced chemical reaction in the world."</p>
+<p>It's the same trick that browns toast, cookies and toasted marshmallows.</p>
+<hr />
+<h2>2. 🔥 Smoke flavors bacon and fights germs on its surface</h2>
+<p><img alt="An iron wood stove inside a smokehouse, a plate of smoked bacon with scrambled eggs, and cured meats hanging over a market stall" src="images/02.jpg" />
+Lots of bacon is smoked over burning wood, sometimes for up to 18 hours. When wood burns, one of its tough parts breaks down into smelly chemicals: <strong>guaiacol</strong> gives the smoky taste and syringol gives most of the smoky smell.</p>
+<p>Some of those smoke chemicals also slow down germs and stop fat from going stale. But smoke only soaks a little way into meat, so bacon is salted too. Smoke alone can't keep it safe.</p>
+<p>Some North American bacon makers smoke theirs over burning corncobs instead of wood.</p>
+<p>Think of smoke as a flavor spray that also works like a thin germ shield.</p>
+<hr />
+<h2>3. 🩷 Bacon is pink because of a chemical that grabs iron</h2>
+<p><img alt="A bag of pink curing salt, a close-up of raw bacon slices, and a tray of raw bacon strips" src="images/03.jpg" />
+Meat cured with plain salt turns a brownish gray. Bacon stays pink because its cure also has nitrite.</p>
+<p>Here's how: the nitrite breaks down into a gas called nitric oxide → it grabs the iron atom in the middle of myoglobin (the red protein that stores oxygen in muscle) → the meat turns red when raw and pink when cooked. It takes only <strong>2 to 14 parts per million</strong>, less than half a teaspoon in a full bathtub.</p>
+<p>Nitrite also stops the germ that causes botulism, a rare but very dangerous food poisoning. Curing salt is dyed pink on purpose so nobody mixes it up with table salt.</p>
+<p>Basically, bacon's pink color is a tiny chemical hug around an iron atom.</p>
+<hr />
+<h2>4. 🥬 "Uncured" bacon is usually cured with celery</h2>
+<p><img alt="Workers at a celery harvest in 1898, cups of celery and carrot sticks, and two slices of raw bacon on a wooden board" src="images/04.jpg" />
+In the United States, bacon only counts as "cured" if the nitrite or nitrate is made in a factory.</p>
+<p>So when makers cure bacon with nitrite from celery or beets instead, the rules say it must be labeled <strong>"uncured."</strong> The chemistry is the same, and the label has to add something like "no nitrates or nitrites added except for that naturally occurring in celery."</p>
+<p>And here's the twist: about 80% of the nitrate a typical person eats comes from vegetables, like spinach and beets, not from meat.</p>
+<p>In other words, it's the same chemistry dressed up as a vegetable.</p>
+<hr />
+<h2>5. 🍊 Vitamin C helps stop harmful chemicals in hot bacon</h2>
+<p><img alt="Dark, burnt bacon pieces in a pan, a close-up of an orange vitamin C tablet, and orange slices on a plate" src="images/05.jpg" />
+That nitrite has a downside. Frying bacon very hot can turn some of it into nitrosamines, chemicals linked to cancer. Bacon fried hotter can have more of them than bacon fried gently.</p>
+<p>Around 1970, scientists found that vitamin C blocks nitrosamines from forming. Now nitrite-cured meat made in the United States must contain at least <strong>550 parts per million of vitamin C</strong>, or a cheaper twin chemical that works just as well. Vitamin E helps too.</p>
+<p>That's why the ingredient list on a bacon pack often includes something like "sodium erythorbate."</p>
+<p>Think of it as a bodyguard that rides along inside every slice.</p>
+<hr />
+<h2>6. ⚠️ Scientists are sure processed meat raises one cancer risk</h2>
+<p><img alt="A hot dog with mustard, a crowded New York deli, and a cooked breakfast with bacon, sausage, eggs and beans" src="images/06.jpg" />
+In 2015, the World Health Organization's cancer experts put processed meats like bacon, ham and hot dogs in <strong>Group 1</strong>. That means they found strong enough proof that these foods can cause colorectal cancer (cancer of the large intestine).</p>
+<p>The WHO said eating processed meat regularly makes that cancer 18% more likely. That's 18% more than a person's normal chance, not 18 out of every 100 people.</p>
+<p>Studies also link processed meat to heart disease and type 2 diabetes, and bacon is very salty.</p>
+<p>So bacon is a "sometimes" food, like birthday cake, not an everyday one.</p>
+<hr />
+<h2>7. 🐷 Bacon fat sets off a gut hormone decoded from pigs</h2>
+<p><img alt="A cooked breakfast with bacon and fried eggs, a young pig standing in straw, and a pig looking through a fence" src="images/07.jpg" />
+When fatty food like bacon leaves your stomach and reaches the start of your small intestine, special cells there release a hormone called <strong>cholecystokinin</strong>, or CCK.</p>
+<p>CCK does three jobs at once. It slows down your stomach so food leaves it more gently, it tells your gallbladder to squeeze out bile, and it tells your pancreas to pour in digestive juices. It also helps you feel full.</p>
+<p>Its long name means "move the bile sac" in Greek. And here's the twist: two Swedish scientists worked out its exact recipe using CCK from pigs, and published it in 1968.</p>
+<p>Basically, the pig helped explain how we digest the pig.</p>
+<hr />
+<h2>8. 🧼 Your body breaks up bacon fat with its own dish soap</h2>
+<p><img alt="Golden drops of oil floating on water, soapy bubbles in a sink, and a jar of saved bacon grease" src="images/08.jpg" />
+Fat and water don't mix, and the juices in your gut are mostly water. So your liver makes <strong>bile</strong>, a yellow-green liquid, about 400 to 800 mL a day, or roughly 1½ to 3½ cups.</p>
+<p>Bile works like dish soap. Each bile salt has one side that likes water and one side that likes fat → they wrap around fat into tiny balls → those tiny balls have much more surface. That surface is where an enzyme from your pancreas snips each fat molecule into three smaller pieces.</p>
+<p>Without bile, most of the fat you eat would just come out in your poop.</p>
+<p>So when you scrub a greasy pan, you're doing what your gut does after breakfast.</p>
+<hr />
+<h2>9. 🚚 Bacon fat takes a secret side road into your blood</h2>
+<p><img alt="A gloved hand holding a blood sample tube, jars of ghee and bacon grease, and oil drops floating in water" src="images/09.jpg" />
+Sugars and proteins from food go straight from your intestine to your liver. Fat takes a different path.</p>
+<p>Inside the wall of your intestine, the fat pieces are glued back together and packed into delivery bubbles called <strong>chylomicrons</strong>, which are about 83 to 92% fat. These go into tiny lymph vessels instead of blood vessels, travel up through your body, and join your blood in big veins under your collarbones.</p>
+<p>The biggest chylomicrons are about 1,000 nanometers across, roughly a hundredth as wide as a hair. That makes them the only fat carriers in blood big enough to see with an ordinary light microscope.</p>
+<p>In other words, fat skips the liver's front door and comes in through a side road.</p>
+<hr />
+<h2>10. 🚀 An astronaut's favorite food on the Moon trip was bacon squares</h2>
+<p><img alt="A pack of freeze-dried space bacon bars, astronaut Harrison Schmitt on the Moon, and a packed Apollo meal bag" src="images/10.jpg" />
+In space, crumbs are a real problem: they float around and can get into equipment. So early space food came as bite-sized cubes coated in gelatin to stop them from crumbling.</p>
+<p>Harrison Schmitt flew to the Moon on Apollo 17, and his favorite food on the mission was <strong>bacon squares</strong>. Freeze-dried bacon bars from the space program are now kept in a Smithsonian museum in Washington, D.C.</p>
+<p>Crumbs had already caused trouble years earlier. On Gemini 3, an astronaut sneaked a corned beef sandwich aboard, the floating crumbs were a worry, and the stunt led to a hearing in the US Congress.</p>
+<p>Bacon went all the way to the Moon, as long as it didn't make crumbs.</p>
+<hr />
+<h3>Fun fact</h3>
+<p>Bacon and eggs became "the" American breakfast partly thanks to an advertising trick. In 1922, a company that sold bacon hired a man named Edward Bernays to boost sales. He had a doctor ask 5,000 other doctors whether a big breakfast was healthier than a light one, about 4,500 agreed, and newspapers ran headlines about it, with bacon and eggs pitched as the perfect big breakfast. Bacon sales went up, and many other foods we think of as "normal" have similar marketing stories, which could make a whole new Top 10.</p>
+<details class="credits"><summary>Photo credits (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/75001512@N00/8675972581">cooking bacon (3) (flickr)</a> by Joelk75, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/28340490@N03/3182586199">Lotsa crispy bacon (flickr)</a> by cortneymartin82, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/24468935@N03/6989385737">Eggs in a Bacon Cup (flickr)</a> by razvan.orendovici, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Allan_Benton%27s_Smokehouse.JPG">Allan Benton&#x27;s Smokehouse.JPG</a> by Smokymountaineer, Public domain</li><li>#2: <a href="https://www.flickr.com/photos/10559879@N00/2553646804">Bacon and Scrmabled Eggs - The Smokehouse Naturally Smoked Bacon (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Jamones_y_bacalao_en_el_Mercado_Municipal_de_Sao_Paulo.jpg">Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg</a> by Wilfredo Rodríguez (Wilfredor), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/22198928@N00/3622370290">Pink Curing Salt (flickr)</a> by thebittenword.com, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_the_piled_slices_of_raw_bacon.jpg">Close-up of the piled slices of raw bacon.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Raw_bacon_brightened.png">Raw bacon brightened.png</a> by ryan.dowd, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#4: <a href="https://www.flickr.com/photos/30346812@N07/2851365626">Celery harvest at Wintersburg, 1898 (flickr)</a> by Orange County Archives, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/26327184@N07/5223606057">Carrots and Celery (flickr)</a> by Honey Tee, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Two_slices_of_raw_bacon_and_parsley_on_the_wooden_board._Two_tomatoes_next_to_it.jpg">Two slices of raw bacon and parsley on the wooden board. Two tomatoes next to it.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/12471666@N06/3974266557">Burnt bacon. (flickr)</a> by linecook, <a href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/58301516@N00/41765655075">A very close-up photo of a small disk-shaped orange Vitamin C tablet. (flickr)</a> by David Jackmanson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/13983135@N08/5374114180">20/365 - 01/20/11 - Vitamin Orange (flickr)</a> by Shardayyy, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/35034346243@N01/6161051107">hot dog (flickr)</a> by stu_spivack, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/75683070@N00/7237383570">Katz&#x27;s Delicatessen, Manhattan, New York (flickr)</a> by Ken Lund, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Bacon_egg_sausage_beans_at_Starmugs_Cafe_on_Lordship_Lane_Tottenham_London_England.jpg">Bacon egg sausage beans at Starmugs Cafe on Lordship Lane Tottenham London England.jpg</a> by Acabashi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/10559879@N00/4372648300">The full English - Cumulus Inc AUD18 (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/37996646802@N01/8124188768">OINK! (flickr)</a> by cogdogblog, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/18295242@N00/195111980">Cute Little Pig! (flickr)</a> by Laurel Fan, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/92899351@N08/16074051604">oil and water (flickr)</a> by Martin Cooper Ipswich, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/24537121@N03/4296719443">Sudsy dishes rack (flickr)</a> by mia.judkins, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/61098690@N00/6465530551">Bacon grease cuts jar in half (flickr)</a> by Digital Sextant, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.rawpixel.com/image/5911629/image-public-domain-person-doctor">Free blood sample tube image (rawpixel)</a> by unknown, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#9: <a href="https://www.flickr.com/photos/75218757@N00/4509278415">Ghee &amp; Bacon Grease (flickr)</a> by ljguitar, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/21649179@N00/2141144316">Olive oil bubble variations (flickr)</a> by fdecomite, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Freeze_dried_bacon_bars_(cropped).jpg">Freeze dried bacon bars (cropped).jpg</a> by The Failed Photographer, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#10: <a href="https://www.flickr.com/photos/24662369@N07/8252449837">Scientist-astronaut Harrison Schmitt (nasa)</a> by NASA Goddard Photo and Video, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/44124348109@N01/35214203144">Buzz Aldrin&#x27;s Spare Apollo Meal (flickr)</a> by jurvetson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

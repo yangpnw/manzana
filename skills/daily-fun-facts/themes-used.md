@@ -82,3 +82,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-13 · Chocolate Brands and Their Surprising Stories · 2026-12-13-01-top-10-chocolate-brands-and-their-surprising-stories
 - 2026-12-14 · Happy Accidents and Surprises in Minecraft History · 2026-12-14-02-top-10-happy-accidents-and-surprises-in-minecraft-history
 - 2026-12-15 · Free Minecraft Marketplace Items · 2026-12-15-01-top-10-free-minecraft-marketplace-items
+- 2026-12-16 · The Science of Bacon · 2026-12-16-01-top-10-the-science-of-bacon

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 베이컨 속 과학</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 베이컨 속 과학</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 16일</span></p>
+<hr />
+<h2>1. 🍳 베이컨 냄새는 마이야르 반응에서 나와요</h2>
+<p><img alt="프라이팬에서 지글지글 익는 베이컨 조각, 바삭한 베이컨을 넣은 햄버거, 베이컨 컵에 구운 달걀" src="../images/01.jpg" />
+베이컨이 뜨거운 팬에 닿으면, 단백질을 이루는 작은 블록(아미노산)과 당(일부는 염지액에서 온 것)이 서로 반응하기 시작해요. 이게 바로 <strong>마이야르 반응</strong> 이에요. 1912년에 이 반응을 설명한 프랑스 화학자 루이 카미유 마이야르의 이름을 땄어요.</p>
+<p>이 반응은 약 140~165 °C(280~330 °F)에서 빠르게 일어나요. 끓는 물보다 절반쯤 더 뜨거운 온도예요. 베이컨이 뜨거운 팬에서는 노릇해지지만 끓는 물 냄비에서는 그렇지 않은 이유 중 하나가 바로 이거예요.</p>
+<p>이 반응은 맛과 냄새를 내는 물질을 한꺼번에 수백 가지나 만들어요. 노벨상을 받은 한 화학자는 이 반응을 "세상에서 단연코 가장 많이 쓰이는 화학 반응"이라고 불렀어요.</p>
+<p>토스트, 쿠키, 구운 마시멜로를 노릇하게 만드는 것도 똑같은 비법이에요.</p>
+<hr />
+<h2>2. 🔥 연기는 베이컨에 맛을 내고 겉면의 세균과도 싸워요</h2>
+<p><img alt="훈제실 안의 쇠로 된 장작 난로, 스크램블드에그와 함께 나온 훈제 베이컨 한 접시, 시장 가게 위에 걸린 염장 고기" src="../images/02.jpg" />
+베이컨은 대부분 타는 나무 위에서 훈제하는데, 길게는 18시간까지 걸려요. 나무가 타면 그 안의 단단한 성분 하나가 냄새 나는 화학 물질로 쪼개져요. <strong>과이아콜</strong> 은 훈제 맛을, 시링골은 훈제 냄새의 대부분을 내요.</p>
+<p>연기 속 화학 물질 중 일부는 세균이 자라는 걸 늦추고, 지방이 상하는 것도 막아 줘요. 하지만 연기는 고기 속으로 아주 조금밖에 스며들지 않아서, 베이컨은 소금으로도 절여요. 연기만으로는 안전하게 지킬 수 없거든요.</p>
+<p>북미의 어떤 베이컨 회사들은 나무 대신 옥수숫대를 태워서 훈제해요.</p>
+<p>연기는 맛을 내는 스프레이이면서, 얇은 세균 방패 역할도 한다고 생각하면 돼요.</p>
+<hr />
+<h2>3. 🩷 베이컨이 분홍색인 건 철을 꽉 잡는 화학 물질 때문이에요</h2>
+<p><img alt="분홍색 염장용 소금 봉지, 생베이컨 조각을 가까이서 찍은 사진, 쟁반에 늘어놓은 생베이컨 줄" src="../images/03.jpg" />
+그냥 소금으로만 절인 고기는 회갈색이 돼요. 베이컨이 분홍빛을 유지하는 건 염지액에 아질산염이 들어 있어서예요.</p>
+<p>원리는 이래요. 아질산염이 일산화질소라는 기체로 쪼개져요 → 이 기체가 미오글로빈(근육에 산소를 저장하는 빨간 단백질) 한가운데 있는 철 원자를 꽉 잡아요 → 고기가 날것일 땐 빨갛고, 익히면 분홍색이 돼요. 필요한 양은 <strong>100만분의 2~14</strong> 뿐이에요. 물을 가득 채운 욕조에 반 티스푼도 안 되는 양이에요.</p>
+<p>아질산염은 보툴리누스 중독을 일으키는 세균도 막아 줘요. 드물지만 아주 위험한 식중독이에요. 염장용 소금은 일부러 분홍색으로 물들여서, 아무도 식탁용 소금과 헷갈리지 않게 해요.</p>
+<p>쉽게 말해, 베이컨의 분홍색은 철 원자 하나를 감싸 안은 작은 화학 포옹이에요.</p>
+<hr />
+<h2>4. 🥬 "무염지" 베이컨은 보통 셀러리로 염지해요</h2>
+<p><img alt="1898년 셀러리 수확 현장의 일꾼들, 셀러리와 당근 스틱을 담은 컵들, 나무 도마 위의 생베이컨 두 조각" src="../images/04.jpg" />
+미국에서는 공장에서 만든 아질산염이나 질산염을 쓴 베이컨만 "염지한" 것으로 쳐요.</p>
+<p>그래서 셀러리나 비트에서 얻은 아질산염으로 베이컨을 절이면, 규정상 <strong>"무염지(uncured)"</strong> 라고 써야 해요. 화학 반응은 똑같은데도요. 게다가 라벨에 "셀러리에 자연적으로 들어 있는 것 외에는 질산염이나 아질산염을 넣지 않았음" 같은 문구도 붙여야 해요.</p>
+<p>그리고 반전이 있어요. 보통 사람이 먹는 질산염의 약 80%는 고기가 아니라 시금치나 비트 같은 채소에서 와요.</p>
+<p>다시 말해, 채소 옷을 입은 똑같은 화학이에요.</p>
+<hr />
+<h2>5. 🍊 비타민 C가 뜨거운 베이컨 속 해로운 물질을 막아 줘요</h2>
+<p><img alt="팬 위의 시커멓게 탄 베이컨 조각, 주황색 비타민 C 알약을 가까이서 찍은 사진, 접시에 놓인 오렌지 조각" src="../images/05.jpg" />
+아질산염에는 나쁜 점도 있어요. 베이컨을 아주 센 불에 구우면, 아질산염 일부가 나이트로사민으로 바뀔 수 있어요. 암과 관련된 화학 물질이에요. 센 불에 구운 베이컨은 약한 불에 구운 것보다 이게 더 많을 수 있어요.</p>
+<p>1970년쯤, 과학자들은 비타민 C가 나이트로사민이 생기는 걸 막는다는 걸 알아냈어요. 그래서 지금 미국에서 만드는 아질산염 염지 고기에는 <strong>100만분의 550 이상의 비타민 C</strong>, 또는 값은 더 싸고 효과는 똑같은 쌍둥이 물질을 꼭 넣어야 해요. 비타민 E도 도움이 돼요.</p>
+<p>그래서 베이컨 포장지의 원재료 목록에는 "에리토르브산나트륨" 같은 게 자주 들어 있어요.</p>
+<p>베이컨 한 장 한 장에 타고 다니는 경호원이라고 생각하면 돼요.</p>
+<hr />
+<h2>6. ⚠️ 과학자들은 가공육이 어떤 암의 위험을 높인다고 확신해요</h2>
+<p><img alt="머스터드를 뿌린 핫도그, 사람들로 북적이는 뉴욕의 델리, 베이컨·소시지·달걀·콩이 나온 아침 식사" src="../images/06.jpg" />
+2015년, 세계보건기구(WHO)의 암 전문가들은 베이컨, 햄, 핫도그 같은 가공육을 <strong>1군</strong> 에 넣었어요. 이 음식들이 대장암(큰창자에 생기는 암)을 일으킬 수 있다는 충분히 강한 증거를 찾았다는 뜻이에요.</p>
+<p>WHO는 가공육을 자주 먹으면 그 암에 걸릴 가능성이 18% 높아진다고 했어요. 이건 그 사람이 원래 가진 확률보다 18% 더 높다는 뜻이지, 100명 중 18명이 걸린다는 뜻이 아니에요.</p>
+<p>연구에서는 가공육이 심장병과 2형 당뇨병과도 관련이 있다고 나왔고, 베이컨은 아주 짜기도 해요.</p>
+<p>그러니까 베이컨은 생일 케이크처럼 "가끔" 먹는 음식이지, 매일 먹는 음식이 아니에요.</p>
+<hr />
+<h2>7. 🐷 베이컨 기름은 돼지로 비밀을 풀어낸 장 호르몬을 깨워요</h2>
+<p><img alt="베이컨과 달걀 프라이가 나온 아침 식사, 짚 위에 서 있는 아기 돼지, 울타리 사이로 내다보는 돼지" src="../images/07.jpg" />
+베이컨처럼 기름진 음식이 위를 떠나 작은창자의 시작 부분에 닿으면, 거기 있는 특별한 세포들이 <strong>콜레시스토키닌</strong>, 줄여서 CCK라는 호르몬을 내보내요.</p>
+<p>CCK는 한 번에 세 가지 일을 해요. 위를 천천히 움직이게 해서 음식이 부드럽게 빠져나가게 하고, 쓸개에게 쓸개즙을 짜내라고 하고, 이자(췌장)에게 소화액을 부으라고 해요. 배부르다는 느낌이 들게 도와주기도 해요.</p>
+<p>이 긴 이름은 그리스어로 "쓸개 주머니를 움직인다"는 뜻이에요. 그리고 반전이 있어요. 스웨덴 과학자 두 명이 돼지의 CCK를 써서 그 정확한 '레시피'를 알아냈고, 1968년에 발표했어요.</p>
+<p>쉽게 말해, 돼지가 우리가 돼지를 어떻게 소화하는지 알려 준 셈이에요.</p>
+<hr />
+<h2>8. 🧼 우리 몸은 자기만의 주방 세제로 베이컨 기름을 쪼개요</h2>
+<p><img alt="물 위에 뜬 금빛 기름방울, 개수대의 비누 거품, 모아 둔 베이컨 기름이 담긴 병" src="../images/08.jpg" />
+기름과 물은 섞이지 않는데, 장 속 소화액은 대부분 물이에요. 그래서 간이 <strong>쓸개즙</strong> 을 만들어요. 노란빛이 도는 초록색 액체로, 하루에 약 400~800mL, 대략 컵으로 1잔 반에서 3잔 반 정도예요.</p>
+<p>쓸개즙은 주방 세제처럼 일해요. 쓸개즙 염은 한쪽은 물을 좋아하고 다른 쪽은 기름을 좋아해요 → 기름을 감싸서 아주 작은 공으로 만들어요 → 이 작은 공들은 표면이 훨씬 넓어져요. 바로 그 표면에서 이자에서 온 효소가 지방 분자 하나하나를 더 작은 세 조각으로 잘라요.</p>
+<p>쓸개즙이 없으면, 우리가 먹은 지방 대부분이 그냥 똥으로 나와 버릴 거예요.</p>
+<p>그러니까 기름 묻은 팬을 닦을 때, 우리는 아침 먹은 뒤 장이 하는 일을 똑같이 하고 있는 거예요.</p>
+<hr />
+<h2>9. 🚚 베이컨 지방은 비밀 샛길로 피에 들어가요</h2>
+<p><img alt="장갑 낀 손에 든 혈액 검사 튜브, 기와 베이컨 기름이 담긴 병들, 물에 떠 있는 기름방울" src="../images/09.jpg" />
+음식 속 당과 단백질은 장에서 곧장 간으로 가요. 그런데 지방은 다른 길로 가요.</p>
+<p>장벽 안에서 지방 조각들이 다시 붙어서, <strong>킬로미크론</strong> 이라는 배달용 작은 거품에 담겨요. 그 안의 약 83~92%가 지방이에요. 킬로미크론은 혈관이 아니라 아주 가는 림프관으로 들어가서, 몸을 따라 위로 올라가다가 쇄골 아래 큰 정맥에서 피와 만나요.</p>
+<p>가장 큰 킬로미크론은 폭이 약 1,000나노미터로, 머리카락 굵기의 100분의 1쯤 돼요. 그래서 핏속에서 지방을 나르는 입자 중에 보통 광학 현미경으로 볼 수 있을 만큼 큰 건 이것뿐이에요.</p>
+<p>다시 말해, 지방은 간의 정문을 건너뛰고 샛길로 들어오는 거예요.</p>
+<hr />
+<h2>10. 🚀 달에 간 한 우주비행사가 가장 좋아한 음식은 베이컨 큐브였어요</h2>
+<p><img alt="동결 건조한 우주 베이컨 바 한 봉지, 달 위에 선 우주비행사 해리슨 슈미트, 포장된 아폴로 식사 봉투" src="../images/10.jpg" />
+우주에서는 부스러기가 진짜 골칫거리예요. 둥둥 떠다니다가 장비 속으로 들어갈 수 있거든요. 그래서 초기 우주 음식은 한 입 크기 큐브로 만들고, 부서지지 않게 젤라틴을 입혔어요.</p>
+<p>해리슨 슈미트는 아폴로 17호를 타고 달에 갔는데, 그 임무에서 가장 좋아한 음식이 <strong>베이컨 큐브</strong> 였어요. 우주 계획에서 쓰인 동결 건조 베이컨 바는 지금 워싱턴 D.C.의 스미스소니언 박물관에 보관돼 있어요.</p>
+<p>부스러기는 몇 년 전에도 말썽이었어요. 제미니 3호에서 한 우주비행사가 콘비프 샌드위치를 몰래 가지고 탔는데, 떠다니는 빵 부스러기가 걱정거리가 됐고, 이 장난은 결국 미국 의회 청문회로까지 이어졌어요.</p>
+<p>베이컨은 부스러기만 안 흘리면 달까지도 갈 수 있었어요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>베이컨과 달걀이 "대표" 미국식 아침 식사가 된 데에는 광고 아이디어 덕도 있어요. 1922년, 베이컨을 팔던 한 회사가 판매를 늘리려고 에드워드 버네이스라는 사람을 고용했어요. 그는 한 의사에게 다른 의사 5,000명한테 든든한 아침이 가벼운 아침보다 건강에 좋은지 물어보게 했고, 약 4,500명이 그렇다고 답했어요. 신문들은 이걸 큰 제목으로 실었고, 베이컨과 달걀은 완벽한 든든한 아침으로 소개됐어요. 그 뒤 베이컨 판매가 늘었어요. 우리가 "평범하다"고 생각하는 다른 음식들에도 이런 마케팅 이야기가 많아서, 새로운 톱 10을 하나 더 채울 수 있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://www.flickr.com/photos/75001512@N00/8675972581">cooking bacon (3) (flickr)</a> by Joelk75, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/28340490@N03/3182586199">Lotsa crispy bacon (flickr)</a> by cortneymartin82, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/24468935@N03/6989385737">Eggs in a Bacon Cup (flickr)</a> by razvan.orendovici, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Allan_Benton%27s_Smokehouse.JPG">Allan Benton&#x27;s Smokehouse.JPG</a> by Smokymountaineer, Public domain</li><li>#2: <a href="https://www.flickr.com/photos/10559879@N00/2553646804">Bacon and Scrmabled Eggs - The Smokehouse Naturally Smoked Bacon (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Jamones_y_bacalao_en_el_Mercado_Municipal_de_Sao_Paulo.jpg">Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg</a> by Wilfredo Rodríguez (Wilfredor), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/22198928@N00/3622370290">Pink Curing Salt (flickr)</a> by thebittenword.com, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_the_piled_slices_of_raw_bacon.jpg">Close-up of the piled slices of raw bacon.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Raw_bacon_brightened.png">Raw bacon brightened.png</a> by ryan.dowd, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#4: <a href="https://www.flickr.com/photos/30346812@N07/2851365626">Celery harvest at Wintersburg, 1898 (flickr)</a> by Orange County Archives, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/26327184@N07/5223606057">Carrots and Celery (flickr)</a> by Honey Tee, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Two_slices_of_raw_bacon_and_parsley_on_the_wooden_board._Two_tomatoes_next_to_it.jpg">Two slices of raw bacon and parsley on the wooden board. Two tomatoes next to it.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/12471666@N06/3974266557">Burnt bacon. (flickr)</a> by linecook, <a href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/58301516@N00/41765655075">A very close-up photo of a small disk-shaped orange Vitamin C tablet. (flickr)</a> by David Jackmanson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/13983135@N08/5374114180">20/365 - 01/20/11 - Vitamin Orange (flickr)</a> by Shardayyy, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/35034346243@N01/6161051107">hot dog (flickr)</a> by stu_spivack, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/75683070@N00/7237383570">Katz&#x27;s Delicatessen, Manhattan, New York (flickr)</a> by Ken Lund, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Bacon_egg_sausage_beans_at_Starmugs_Cafe_on_Lordship_Lane_Tottenham_London_England.jpg">Bacon egg sausage beans at Starmugs Cafe on Lordship Lane Tottenham London England.jpg</a> by Acabashi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/10559879@N00/4372648300">The full English - Cumulus Inc AUD18 (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/37996646802@N01/8124188768">OINK! (flickr)</a> by cogdogblog, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/18295242@N00/195111980">Cute Little Pig! (flickr)</a> by Laurel Fan, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/92899351@N08/16074051604">oil and water (flickr)</a> by Martin Cooper Ipswich, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/24537121@N03/4296719443">Sudsy dishes rack (flickr)</a> by mia.judkins, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/61098690@N00/6465530551">Bacon grease cuts jar in half (flickr)</a> by Digital Sextant, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.rawpixel.com/image/5911629/image-public-domain-person-doctor">Free blood sample tube image (rawpixel)</a> by unknown, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#9: <a href="https://www.flickr.com/photos/75218757@N00/4509278415">Ghee &amp; Bacon Grease (flickr)</a> by ljguitar, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/21649179@N00/2141144316">Olive oil bubble variations (flickr)</a> by fdecomite, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Freeze_dried_bacon_bars_(cropped).jpg">Freeze dried bacon bars (cropped).jpg</a> by The Failed Photographer, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#10: <a href="https://www.flickr.com/photos/24662369@N07/8252449837">Scientist-astronaut Harrison Schmitt (nasa)</a> by NASA Goddard Photo and Video, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/44124348109@N01/35214203144">Buzz Aldrin&#x27;s Spare Apollo Meal (flickr)</a> by jurvetson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

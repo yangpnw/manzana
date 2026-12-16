@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十大 培根里的科学</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <span aria-current="page">简体中文</span> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <a href="../ko/" hreflang="ko" lang="ko">한국어</a> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">全部</a></nav>
+<h1>🌍 十大 培根里的科学</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026年12月16日</span></p>
+<hr />
+<h2>1. 🍳 培根的香味来自美拉德反应</h2>
+<p><img alt="煎锅里滋滋作响的培根块、夹着脆培根的汉堡，以及烤在培根杯里的鸡蛋" src="../images/01.jpg" />
+培根一碰到热锅，里面构成蛋白质的小积木（氨基酸）和糖（有一些来自腌料）就开始互相反应。这叫 <strong>美拉德反应</strong>，是以法国化学家路易·卡米耶·美拉德的名字命名的，他在 1912 年描述了这个反应。</p>
+<p>温度到大约 140 到 165 °C（280 到 330 °F）时，它就会进行得很快，这比沸水还要热一半左右。这也是培根在热锅里会变焦黄、在一锅开水里却不会的原因之一。</p>
+<p>这个反应一下子能做出几百种不同的味道和气味物质。一位得过诺贝尔奖的化学家说，它"是世界上被使用得最多的化学反应，远远超过其他反应"。</p>
+<p>烤面包、饼干和烤棉花糖变成金黄色，也是同一个把戏。</p>
+<hr />
+<h2>2. 🔥 烟熏给培根添味道，还能对付表面的细菌</h2>
+<p><img alt="熏房里的一个铁制烧柴炉子、一盘配炒鸡蛋的烟熏培根，以及挂在市场摊位上方的腌肉" src="../images/02.jpg" />
+很多培根是用燃烧的木头熏出来的，有时要熏上 18 个小时。木头燃烧时，其中坚硬的一部分会分解成各种有味道的化学物质：<strong>愈创木酚</strong> 带来烟熏的味道，紫丁香酚则带来大部分烟熏的气味。</p>
+<p>烟里有些化学物质还能让细菌长得慢一点，也能让油脂不那么容易变质。但是烟只能钻进肉里一点点，所以培根还要用盐腌。光靠烟熏，是没办法保证它安全的。</p>
+<p>北美有些培根厂不用木头，而是烧玉米芯来熏。</p>
+<p>你可以把烟熏想成一种调味喷雾，同时还是一层薄薄的防菌罩。</p>
+<hr />
+<h2>3. 🩷 培根是粉红色的，因为有一种化学物质抓住了铁</h2>
+<p><img alt="一袋粉红色的腌制盐、生培根片的特写，以及一盘排好的生培根条" src="../images/03.jpg" />
+只用普通盐腌的肉，会变成灰褐色。培根能保持粉红色，是因为它的腌料里还有亚硝酸盐。</p>
+<p>过程是这样的：亚硝酸盐分解成一种叫一氧化氮的气体 → 它抓住肌红蛋白（肌肉里储存氧气的红色蛋白质）正中间的那个铁原子 → 肉生的时候是红色，煮熟后变成粉红色。只需要 <strong>百万分之二到十四</strong>，比一整缸洗澡水里放不到半茶匙还少。</p>
+<p>亚硝酸盐还能挡住引起肉毒中毒的细菌，这是一种很少见、但非常危险的食物中毒。腌制盐是故意染成粉红色的，免得有人把它和食盐搞混。</p>
+<p>说白了，培根的粉红色就是一个铁原子被化学物质轻轻抱住了。</p>
+<hr />
+<h2>4. 🥬 "未腌制"的培根，通常是用芹菜腌的</h2>
+<p><img alt="1898 年芹菜收获时的工人、一杯杯芹菜条和胡萝卜条，以及木板上的两片生培根" src="../images/04.jpg" />
+在美国，只有用工厂生产的亚硝酸盐或硝酸盐处理过的培根，才算"腌制"的。</p>
+<p>所以，如果厂家改用芹菜或甜菜里的亚硝酸盐来腌培根，规定说它必须标成 <strong>"未腌制"</strong>。其实化学反应是一样的，标签上还得加一句类似"除芹菜中天然存在的以外，未添加硝酸盐或亚硝酸盐"的话。</p>
+<p>还有个反转：一个普通人吃进去的硝酸盐，大约 80% 来自蔬菜，比如菠菜和甜菜，而不是来自肉。</p>
+<p>换句话说，这是同一种化学，只是换了一身蔬菜的打扮。</p>
+<hr />
+<h2>5. 🍊 维生素 C 能帮忙挡住热培根里的有害物质</h2>
+<p><img alt="锅里焦黑的培根块、一片橙色维生素 C 片的特写，以及盘子里的橙子瓣" src="../images/05.jpg" />
+亚硝酸盐也有坏处。把培根煎得很烫时，一部分亚硝酸盐会变成亚硝胺，这是一类和癌症有关的化学物质。煎得越烫的培根，里面的亚硝胺可能比小火煎的更多。</p>
+<p>大约在 1970 年，科学家发现维生素 C 能阻止亚硝胺形成。现在，美国生产的用亚硝酸盐腌制的肉，必须含有至少 <strong>百万分之 550 的维生素 C</strong>，或者一种更便宜、效果一样好的"双胞胎"化学物质。维生素 E 也能帮忙。</p>
+<p>所以培根包装上的配料表里，常常会有"异抗坏血酸钠"这样的东西。</p>
+<p>你可以把它想成一个保镖，跟着住进了每一片培根里。</p>
+<hr />
+<h2>6. ⚠️ 科学家很确定，加工肉会增加一种癌症的风险</h2>
+<p><img alt="一个挤了芥末的热狗、纽约一家挤满人的熟食店，以及一份有培根、香肠、鸡蛋和豆子的熟早餐" src="../images/06.jpg" />
+2015 年，世界卫生组织的癌症专家把培根、火腿和热狗这类加工肉列为 <strong>第 1 类</strong>。意思是，他们找到了足够有力的证据，证明这些食物会导致结直肠癌（大肠里的癌症）。</p>
+<p>世界卫生组织说，经常吃加工肉，会让得这种癌症的可能性增加 18%。这是比一个人原本的机会多 18%，不是说每 100 个人里有 18 个会得。</p>
+<p>研究还发现，加工肉和心脏病、2 型糖尿病有关，而且培根非常咸。</p>
+<p>所以培根是"偶尔吃"的食物，就像生日蛋糕，不是天天吃的。</p>
+<hr />
+<h2>7. 🐷 培根的油会启动一种用猪破解出来的肠道激素</h2>
+<p><img alt="一份有培根和煎蛋的熟早餐、一只站在稻草上的小猪，以及一只隔着栅栏往外看的猪" src="../images/07.jpg" />
+像培根这样油腻的食物离开胃、来到小肠开头的时候，那里的特殊细胞会放出一种激素，叫 <strong>胆囊收缩素</strong>，简称 CCK。</p>
+<p>CCK 一次做三件事：让胃慢下来，食物离开得更温和；叫胆囊挤出胆汁；再叫胰腺倒进消化液。它还会让你觉得饱。</p>
+<p>它的名字在希腊语里的意思是"让胆囊动起来"。还有个反转：两位瑞典科学家用猪身上的 CCK，弄清了它准确的"配方"，并在 1968 年发表了出来。</p>
+<p>说白了，是猪帮我们弄懂了我们怎么消化猪。</p>
+<hr />
+<h2>8. 🧼 你的身体用自己的"洗洁精"打散培根里的油</h2>
+<p><img alt="漂在水面上的金色油滴、水槽里的肥皂泡，以及一罐存起来的培根油" src="../images/08.jpg" />
+油和水不相溶，而你肠道里的消化液大部分是水。所以你的肝脏会做出 <strong>胆汁</strong>，一种黄绿色的液体，每天大约 400 到 800 毫升，差不多是 1 杯半到 3 杯半。</p>
+<p>胆汁就像洗洁精。每个胆盐都有一边喜欢水、一边喜欢油 → 它们把油包成一个个小球 → 这些小球的表面加起来就大多了。胰腺派来的一种酶，就在这些表面上把每个脂肪分子剪成三小块。</p>
+<p>要是没有胆汁，你吃下去的大部分脂肪都会直接跟着便便排出去。</p>
+<p>所以你刷油腻的锅时，其实是在做你的肠道吃完早饭后做的事。</p>
+<hr />
+<h2>9. 🚚 培根里的脂肪走一条秘密小路进入血液</h2>
+<p><img alt="一只戴手套的手拿着验血试管、几罐酥油和培根油，以及漂在水里的油滴" src="../images/09.jpg" />
+食物里的糖和蛋白质，会从肠道直接去肝脏。脂肪走的却是另一条路。</p>
+<p>在肠壁里面，脂肪碎片会被重新粘在一起，装进一种叫 <strong>乳糜微粒</strong> 的送货小泡泡里，里面大约 83% 到 92% 是脂肪。它们钻进细小的淋巴管而不是血管，一路往上走，在锁骨下面的大静脉里汇入血液。</p>
+<p>最大的乳糜微粒大约有 1,000 纳米宽，差不多是一根头发宽度的百分之一。所以在血液里运送脂肪的颗粒中，只有它们大到能用普通光学显微镜看见。</p>
+<p>换句话说，脂肪不走肝脏的正门，而是从一条小路进来。</p>
+<hr />
+<h2>10. 🚀 一位宇航员登月途中最爱吃的是培根块</h2>
+<p><img alt="一包冻干的太空培根条、站在月球上的宇航员哈里森·施密特，以及一个打包好的阿波罗餐袋" src="../images/10.jpg" />
+在太空里，碎屑是个大麻烦：它们会到处飘，还可能钻进设备里。所以早期的太空食物做成一口大小的方块，外面裹一层明胶，免得掉渣。</p>
+<p>哈里森·施密特乘阿波罗 17 号飞到了月球，他在这次任务里最爱吃的就是 <strong>培根块</strong>。太空计划用过的冻干培根条，现在还保存在华盛顿特区的一家史密森尼博物馆里。</p>
+<p>碎屑在好几年前就惹过麻烦。在双子座 3 号上，一位宇航员偷偷带上了一个咸牛肉三明治，飘来飘去的面包屑让人很担心，这件事最后还闹到了美国国会的听证会上。</p>
+<p>培根一路去了月球，只要它不掉渣就行。</p>
+<hr />
+<h3>趣闻</h3>
+<p>培根配鸡蛋能成为"标准"美式早餐，一部分要归功于一个广告点子。1922 年，一家卖培根的公司请来了一个叫爱德华·伯奈斯的人，帮他们提高销量。他请一位医生去问另外 5,000 位医生：丰盛的早餐是不是比简单的早餐更健康？大约 4,500 人表示同意，报纸纷纷登出相关的大标题，培根配鸡蛋也被说成是最理想的丰盛早餐。培根的销量就这样上去了。我们觉得"很平常"的许多食物，背后都有类似的营销故事，足够再凑一期新的十大。</p>
+<details class="credits"><summary>图片来源（Wikimedia Commons）</summary><ol><li>#1: <a href="https://www.flickr.com/photos/75001512@N00/8675972581">cooking bacon (3) (flickr)</a> by Joelk75, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/28340490@N03/3182586199">Lotsa crispy bacon (flickr)</a> by cortneymartin82, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/24468935@N03/6989385737">Eggs in a Bacon Cup (flickr)</a> by razvan.orendovici, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Allan_Benton%27s_Smokehouse.JPG">Allan Benton&#x27;s Smokehouse.JPG</a> by Smokymountaineer, Public domain</li><li>#2: <a href="https://www.flickr.com/photos/10559879@N00/2553646804">Bacon and Scrmabled Eggs - The Smokehouse Naturally Smoked Bacon (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Jamones_y_bacalao_en_el_Mercado_Municipal_de_Sao_Paulo.jpg">Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg</a> by Wilfredo Rodríguez (Wilfredor), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://www.flickr.com/photos/22198928@N00/3622370290">Pink Curing Salt (flickr)</a> by thebittenword.com, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_the_piled_slices_of_raw_bacon.jpg">Close-up of the piled slices of raw bacon.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Raw_bacon_brightened.png">Raw bacon brightened.png</a> by ryan.dowd, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#4: <a href="https://www.flickr.com/photos/30346812@N07/2851365626">Celery harvest at Wintersburg, 1898 (flickr)</a> by Orange County Archives, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://www.flickr.com/photos/26327184@N07/5223606057">Carrots and Celery (flickr)</a> by Honey Tee, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Two_slices_of_raw_bacon_and_parsley_on_the_wooden_board._Two_tomatoes_next_to_it.jpg">Two slices of raw bacon and parsley on the wooden board. Two tomatoes next to it.jpg</a> by Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/12471666@N06/3974266557">Burnt bacon. (flickr)</a> by linecook, <a href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/58301516@N00/41765655075">A very close-up photo of a small disk-shaped orange Vitamin C tablet. (flickr)</a> by David Jackmanson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#5: <a href="https://www.flickr.com/photos/13983135@N08/5374114180">20/365 - 01/20/11 - Vitamin Orange (flickr)</a> by Shardayyy, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/35034346243@N01/6161051107">hot dog (flickr)</a> by stu_spivack, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/75683070@N00/7237383570">Katz&#x27;s Delicatessen, Manhattan, New York (flickr)</a> by Ken Lund, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Bacon_egg_sausage_beans_at_Starmugs_Cafe_on_Lordship_Lane_Tottenham_London_England.jpg">Bacon egg sausage beans at Starmugs Cafe on Lordship Lane Tottenham London England.jpg</a> by Acabashi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.flickr.com/photos/10559879@N00/4372648300">The full English - Cumulus Inc AUD18 (flickr)</a> by avlxyz, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/37996646802@N01/8124188768">OINK! (flickr)</a> by cogdogblog, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#7: <a href="https://www.flickr.com/photos/18295242@N00/195111980">Cute Little Pig! (flickr)</a> by Laurel Fan, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/92899351@N08/16074051604">oil and water (flickr)</a> by Martin Cooper Ipswich, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/24537121@N03/4296719443">Sudsy dishes rack (flickr)</a> by mia.judkins, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.flickr.com/photos/61098690@N00/6465530551">Bacon grease cuts jar in half (flickr)</a> by Digital Sextant, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.rawpixel.com/image/5911629/image-public-domain-person-doctor">Free blood sample tube image (rawpixel)</a> by unknown, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#9: <a href="https://www.flickr.com/photos/75218757@N00/4509278415">Ghee &amp; Bacon Grease (flickr)</a> by ljguitar, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/21649179@N00/2141144316">Olive oil bubble variations (flickr)</a> by fdecomite, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Freeze_dried_bacon_bars_(cropped).jpg">Freeze dried bacon bars (cropped).jpg</a> by The Failed Photographer, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#10: <a href="https://www.flickr.com/photos/24662369@N07/8252449837">Scientist-astronaut Harrison Schmitt (nasa)</a> by NASA Goddard Photo and Video, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#10: <a href="https://www.flickr.com/photos/44124348109@N01/35214203144">Buzz Aldrin&#x27;s Spare Apollo Meal (flickr)</a> by jurvetson, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>
