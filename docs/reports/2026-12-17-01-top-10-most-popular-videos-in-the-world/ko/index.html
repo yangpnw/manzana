@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 세계에서 가장 인기 있는 영상</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 세계에서 가장 인기 있는 영상</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 17일</span></p>
+<hr />
+<h2>1. 🇺🇸 유튜브 첫 영상은 코끼리 이야기 19초예요</h2>
+<p><img alt="《Me at the zoo》 속 자웨드 카림, 샌디에이고 동물원의 코끼리, 그리고 카림" src="../images/01.jpg" />
+2005년 4월 23일, 유튜브 공동 창업자 자웨드 카림이 《Me at the zoo》(동물원에 간 나)를 올렸어요. 고등학교 친구 야코프 라피츠키가 찍어 줬는데, 카림이 캘리포니아 샌디에이고 동물원의 코끼리 두 마리 앞에 서 있는 영상이에요.</p>
+<p>영상 내용은 그게 다예요. 카림은 코끼리의 멋진 점은 "정말, 정말, 정말 긴, 음, 코"라고 말하고, "할 말은 그게 거의 다예요"라고 해요. 길이는 <strong>19초</strong>, 양치질하는 시간보다도 짧아요.</p>
+<p>그런데 사람들은 아직도 이 영상을 좋아해요. 조회수가 4억 5천만 회가 넘고, 샌디에이고 동물원 공식 계정이 남긴 댓글("정말 영광이에요...")은 2026년 11월 기준으로 유튜브 전체에서 '좋아요'가 가장 많은 댓글이었어요. 무려 480만 개예요.</p>
+<p>그 뒤에 나온 수십억 개의 영상은 전부, 코끼리 코가 멋지다는 한 사람의 말에서 시작된 셈이에요.</p>
+<hr />
+<h2>2. 🇺🇸 한 강연자의 춤 공연이 유튜브 1위 영상이 됐어요</h2>
+<p><img alt="《Evolution of Dance》의 주인공 저드슨 라이플리" src="../images/02.jpg" />
+미국 오하이오주의 동기 부여 강연자 저드슨 라이플리는 2001년부터 무대에서 《Evolution of Dance》(춤의 진화)를 공연했어요. 조명 아래에서 20세기 후반 인기 댄스곡들의 동작을 차례로 추는데, 음악이 바뀔 때마다 춤 스타일도 바뀌어요.</p>
+<p>그는 2006년 4월 6일에 이 공연을 유튜브에 올렸어요. 그리고 2006년 5월부터 2009년 10월 사이에 여러 번 <strong>유튜브에서 조회수 1위 영상</strong>이 됐어요.</p>
+<p>2006년에는 3주 동안 그의 채널이 유튜브에서 구독자가 가장 많은 채널이기도 했어요.</p>
+<p>유행했던 춤을 주크박스 한 대 분량만큼 한 무대에 꾹꾹 담은 거예요.</p>
+<hr />
+<h2>3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 《찰리가 내 손가락을 물었어》는 할아버지 한 명을 위한 영상이었어요</h2>
+<p><img alt="영국 말로 마을, 그리고 치발기 장난감을 깨무는 아기들" src="../images/03.jpg" />
+2007년, 영국의 하워드 데이비스카는 집에서 두 아들, 세 살 해리와 한 살 찰리를 찍었어요. 찰리가 해리의 손가락을 살짝 깨물다가 세게 꽉 물어요. "아야, 찰리!" 그래도 결국 두 형제 모두 깔깔 웃어요.</p>
+<p>하워드가 이 56초짜리 영상을 올린 건 미국에 사는 아이들 할아버지에게 보여 주려고였어요. 파일이 너무 커서 이메일로 보낼 수가 없었거든요.</p>
+<p>그런데 영상이 폭발적으로 퍼졌어요. 2009년 말에는 《Evolution of Dance》를 제치고 유튜브에서 가장 많이 본 영상이 됐고, 지금은 조회수가 <strong>8억 9천만 회</strong> 가까이 돼요. 가족은 이 영상으로 번 돈으로 새집을 살 수 있었어요.</p>
+<p>한마디로, 세상에서 제일 유명한 홈 비디오는 사실 엄청 큰 이메일 첨부 파일이었던 거예요.</p>
+<hr />
+<h2>4. 🇯🇵 '드라마틱 다람쥐'는 다람쥐가 아니에요</h2>
+<p><img alt="드라마틱 다람쥐 영상의 진짜 주인공, 프레리도그" src="../images/04.jpg" />
+5초짜리 이 영상에서는 털이 복슬복슬한 동물이 카메라 쪽으로 홱 고개를 돌리고, 화면이 확 다가가면서 극적인 음악이 나와요. "빠밤빠아암!" 그런데 반전이 있어요. 이 동물은 줄무늬다람쥐(chipmunk)가 아니라 땅다람쥐의 한 종류인 <strong>프레리도그</strong>예요.</p>
+<p>이 장면은 일본의 아침 TV 프로그램에서 나왔는데, 프레리도그는 투명한 상자 안에 있었어요. 극적인 음악은 나중에 붙인 건데, 1974년 코미디 영화 《영 프랑켄슈타인》에서 가져왔어요.</p>
+<p>2007년 6월에 입소문이 났고, 조회수는 5천만 회가 넘어요. 2013년부터 미국 미네소타 대학교 미식축구팀(골든 고퍼스)은 상대 팀 키커의 집중을 흐트러뜨리려고 경기장 대형 화면에 이 영상을 틀곤 했어요.</p>
+<p>결국 인터넷 역사상 가장 유명한 '잘못 붙인 이름'인 셈이에요.</p>
+<hr />
+<h2>5. 🇺🇸 '키보드 캣'은 유튜브가 생기기 전인 1984년에 찍었어요</h2>
+<p><img alt="찰리 슈미트, 키보드 앞의 고양이, 그리고 1980년대 엔소닉 미라지 키보드" src="../images/05.jpg" />
+미국 워싱턴주 스포캔에 사는 찰리 슈미트는 1984년에 고양이 팻소가 키보드를 '연주하는' 모습을 찍었어요. 고양이는 아기용 파란 티셔츠를 입고 있었는데, 그 옷이 고양이 발을 움직이는 슈미트의 손을 가려 줬어요.</p>
+<p>그는 그냥 심심해서 이 영상을 만들었고, 23년이 지난 2007년에 유튜브에 올렸어요. 2009년부터 사람들은 실수 영상 끝에 이 장면을 붙이기 시작했어요. 마치 고양이가 실수한 사람을 음악으로 무대 밖으로 내보내는 것처럼요.</p>
+<p>원본 영상의 조회수는 <strong>8,100만 회</strong>가 넘어요. 팻소는 오래전에 세상을 떠났지만, 슈미트는 그 뒤로 새로운 키보드 캣들을 입양했어요.</p>
+<p>알고 보면 아기 옷을 입은 고양이가 주인공인 인형극이에요.</p>
+<hr />
+<h2>6. 🌈 냥캣은 팝타르트와 고양이에서 시작됐어요</h2>
+<p><img alt="냥캣 팬아트와 팝타르트" src="../images/06.jpg" />
+2011년 4월 2일, 화가 크리스토퍼 토레스는 적십자를 돕는 모금을 하려고 인터넷으로 그림 그리는 모습을 생방송하고 있었어요. 시청자 두 명이 '팝타르트'(미국의 잼 든 과자)와 '고양이'를 그려 보라고 하자, 그는 둘을 합쳐 과자 몸통에 무지개 꼬리를 단 움직이는 고양이를 만들었어요.</p>
+<p>사흘 뒤, 누군가 여기에 '냐'(일본어로 '야옹') 소리로만 된 높은 목소리의 일본 노래를 붙여 유튜브에 올렸어요. 이 영상의 조회수는 최고 약 <strong>2억 1천만 회</strong>까지 올라갔어요.</p>
+<p>이 고양이는 진짜 고양이를 보고 그렸어요. 바로 토레스가 키우던 고양이 마티예요. 냥캣은 2012년 웨비 어워드에서 '올해의 밈' 상을 받았어요.</p>
+<p>정리하면, 시청자 두 명의 아무 말이 하늘을 나는 아침 식사 고양이가 된 거예요.</p>
+<hr />
+<h2>7. 🇷🇺 《마샤와 곰》의 'Recipe for Disaster'는 조회수 46억 회예요</h2>
+<p><img alt="마샤와 곰 조각상, 러시아의 마샤 우표, 그리고 불곰" src="../images/07.jpg" />
+《마샤와 곰》은 말썽꾸러기 여자아이와, 그 아이가 곤란해지지 않게 지켜 주는 마음씨 착한 은퇴한 서커스 곰이 나오는 러시아 만화예요. 에피소드 'Recipe for Disaster'(러시아어로는 '마샤 더하기 죽')는 2012년 1월 31일 유튜브에 올라왔어요.</p>
+<p>지금은 조회수가 <strong>46억 회가 넘어요</strong>. 지구에 사는 사람 수의 절반보다 많아요. 2018년에는 기네스 세계 기록이 이 영상을 유튜브에서 가장 많이 본 애니메이션 영상으로 인정했어요.</p>
+<p>마샤는 실제 인물을 바탕으로 만들었어요. 1990년대에 이 만화를 만든 올레그 쿠조프코프가 해변에서 한 여자아이를 봤는데, 너무 겁이 없고 잠시도 가만있지 않아서 다른 휴가객들이 그 아이를 피해 숨기 시작했대요.</p>
+<p>머릿수건을 쓴 꼬마 회오리바람과, 뒷정리를 도맡은 곰을 떠올려 보세요.</p>
+<hr />
+<h2>8. 🇯🇵 PPAP는 45초짜리이고, 제작비는 약 1,000달러였어요</h2>
+<p><img alt="PPAP를 공연하는 피코타로, 그리고 파인애플" src="../images/08.jpg" />
+일본 개그맨 고사카 다이마오는 피코타로라는 캐릭터를 연기해요. 표범 무늬 옷을 입고 "I have a pen, I have an apple. Uh! Apple pen"이라고 노래하면서, 물건을 하나씩 든 척하고 서로 합치는 흉내를 내요.</p>
+<p>이 아이디어는 집에서 떠올렸어요. 그는 일본 최대의 사과 산지인 아오모리 출신인데, 마침 식탁 위에 뚜껑을 딴 파인애플 통조림이 있었거든요. 영상 제작비는 약 <strong>10만 엔</strong>, 당시 돈으로 1,000달러쯤이었어요.</p>
+<p>이 영상은 2016년 8월 25일에 올라왔어요. 한 달 뒤 저스틴 비버가 "인터넷에서 제일 좋아하는 영상"이라고 하자, 하루에 150만 회씩 조회수가 늘기 시작했어요. 45초짜리인 이 곡은 당시 미국 빌보드 핫 100 차트에 오른 가장 짧은 노래가 됐어요.</p>
+<p>쉽게 말해, 부엌 식탁 위 물건으로 만든 히트곡이에요.</p>
+<hr />
+<h2>9. 🚌 코코멜론의 'Wheels on the Bus'는 역대 2위 영상이에요</h2>
+<p><img alt="노란 스쿨버스" src="../images/09.jpg" />
+코코멜론은 2006년 9월 1일 취미로 시작됐어요. 제이 전 부부가 자기 아이들이 좋아하던 알파벳 노래를 올렸거든요. 1년 뒤에도 구독자는 겨우 41명이었어요.</p>
+<p>2016년에 3D 애니메이션으로 바꾸고, 2018년에 코코멜론이라는 이름을 달았어요. 2018년 5월 24일에 올린 'Wheels on the Bus'(버스 바퀴) 영상은 지금 조회수가 약 <strong>96억 회</strong>로, 아기상어 다음이에요.</p>
+<p>오늘날 이 채널의 구독자는 2억 명이 넘어요. 2021년에는 채널을 가진 회사가 30억 달러에 팔렸다고 보도됐어요.</p>
+<p>익숙한 그 동요 속 바퀴가 약 96억 번 빙글빙글 돈 거예요.</p>
+<hr />
+<h2>10. 🇰🇷 아기상어는 유튜브 역사상 가장 많이 본 영상이에요</h2>
+<p><img alt="아기상어 바디워시, 그리고 상어 손동작 춤을 추는 팬들" src="../images/10.jpg" />
+'아기상어'는 아이들이 수십 년 동안 불러 온 오래된 여름 캠프 노래예요. 2016년에 한국의 어린이 콘텐츠 회사 핑크퐁이 열 살 호프 세고인이 부르고, 두 아이가 상어 손동작을 하는 춤 버전을 만들었어요.</p>
+<p>노래는 안토닌 드보르자크의 유명한 교향곡 몇 소절로 시작하는데, 상어 영화 《죠스》의 무서운 음악과 꽤 비슷하게 들려요. 그러다 밝은 분위기로 바뀌고, 작은 물고기들은 도망쳐요.</p>
+<p>2020년 11월 2일, 이 영상은 'Despacito'를 제치고 유튜브 조회수 1위가 됐어요. 2022년 1월에는 처음으로 <strong>조회수 100억 회</strong>를 넘은 영상이 됐고, 지금은 170억 회가 넘어요. 지구에 사는 사람 한 명당 두 번쯤 본 셈이에요.</p>
+<p>뚜루루뚜루: 캠프파이어 노래가 헤엄쳐서 꼭대기까지 올라간 거예요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>조회수가 이렇게 많은 영상 때문에 유튜브 조회수 계산기를 망가뜨린 적이 있어요. 2014년 12월, 유튜브는 '강남스타일'의 조회수가 2,147,483,647회를 넘었다고 발표했어요. 이건 유튜브의 옛날 '숫자 상자'('32비트 정수')에 담을 수 있는 가장 큰 숫자였어요. 그래서 엔지니어들은 약 900경까지 셀 수 있는 더 큰 상자로 바꿨어요. 유튜브 대변인은 "영상 조회수가 32비트 정수로 셀 수 있는 수를 넘을 줄은 상상도 못 했어요"라고 말했어요. 아기상어의 조회수 170억 회는 옛날 상자에는 절대 못 들어갔을 거예요. 컴퓨터가 숫자를 어떻게 저장하는지, 그리고 자리가 모자라면 무슨 일이 생기는지는 다음에 탐험해 볼 신기한 세계예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Me_at_the_zoo_(screenshot).png">Me at the zoo (screenshot).png</a> by Jawed Karim and Yakov Lapitsky, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:African_bush_elephant_in_San_Diego_Zoo.jpg">African bush elephant in San Diego Zoo.jpg</a> by Bernard Gagnon, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Jawed_Karim_2008.jpg">Jawed Karim 2008.jpg</a> by Picture taken by Robin BrownOriginal uploaded by Jawed (Transfered by Quibik), Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Judson_Laipply.jpg">Judson Laipply.jpg</a> by Shashi Bellamkonda, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Screenshot_of_Evolution_of_Dance_-_Vidcon_Live_2011.png">Screenshot of Evolution of Dance - Vidcon Live 2011.png</a> by AliciaHasThePhoneBox, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#2: <a href="https://www.flickr.com/photos/35899785@N00/2874106563">Blog World Expo Day 2 Meeting Judson Laipply (flickr)</a> by ShashiBellamkonda, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Marlow_High_Street_-_geograph.org.uk_-_5378067.jpg">Marlow High Street - geograph.org.uk - 5378067.jpg</a> by Paul Gillett, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Sophie_the_Giraffe_with_baby_(uncropped).jpg">Sophie the Giraffe with baby (uncropped).jpg</a> by surlygirl, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Baby_playing_with_Sophie.jpg">Baby playing with Sophie.jpg</a> by Aaron Fulkerson, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/47915364">Cynomys ludovicianus · Arizona, US</a> by (c) Shawn Taylor, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Black-Tailed_Prairie_Dog.jpg">Black-Tailed Prairie Dog.jpg</a> by Joe Ravi, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/391376044">Cynomys ludovicianus · Fort Collins, CO, USA</a> by (c) Anders Hastings, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Charlie_Schmidt_(Keyboard_Cat).jpg">Charlie Schmidt (Keyboard Cat).jpg</a> by Matt DiGirolamo, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pipo_playing_%26_Jojo_listening_!_Cat_playing_keyboard.jpg">Pipo playing &amp; Jojo listening ! Cat playing keyboard.jpg</a> by João &amp;amp; Raquel, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_DSK.jpg">Ensoniq Mirage DSK.jpg</a> by Ensoniq_Mirage_(with_cable).jpg: emily przybylinski Ensoniq_EPS_Photo.jpg: Johnrpenner (talk). The original uploader was Johnrpenner at English Wikipedia. derivative work: Shoulder-synth (talk), <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/66682613@N05/6233298063">Nyan Cat on my hand! (flickr)</a> by Shortcatt, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/15923063@N00/1880045963">Pop-Tarts ARE Supposed To Be for Kids, Right? (flickr)</a> by CarbonNYC [in SF!], <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/40964673@N06/7341694774">Nyan cat shopping bag detail (flickr)</a> by Naberacka, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Sculpture_of_cartoon_characters_Masha_and_Bear_in_Yelan_(Volgograd_Oblast).JPG">Sculpture of cartoon characters Masha and Bear in Yelan (Volgograd Oblast).JPG</a> by Правительство Волгоградской области, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Masha_and_the_Bear_2019_stampsheet_of_Russia_1a.jpg">Masha and the Bear 2019 stampsheet of Russia 1a.jpg</a> by A. Povarikhin (Russian: А. Поварихин ), Public domain</li><li>#7: <a href="https://www.inaturalist.org/photos/9581603">Ursus arctos arctos · Kainuu, FI-OU, FI</a> by (c) Annika Lindqvist, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Pikotaro_PPAP_at_Gabba_2017-01-11.jpg">Pikotaro PPAP at Gabba 2017-01-11.jpg</a> by Orderinchaos, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Japan_Expo_2018_-_Piko_Taro_-_P1244625_(41686943780)_(cropped).jpg">Japan Expo 2018 - Piko Taro - P1244625 (41686943780) (cropped).jpg</a> by yves Tennevin from La Garde, France, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.inaturalist.org/photos/609321312">Ananas comosus · Rua Vereador Altair de Souza, Balneário Piçarras, SC, BR</a> by (c) Júlio Castellain, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Madison_County_Schools_bus_-_October_2023_-_Sarah_Stierch.jpg">Madison County Schools bus - October 2023 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:2009_IC_CE_300_Yellow_School_Bus.png">2009 IC CE 300 Yellow School Bus.png</a> by Upsidedownimac, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:A_yellow_school_stock_bus.jpg">A yellow school stock bus.jpg</a> by QUOI Media Group, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Pinkfong_Baby_Shark_Bath_%26_Shampoo_Gel,_Hillegersberg,_Rotterdam_(2021).jpg">Pinkfong Baby Shark Bath &amp; Shampoo Gel, Hillegersberg, Rotterdam (2021).jpg</a> by Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 21:58, 28 February 2021 (UTC), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:People_wearing_Washington_Nationals_swag_and_making_Baby_Shark_hand_gesture.jpg">People wearing Washington Nationals swag and making Baby Shark hand gesture.jpg</a> by Official White House Photo by Andrea Hanks, Public domain</li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Baby_shark_dance,_Andersen.jpg">Baby shark dance, Andersen.jpg</a> by julie corsi, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>

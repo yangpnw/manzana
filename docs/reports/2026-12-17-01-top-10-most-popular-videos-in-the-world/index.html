@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 Most Popular Videos in the World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><span aria-current="page">English</span> · <a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="es-419/" hreflang="es-419" lang="es-419">Español</a> · <a href="ko/" hreflang="ko" lang="ko">한국어</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../archive.html">All sheets</a></nav>
+<h1>🌍 Top 10 Most Popular Videos in the World</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>Dec 17, 2026</span></p>
+<hr />
+<h2>1. 🇺🇸 YouTube's very first video is 19 seconds about elephants</h2>
+<p><img alt="Jawed Karim in &quot;Me at the zoo,&quot; an elephant at the San Diego Zoo, and Karim" src="images/01.jpg" />
+On April 23, 2005, YouTube co-founder Jawed Karim uploaded "Me at the zoo." His high school friend Yakov Lapitsky filmed him standing in front of two elephants at the San Diego Zoo in California.</p>
+<p>That's the whole video. Karim says the cool thing about elephants is that they have "really, really, really long, um, trunks," and "that's pretty much all there is to say." It lasts <strong>19 seconds</strong>, shorter than brushing your teeth.</p>
+<p>And people still love it. It has more than 450 million views, and a comment from the San Diego Zoo's own account ("We're so honored...") was the most-liked comment on all of YouTube as of November 2026, with 4.8 million likes.</p>
+<p>Every one of the billions of videos since started with a guy saying "that's cool" about trunks.</p>
+<hr />
+<h2>2. 🇺🇸 A motivational speaker's dance show became YouTube's top video</h2>
+<p><img alt="Judson Laipply, the dancer behind Evolution of Dance" src="images/02.jpg" />
+Judson Laipply, a motivational speaker from Ohio, had been doing "Evolution of Dance" on stage since 2001. Under a spotlight, he dances through the moves of popular dance songs from the late 1900s, switching style every time the music changes.</p>
+<p>He put it on YouTube on April 6, 2006. It became <strong>the most-viewed video on YouTube</strong> on and off from May 2006 to October 2009.</p>
+<p>For three weeks in 2006, his channel even had more subscribers than any other channel on the site.</p>
+<p>Think of it as a whole jukebox of dance crazes squeezed into one show.</p>
+<hr />
+<h2>3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 "Charlie bit my finger" was made for one grandpa</h2>
+<p><img alt="Marlow in England, and babies chewing a teething toy" src="images/03.jpg" />
+In 2007, Howard Davies-Carr filmed his sons Harry, age 3, and Charlie, age 1, at home in England. Charlie nibbles Harry's finger, then bites harder. "Ouch, Charlie!" Then both boys end up giggling.</p>
+<p>Howard only uploaded the 56-second clip so the boys' grandfather in the United States could see it. The file was too big to send by email.</p>
+<p>It exploded instead. In late 2009 it passed "Evolution of Dance" as YouTube's most-watched video, and it now has close to <strong>890 million views</strong>. The family earned enough from the video to buy a new house.</p>
+<p>In other words, the most famous home movie ever was basically a very big email attachment.</p>
+<hr />
+<h2>4. 🇯🇵 The "Dramatic Chipmunk" is not a chipmunk</h2>
+<p><img alt="Prairie dogs, the real animal behind Dramatic Chipmunk" src="images/04.jpg" />
+This five-second clip shows a furry animal snapping its head toward the camera while the camera zooms in and dramatic music plays: "Dun dun duuun!" Here's the twist: the animal is a <strong>prairie dog</strong>, a kind of ground squirrel, not a chipmunk.</p>
+<p>The clip comes from a Japanese morning TV show, where the prairie dog sat in a clear box. The dramatic music was added later, borrowed from a 1974 comedy movie, <em>Young Frankenstein</em>.</p>
+<p>It went viral in June 2007 and has over 50 million views. Since 2013, the University of Minnesota football team (the Golden Gophers) has been known to play it on the giant stadium screen to distract the other team's kicker.</p>
+<p>Basically, it's the most famous wrong name in internet history.</p>
+<hr />
+<h2>5. 🇺🇸 Keyboard Cat was filmed in 1984, before YouTube existed</h2>
+<p><img alt="Charlie Schmidt, a cat at a keyboard, and a 1980s Ensoniq Mirage keyboard" src="images/05.jpg" />
+Charlie Schmidt from Spokane, Washington, filmed his cat Fatso in 1984 "playing" a keyboard. The cat wore a baby's blue T-shirt, which hid Schmidt's hands as he moved the paws.</p>
+<p>He made it out of boredom and put it on YouTube in 2007, 23 years later. In 2009, people started adding it to the end of blooper videos, as if the cat were playing someone off stage after a mistake.</p>
+<p>The original video has over <strong>81 million views</strong>. Fatso died years ago, but Schmidt has adopted new Keyboard Cats since.</p>
+<p>It's a puppet show, starring a cat in a baby's shirt.</p>
+<hr />
+<h2>6. 🌈 Nyan Cat started as a Pop-Tart and a cat</h2>
+<p><img alt="Nyan Cat fan art and Pop-Tarts" src="images/06.jpg" />
+On April 2, 2011, artist Christopher Torres was drawing live online to raise money for the Red Cross. Two viewers suggested he draw a "Pop Tart" and a "cat," so he mixed them into one animated cat with a pastry body and a rainbow trail.</p>
+<p>Three days later, someone added a squeaky Japanese song made of "nya" sounds (Japanese for "meow") and put it on YouTube. The video peaked at about <strong>210 million views</strong>.</p>
+<p>The cat was based on a real one: Torres' own pet, Marty. Nyan Cat won a Webby Award in 2012 for "Meme of the Year."</p>
+<p>In short, two random viewer ideas became a flying breakfast cat.</p>
+<hr />
+<h2>7. 🇷🇺 Masha and the Bear's "Recipe for Disaster" has 4.6 billion views</h2>
+<p><img alt="A Masha and the Bear statue, Russian Masha stamps, and a brown bear" src="images/07.jpg" />
+<em>Masha and the Bear</em> is a Russian cartoon about a wild little girl and a kind, retired circus bear who keeps her out of trouble. The episode "Recipe for Disaster" (in Russian, "Masha plus porridge") went up on YouTube on January 31, 2012.</p>
+<p>It now has <strong>more than 4.6 billion views</strong>, more than half the number of people on Earth. In 2018, Guinness World Records named it the most-watched animated video on YouTube.</p>
+<p>Masha was based on a real girl. In the 1990s, the show's creator, Oleg Kuzovkov, saw a little girl on a beach who was so bold and busy that the other vacationers started hiding from her.</p>
+<p>Think of it as a tiny tornado with a headscarf, and a bear who has to clean up.</p>
+<hr />
+<h2>8. 🇯🇵 PPAP is 45 seconds long and cost about $1,000</h2>
+<p><img alt="Pikotaro performing PPAP, and a pineapple" src="images/08.jpg" />
+Japanese comedian Daimaou Kosaka plays a character called Pikotaro. In a leopard-print outfit, he sings "I have a pen, I have an apple. Uh! Apple pen" while pretending to hold each thing and jam them together.</p>
+<p>He got the idea at home: he grew up in Aomori, Japan's biggest apple-growing area, and had an open can of pineapple on the table. The video cost about <strong>100,000 yen</strong> to make, around US$1,000 at the time.</p>
+<p>It went up on August 25, 2016. A month later, Justin Bieber called it his "favorite video on the internet," and it started getting 1.5 million views a day. At 45 seconds, it became the shortest song ever on the US Billboard Hot 100 chart at the time.</p>
+<p>Basically, it's a whole hit song made from stuff on a kitchen table.</p>
+<hr />
+<h2>9. 🚌 CoComelon's "Wheels on the Bus" is the No. 2 video ever</h2>
+<p><img alt="Yellow school buses" src="images/09.jpg" />
+CoComelon began on September 1, 2006, as a hobby: Jay Jeon and his wife posted alphabet songs their own kids liked. A year later the channel had just 41 subscribers.</p>
+<p>It switched to 3D cartoons in 2016 and took the name CoComelon in 2018. Its "Wheels on the Bus" video, posted on May 24, 2018, now has about <strong>9.6 billion views</strong>, second only to Baby Shark.</p>
+<p>Today the channel has more than 200 million subscribers. In 2021, the company that owns it was bought for a reported $3 billion.</p>
+<p>It's the classic nursery song, going round and round about 9.6 billion times.</p>
+<hr />
+<h2>10. 🇰🇷 Baby Shark is the most-watched video in YouTube history</h2>
+<p><img alt="Baby Shark shower gel and fans doing the shark-hand dance" src="images/10.jpg" />
+"Baby Shark" is an old summer-camp song that kids have sung for decades. In 2016, Pinkfong, a South Korean children's company, made a dance version sung by 10-year-old Hope Segoine, with two kids doing the shark-hand moves.</p>
+<p>It starts with a few notes from a famous symphony by Antonín Dvořák that sound a lot like the scary music from the shark movie <em>Jaws</em>. Then it turns cheerful, and the little fish escape.</p>
+<p>On November 2, 2020, it passed "Despacito" to become YouTube's most-viewed video. In January 2022 it became the first video to reach <strong>10 billion views</strong>, and it now has more than 17 billion, about two views for every person on Earth.</p>
+<p>Doo doo doo doo doo doo: it's a campfire song that swam all the way to the top.</p>
+<hr />
+<h3>Fun fact</h3>
+<p>Videos with this many views once broke YouTube's counter. In December 2014, YouTube announced that "Gangnam Style" had passed 2,147,483,647 views, the biggest number YouTube's old counting box (a "32-bit integer") could hold, so engineers switched to a bigger box that can count to about 9 quintillion. "We never thought a video would be watched in numbers greater than a 32-bit integer," a YouTube spokesperson said. Baby Shark's 17 billion views would never have fit, and the story of how computers store numbers, and what happens when they run out of room, is a wild world to explore next.</p>
+<details class="credits"><summary>Photo credits (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Me_at_the_zoo_(screenshot).png">Me at the zoo (screenshot).png</a> by Jawed Karim and Yakov Lapitsky, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:African_bush_elephant_in_San_Diego_Zoo.jpg">African bush elephant in San Diego Zoo.jpg</a> by Bernard Gagnon, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Jawed_Karim_2008.jpg">Jawed Karim 2008.jpg</a> by Picture taken by Robin BrownOriginal uploaded by Jawed (Transfered by Quibik), Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Judson_Laipply.jpg">Judson Laipply.jpg</a> by Shashi Bellamkonda, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Screenshot_of_Evolution_of_Dance_-_Vidcon_Live_2011.png">Screenshot of Evolution of Dance - Vidcon Live 2011.png</a> by AliciaHasThePhoneBox, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#2: <a href="https://www.flickr.com/photos/35899785@N00/2874106563">Blog World Expo Day 2 Meeting Judson Laipply (flickr)</a> by ShashiBellamkonda, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Marlow_High_Street_-_geograph.org.uk_-_5378067.jpg">Marlow High Street - geograph.org.uk - 5378067.jpg</a> by Paul Gillett, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Sophie_the_Giraffe_with_baby_(uncropped).jpg">Sophie the Giraffe with baby (uncropped).jpg</a> by surlygirl, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Baby_playing_with_Sophie.jpg">Baby playing with Sophie.jpg</a> by Aaron Fulkerson, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/47915364">Cynomys ludovicianus · Arizona, US</a> by (c) Shawn Taylor, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Black-Tailed_Prairie_Dog.jpg">Black-Tailed Prairie Dog.jpg</a> by Joe Ravi, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/391376044">Cynomys ludovicianus · Fort Collins, CO, USA</a> by (c) Anders Hastings, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Charlie_Schmidt_(Keyboard_Cat).jpg">Charlie Schmidt (Keyboard Cat).jpg</a> by Matt DiGirolamo, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pipo_playing_%26_Jojo_listening_!_Cat_playing_keyboard.jpg">Pipo playing &amp; Jojo listening ! Cat playing keyboard.jpg</a> by João &amp;amp; Raquel, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_DSK.jpg">Ensoniq Mirage DSK.jpg</a> by Ensoniq_Mirage_(with_cable).jpg: emily przybylinski Ensoniq_EPS_Photo.jpg: Johnrpenner (talk). The original uploader was Johnrpenner at English Wikipedia. derivative work: Shoulder-synth (talk), <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/66682613@N05/6233298063">Nyan Cat on my hand! (flickr)</a> by Shortcatt, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/15923063@N00/1880045963">Pop-Tarts ARE Supposed To Be for Kids, Right? (flickr)</a> by CarbonNYC [in SF!], <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>#6: <a href="https://www.flickr.com/photos/40964673@N06/7341694774">Nyan cat shopping bag detail (flickr)</a> by Naberacka, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Sculpture_of_cartoon_characters_Masha_and_Bear_in_Yelan_(Volgograd_Oblast).JPG">Sculpture of cartoon characters Masha and Bear in Yelan (Volgograd Oblast).JPG</a> by Правительство Волгоградской области, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Masha_and_the_Bear_2019_stampsheet_of_Russia_1a.jpg">Masha and the Bear 2019 stampsheet of Russia 1a.jpg</a> by A. Povarikhin (Russian: А. Поварихин ), Public domain</li><li>#7: <a href="https://www.inaturalist.org/photos/9581603">Ursus arctos arctos · Kainuu, FI-OU, FI</a> by (c) Annika Lindqvist, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Pikotaro_PPAP_at_Gabba_2017-01-11.jpg">Pikotaro PPAP at Gabba 2017-01-11.jpg</a> by Orderinchaos, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Japan_Expo_2018_-_Piko_Taro_-_P1244625_(41686943780)_(cropped).jpg">Japan Expo 2018 - Piko Taro - P1244625 (41686943780) (cropped).jpg</a> by yves Tennevin from La Garde, France, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#8: <a href="https://www.inaturalist.org/photos/609321312">Ananas comosus · Rua Vereador Altair de Souza, Balneário Piçarras, SC, BR</a> by (c) Júlio Castellain, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Madison_County_Schools_bus_-_October_2023_-_Sarah_Stierch.jpg">Madison County Schools bus - October 2023 - Sarah Stierch.jpg</a> by Missvain, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:2009_IC_CE_300_Yellow_School_Bus.png">2009 IC CE 300 Yellow School Bus.png</a> by Upsidedownimac, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:A_yellow_school_stock_bus.jpg">A yellow school stock bus.jpg</a> by QUOI Media Group, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Pinkfong_Baby_Shark_Bath_%26_Shampoo_Gel,_Hillegersberg,_Rotterdam_(2021).jpg">Pinkfong Baby Shark Bath &amp; Shampoo Gel, Hillegersberg, Rotterdam (2021).jpg</a> by Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 21:58, 28 February 2021 (UTC), <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:People_wearing_Washington_Nationals_swag_and_making_Baby_Shark_hand_gesture.jpg">People wearing Washington Nationals swag and making Baby Shark hand gesture.jpg</a> by Official White House Photo by Andrea Hanks, Public domain</li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Baby_shark_dance,_Andersen.jpg">Baby shark dance, Andersen.jpg</a> by julie corsi, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li></ol></details>
+</main>
+</body>
+</html>
