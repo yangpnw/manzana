@@ -84,3 +84,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-15 · Free Minecraft Marketplace Items · 2026-12-15-01-top-10-free-minecraft-marketplace-items
 - 2026-12-16 · The Science of Bacon · 2026-12-16-01-top-10-the-science-of-bacon
 - 2026-12-17 · Most Popular Videos in the World · 2026-12-17-01-top-10-most-popular-videos-in-the-world
+- 2026-12-18 · Odd Public Statues · 2026-12-18-01-top-10-odd-public-statues

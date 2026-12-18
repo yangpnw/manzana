@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 별난 공공 조각상</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 별난 공공 조각상</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 18일</span></p>
+<hr />
+<h2>1. 🇧🇪 오줌싸개 동상에게는 옷이 약 1,000벌 있어요</h2>
+<p><img alt="엉클 샘, 군인, 의사 옷을 입은 오줌싸개 동상" src="../images/01.jpg" />
+오줌싸개 동상(마네켄 피스)은 벨기에 브뤼셀의 분수에 오줌을 누는 작은 청동 소년이에요. 키는 겨우 <strong>55.5cm</strong>, 어른 무릎쯤 오는 높이고, 1619년부터 그 자리에 이 소년의 동상이 서 있었어요.</p>
+<p>이 소년은 일주일에 몇 번씩, 미리 붙여 둔 일정표에 따라 옷을 갈아입어요. '오줌싸개 동상 친구회'라는 모임이 옷을 고르는데, 2018년에는 1,000번째 옷을 받았어요. 지금은 같은 거리에 그의 옷만 모아 둔 박물관도 있어요.</p>
+<p>이 동상은 몇 번이나 도둑맞기도 했어요. 1965년에는 도둑이 동상을 부숴 버려서, 진짜 원본은 지금 시립 박물관에 있고 거리에 있는 건 복제품이에요.</p>
+<p>한마디로, 세계에서 제일 유명한 꼬마 모델인데, 런웨이가 분수인 거예요.</p>
+<hr />
+<h2>2. 🇺🇸 시애틀의 프리몬트 트롤은 진짜 폭스바겐 비틀을 움켜쥐고 있어요</h2>
+<p><img alt="오로라 다리 아래의 프리몬트 트롤, 차 위에 올린 손, 그리고 트롤 애비뉴 표지판" src="../images/02.jpg" />
+미국 워싱턴주 시애틀의 한 다리 밑에서, 거대한 콘크리트 트롤이 진짜 폭스바겐 비틀 자동차를 움켜쥐고 있어요. 마치 위쪽 도로에서 방금 낚아챈 것처럼요. 키는 <strong>5.5m(18피트)</strong>로 기린만 하고, 무게는 5,900kg이에요.</p>
+<p>이 아이디어는 트롤이 다리 밑에 산다는 노르웨이 동화에서 왔어요. 1990년, 지역 예술 단체가 쓰레기가 쌓이던 다리 밑 지저분한 곳을 바꿔 보려고 공모전을 열었는데, 트롤이 쉽게 뽑혔어요.</p>
+<p>차 안에는 원래 엘비스 프레슬리의 석고 흉상이 든 타임캡슐이 있었는데, 도둑맞았어요. 2005년에는 트롤 옆 거리 이름이 '트롤 애비뉴'로 바뀌었어요.</p>
+<p>다시 말해, 도시가 괴물 한 마리를 이사 오게 해서 지저분한 곳을 정리한 거예요.</p>
+<hr />
+<h2>3. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 스코틀랜드의 켈피스는 10층 건물만 한 말 머리 두 개예요</h2>
+<p><img alt="스코틀랜드 폴커크 근처의 켈피스 강철 말 머리" src="../images/03.jpg" />
+스코틀랜드 폴커크 근처의 운하 옆에, 반짝이는 강철 말 머리 두 개가 우뚝 서 있어요. 각각 높이가 <strong>30m</strong>로 10층 건물쯤 되고, 무게는 약 300톤이에요.</p>
+<p>켈피는 스코틀랜드 전설에 나오는, 모습을 바꾸는 물의 말이에요. 하지만 조각가 앤디 스콧은 사실 진짜 일하는 말들을 기리려고 이 작품을 만들었어요. 그 말들이 바지선과 쟁기를 끌며 이 지역을 일궈 냈거든요.</p>
+<p>그는 먼저 작업실에서 3m짜리 모형을 만들었어요. 레이저로 그 모형을 스캔해서 강철 기술자들이 거대한 버전을 만들 수 있게 했고, 2013년에 단 다섯 달 만에 완성됐어요. 첫해에만 100만 명 가까이 찾아왔어요.</p>
+<p>장난감 말을 스캔해서 사진처럼 크게 확대했다고 생각해 보세요.</p>
+<hr />
+<h2>4. 🇯🇵 충견 하치코는 자기 동상 제막식에 직접 왔어요</h2>
+<p><img alt="도쿄 시부야역의 하치코 동상, 예전과 지금" src="../images/04.jpg" />
+하치코는 아키타견인데, 매일 도쿄 시부야역에 주인인 대학 교수를 마중 나갔어요. 1925년 교수가 갑자기 세상을 떠난 뒤에도 하치코는 계속 역으로 돌아와 그를 기다렸어요. 거의 매일, <strong>10년 가까이</strong>요.</p>
+<p>일본 전역의 사람들이 크게 감동해서 돈을 모아 청동 동상을 세워 줬어요. 동상은 1934년 4월 21일에 공개됐는데, 하치코도 그 자리에 있었어요. 조각가는 하치코를 '완벽하게' 꾸미지 않고 축 처진 왼쪽 귀까지 그대로 살렸어요.</p>
+<p>제2차 세계대전 중이던 1944년, 이 동상은 금속을 전쟁에 쓰기 위해 철거됐어요. 1948년에 조각가의 아들이 새 동상을 만들었는데, 그게 지금도 역 앞에 서 있는 동상이에요.</p>
+<p>누군가를 기다리던 자리가 수백만 명의 약속 장소가 된 거예요.</p>
+<hr />
+<h2>5. 🇸🇰 브라티슬라바의 추밀은 맨홀에서 고개를 내민 청동 일꾼이에요</h2>
+<p><img alt="브라티슬라바에서 맨홀 밖으로 고개를 내민 청동 남자 추밀" src="../images/05.jpg" />
+슬로바키아 브라티슬라바의 한 길모퉁이에서, 웃는 얼굴의 청동 남자가 팔에 턱을 괴고 맨홀 밖으로 고개를 쏙 내밀고 있어요. 이름은 추밀(Čumil)인데, 대충 '구경꾼' 또는 '목을 빼고 쳐다보는 사람'이라는 뜻이에요.</p>
+<p>조각가 빅토르 훌리크가 만든 이 동상은 1997년 7월 26일, 새로 단장한 보행자 거리를 축하하는 큰 거리 파티에서 설치됐어요. 그날 <strong>3만 명</strong>쯤 모였고, 슬로바키아 대통령도 왔어요.</p>
+<p>땅에 너무 바짝 붙어 있어서 차에 부딪힌 적이 있어요. 그래서 지금은 옆에 'MAN AT WORK'(작업 중)라는 도로 표지판이 세워져 있어요.</p>
+<p>결국 자기 전용 교통 표지판이 필요한 동상인 셈이에요.</p>
+<hr />
+<h2>6. 🇩🇰 인어공주 동상은 머리를 두 번이나 잃었어요</h2>
+<p><img alt="인어공주 동상, 코펜하겐 물가의 사람들, 그리고 1913년 동상을 설치하는 모습" src="../images/06.jpg" />
+인어공주 동상은 덴마크 코펜하겐의 물가 바위 위에 앉아 있어요. 안데르센 동화를 바탕으로 만들었고, 높이는 겨우 <strong>1.25m</strong>로 유명세에 비하면 훨씬 작아요.</p>
+<p>칼스버그 맥주 창업자의 아들인 칼 야콥센이 주문해서 만들었고, 1913년에 공개됐어요. 1964년에 누군가 톱으로 머리를 잘라 갔는데, 끝내 찾지 못해서 새 머리를 만들었어요.</p>
+<p>1998년에 또 머리가 잘렸어요. 이번에는 누군가 이름을 밝히지 않고 방송국에 머리를 두고 갔고, 다시 붙였어요. 인어공주가 처음으로 공식적으로 바위를 떠난 건 2010년, 중국 상하이 세계 박람회에 갔을 때예요.</p>
+<p>작은 동상인데, 겪은 모험은 정말 많아요.</p>
+<hr />
+<h2>7. 🇺🇸 월스트리트 황소상은 허락 없이 놓고 간 거예요</h2>
+<p><img alt="뉴욕 월스트리트 황소상 주변에 모인 사람들" src="../images/07.jpg" />
+예술가 아르투로 디 모디카는 자기 돈 약 <strong>36만 달러</strong>를 들여 3,200kg짜리 청동 황소를 만들었어요. 자동차 두 대쯤 되는 무게예요. 1987년 주식 시장 폭락 뒤에 사람들에게 힘을 주고 싶었대요.</p>
+<p>1989년 12월 14일 밤늦게, 그는 트럭으로 황소를 뉴욕 월스트리트에 싣고 가서 증권거래소 앞 거대한 크리스마스트리 밑에 내려놓았어요. 깜짝 크리스마스 선물이었죠. 아무도 허락한 적은 없었어요.</p>
+<p>경찰은 그날 바로 황소를 치워 버렸어요. 하지만 사람들이 너무 화를 내서, 시는 일주일쯤 뒤에 두 블록 떨어진 곳에 다시 세웠어요. 지금도 1989년부터 이어진 '임시' 허가로 그 자리에 있어요.</p>
+<p>세상에서 제일 무거운 비밀 산타 선물이라고 생각해 보세요.</p>
+<hr />
+<h2>8. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 글래스고의 웰링턴 공작 동상은 거의 늘 교통 고깔을 쓰고 있어요</h2>
+<p><img alt="교통 고깔을 쓴 글래스고의 웰링턴 공작 동상" src="../images/08.jpg" />
+스코틀랜드 글래스고의 한 미술관 앞에는, 말을 탄 웰링턴 공작의 1844년 청동 동상이 있어요. 적어도 1980년대부터 사람들이 계속 올라가서 그의 머리에 주황색 교통 고깔을 씌우고 있어요.</p>
+<p>시는 고깔을 한 번 치울 때마다 약 100파운드가 들고, 1년이면 <strong>1만 파운드</strong>까지 될 수 있다고 계산했어요. 그래서 2013년에 받침대를 두 배로 높여서 아무도 못 올라가게 하려고 했어요.</p>
+<p>사람들은 그 생각을 정말 싫어했어요. 1만 명 넘게 온라인 청원에 서명했고, 계획은 취소됐어요. 2011년에는 한 여행 안내서가 이 동상을 '지구에서 가장 기묘한 기념물 톱 10'에 넣기도 했어요.</p>
+<p>진지한 전쟁 영웅이, 도로 장비로 만든 파티 모자를 쓰고 있는 거예요.</p>
+<hr />
+<h2>9. 🇲🇳 칭기즈 칸이 탄 말의 머리 속에 들어갈 수 있어요</h2>
+<p><img alt="몽골 초원에 선 거대한 강철 칭기즈 칸 동상" src="../images/09.jpg" />
+몽골 수도에서 동쪽으로 약 54km 떨어진 곳에, 반짝이는 스테인리스강 칭기즈 칸이 말을 타고 초원 위에 서 있어요. 높이가 <strong>40m</strong>로 13층 건물쯤 되고, 말 탄 사람 동상 가운데 세계에서 가장 높아요.</p>
+<p>이 동상은 높이 10m짜리 방문자 센터 위에 올라가 있어요. 방문객은 말의 가슴과 목을 따라 올라가 말 머리 속까지 들어가고, 거기서 넓은 초원을 내려다볼 수 있어요.</p>
+<p>2008년에 몽골 제국이 세워진 지 800년을 기념해서 문을 열었어요. 동상은 칭기즈 칸이 태어난 곳인 동쪽을 바라보고 있어요.</p>
+<p>말 속에 전망대를 숨겨 둔 동상이에요.</p>
+<hr />
+<h2>10. 🇨🇿 프라하의 프란츠 카프카 머리는 흩어졌다가 다시 합쳐져요</h2>
+<p><img alt="프라하의 반짝이며 회전하는 프란츠 카프카 머리" src="../images/10.jpg" />
+체코 프라하의 한 쇼핑몰 앞에는, 작가 프란츠 카프카의 거대하고 반짝이는 머리가 있어요. <strong>강철판 42층</strong>을 쌓아서 만들었어요. 층마다 따로따로 돌아서, 얼굴이 조각조각 흩어졌다가 다시 딱 맞춰져요.</p>
+<p>높이는 10.6m, 무게는 24톤이에요. 안에는 모터 21개와 1km나 되는 전선이 있고, 예술가 다비드 체르니는 새로운 '춤'을 프로그램할 수 있어요.</p>
+<p>움직이는 부품이 이렇게 많으니 관리가 필요해요. 2주마다 점검을 받아요. 2014년 10월 31일에 설치됐고, 카프카가 예전에 일하던 은행 건물 근처에 있어요.</p>
+<p>간단히 말해, 트위스트를 추는 얼굴이에요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>2018년 말, 브뤼셀시의 한 직원이 오줌싸개 동상 분수에서 물이 새고 있다는 걸 알아냈어요. 이 꼬마의 물받이에서 하루에 약 1,000~1,500리터의 물이 낭비되고 있었어요. 욕조 여러 개를 채울 만큼인데, 몇 년 동안 아무도 몰랐대요. 결국 물 감시 센서로 새는 곳을 찾아냈고, 시는 이를 계기로 다른 분수들도 점검했어요. 도시가 숨은 누수를 어떻게 찾아내는지, 우리 발밑으로 물을 어떻게 옮기는지는 다음에 탐험해 볼 숨은 세계예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Manneken_Pis_uncle_sam.jpg">Manneken Pis uncle sam.jpg</a> by Shai avidan, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Manneken_Pis_Chasseur_Ardennais.jpg">Manneken Pis Chasseur Ardennais.jpg</a> by Harald Hoyer from Schwerin, Germany, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Bruxelles_-_Manneken_Pis_-_Habill%C3%A9_en_docteur.jpg">Bruxelles - Manneken Pis - Habillé en docteur.jpg</a> by Romainbehar, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Fremont_troll.jpg">Fremont troll.jpg</a> by Sambusak74, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Fremont_randoms_-_Flickr_-_eliduke_(1).jpg">Fremont randoms - Flickr - eliduke (1).jpg</a> by Eli Duke from Portland, OR, USA, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Troll_Ave_Fremont_Seattle_USA.jpg">Troll Ave Fremont Seattle USA.jpg</a> by GeoTrinity, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk,_Scotland,_June_2014.jpg">The Kelpies at The Helix in Falkirk, Scotland, June 2014.jpg</a> by Steven Straiton, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:The_Kelpies_,_Helix_park_,_Falkirk_,_Scotland_3906.jpg">The Kelpies , Helix park , Falkirk , Scotland 3906.jpg</a> by David-D-Rankin, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Falkirk_Kelpies_50mm_20211021.jpg">Falkirk Kelpies 50mm 20211021.jpg</a> by Daniel Kraft, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:The_Hachiko_statue_at_Shibuya,_Tokyo,_Japan.jpg">The Hachiko statue at Shibuya, Tokyo, Japan.jpg</a> by Joli Rumi, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Hachiko_statue_during_occupation.jpg">Hachiko statue during occupation.jpg</a> by Unknown authorUnknown author, Public domain</li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Hachiko_(49994232413).jpg">Hachiko (49994232413).jpg</a> by Dick Thomas Johnson from Tokyo, Japan, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Bratislava_-_%C4%8Cumil.jpg">Bratislava - Čumil.jpg</a> by Fred Romero from Paris, France, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Man_at_work_(%C4%8Cumil)_statue_in_Bratislava,_Bratislava_I_District.jpg">Man at work (Čumil) statue in Bratislava, Bratislava I District.jpg</a> by Frettie, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Cumil_Bratislava.jpg">Cumil Bratislava.jpg</a> by Marco Ebreo, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Expo_2010_Denmark_Pavilion-_Little_Mermaid_Statue_from_Copenhagen_Harbor_01.jpg">Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg</a> by Gary Todd, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:People_watching_the_little_mermaid.jpg">People watching the little mermaid.jpg</a> by Olivier Bruchez, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Assembly_of_the_Little_Mermaid_statue_(Copenhagen,_Langeline,_1913).jpg">Assembly of the Little Mermaid statue (Copenhagen, Langeline, 1913).jpg</a> by Unknown authorUnknown author, Public domain</li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Wall_Street_Bull_(and_a_bunch_of_Japaneese)_(2783130469).jpg">Wall Street Bull (and a bunch of Japaneese) (2783130469).jpg</a> by Michał Kołodziejski from Poland, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Where%27s_the_bull%3F_(4650882388).jpg">Where&#x27;s the bull? (4650882388).jpg</a> by Estitxu Carton from San Sebastián, Spain, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Wall_Street_bull_(15467605171).jpg">Wall Street bull (15467605171).jpg</a> by vagueonthehow from Tadcaster, York, England, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Duke_of_Wellington_coned_statue_Glasgow.jpg">Duke of Wellington coned statue Glasgow.jpg</a> by Germanlphoto, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Duke_of_Wellington_statue_with_traffic_cone_-_geograph.org.uk_-_7345620.jpg">Duke of Wellington statue with traffic cone - geograph.org.uk - 7345620.jpg</a> by Thomas Nugent, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Traffic_cone_on_the_statue_of_the_Duke_of_Wellington,_Glasgow.jpg">Traffic cone on the statue of the Duke of Wellington, Glasgow.jpg</a> by zoetnet, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue.jpg">Genghis Khan Equestrian Statue.jpg</a> by Martin Vorel, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Mongolian_Goats_with_Genghis_Khan_Equestrian_Statue.jpg">Mongolian Goats with Genghis Khan Equestrian Statue.jpg</a> by Аркадий Зарубин, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue_2011.jpg">Genghis Khan Equestrian Statue 2011.jpg</a> by Chinneeb, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Head_of_Franz_Kafka_-_kinetic_sculpture_06.jpg">Head of Franz Kafka - kinetic sculpture 06.jpg</a> by Kritzolina, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Head_of_Franz_Kafka_-_kinetic_sculpture_09.jpg">Head of Franz Kafka - kinetic sculpture 09.jpg</a> by Kritzolina, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Kinetic_Head_of_Franz_Kafka.jpg">Kinetic Head of Franz Kafka.jpg</a> by Perituss, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li></ol></details>
+</main>
+</body>
+</html>
