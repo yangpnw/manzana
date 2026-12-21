@@ -87,3 +87,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-18 · Odd Public Statues · 2026-12-18-01-top-10-odd-public-statues
 - 2026-12-19 · Plants vs. Zombies Characters in Real Life · 2026-12-19-01-top-10-plants-vs-zombies-characters-in-real-life
 - 2026-12-20 · Secret Superpowers of the Human Body · 2026-12-20-01-top-10-secret-superpowers-of-the-human-body
+- 2026-12-21 · Shocking Price Gaps Between China and the USA · 2026-12-21-01-top-10-shocking-price-gaps-between-china-and-the-usa
