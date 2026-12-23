@@ -89,3 +89,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-20 · Secret Superpowers of the Human Body · 2026-12-20-01-top-10-secret-superpowers-of-the-human-body
 - 2026-12-21 · Shocking Price Gaps Between China and the USA · 2026-12-21-01-top-10-shocking-price-gaps-between-china-and-the-usa
 - 2026-12-22 · Weirdest Things Made From Package Cardboard · 2026-12-22-01-top-10-weirdest-things-made-from-package-cardboard
+- 2026-12-23 · Surprising Ways Farmers Take Care of Their Animals · 2026-12-23-01-top-10-surprising-ways-farmers-take-care-of-their-animals
