@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 탬파베이 주변의 야생 동물</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 탬파베이 주변의 야생 동물</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 25일</span></p>
+<hr />
+<h2>1. ♨️ 매너티는 발전소에서 나오는 따뜻한 물에서 겨울을 나요</h2>
+<p><img alt="아폴로 비치의 빅 벤드 발전소와 물속을 헤엄치는 매너티들" src="../images/01.jpg" />
+탬파 바로 남쪽 아폴로 비치에 있는 빅 벤드 발전소는 깨끗하고 따뜻한 물을 탬파베이로 흘려보내요. 겨울마다 매너티 수십 마리가 그 물에 모여요.</p>
+<p>매너티는 약 <strong>20 °C(68 °F)보다</strong> 차가운 물에서는 오래 버티지 못하거든요. 대부분의 수영장 물보다 차가운 온도예요. 차가운 물은 매너티를 아프게 하거나 죽게 할 수도 있어요.</p>
+<p>1986년에 전력 회사는 따뜻한 물 옆에 무료 관람 구역을 열어서, 사람들이 나무 산책로에서 매너티를 볼 수 있게 했어요. 보통 11월 1일부터 4월 15일까지 문을 열어요.</p>
+<p>바다소를 위한 커다란 온수 수영장이라고 생각해 보세요.</p>
+<hr />
+<h2>2. 🥄 저어새는 먹는 것 때문에 분홍색이 돼요</h2>
+<p><img alt="물을 걷고, 내려앉고, 서 있는 분홍색 붉은저어새들" src="../images/02.jpg" />
+붉은저어새의 분홍색은 먹이 속에 든 색소에서 와요. 홍학이 분홍색이 되는 것과 같은 원리예요.</p>
+<p>먹이를 찾을 때는 얕은 물을 천천히 걸으면서 납작한 <strong>숟가락 모양 부리</strong>를 좌우로 휘저어요. 넓적한 부리 끝으로 진흙을 걸러서 먹이를 찾아요.</p>
+<p>1700년대와 1800년대에는 사냥꾼들이 깃털을 얻으려고 저어새를 너무 많이 잡아서 거의 사라질 뻔했어요.</p>
+<p>한마디로, 숟가락으로 저녁을 쓸어 담고 먹은 걸로 분홍색이 되는 새예요.</p>
+<hr />
+<h2>3. 🐦 흰따오기는 손끝 감각처럼 촉감으로 먹이를 찾아요</h2>
+<p><img alt="구부러진 빨간 부리를 진흙과 풀에 꽂는 흰따오기들" src="../images/03.jpg" />
+흰따오기는 온몸이 하얗고, 길고 구부러진 주황빛 빨간 부리에 다리도 같은 색인 새예요. 검은 날개 끝은 보통 날 때만 보여요.</p>
+<p>흰따오기는 먹이를 눈으로 볼 필요가 없어요. 부리를 진흙에 넣고 <strong>느껴지는</strong> 걸 잡아요. 부리에 닿은 뒤 미처 도망치지 못한 느린 동물들이 먹이가 되죠. 대부분의 지역에서 가장 좋아하는 먹이는 가재예요.</p>
+<p>새끼는 보송보송한 보라색 솜털을 덮고 태어나요. 거의 하얗게 되기까지 2년쯤 걸려요.</p>
+<p>깜깜한 찬장에서 손가락만으로 간식을 찾는 것과 같아요.</p>
+<hr />
+<h2>4. 🦅 물수리는 발가락 하나를 뒤로 돌려 미끄러운 물고기를 잡아요</h2>
+<p><img alt="물고기를 들고 나는 물수리와 둥지에 있는 물수리들" src="../images/04.jpg" />
+물수리는 거의 물고기만 먹어요. 물 위 10~40m 높이, 그러니까 3층에서 13층 건물 높이에서 물고기를 찾아내고, 잠깐 공중에 멈춰 있다가 발부터 물속으로 내리꽂아요. 몸이 물에 완전히 잠길 때도 많아요.</p>
+<p>바깥쪽 발가락을 뒤로 돌릴 수 있어서, <strong>앞에 두 개, 뒤에 두 개</strong> 발가락으로 물고기를 꽉 잡아요. 맹금류 가운데 이렇게 할 수 있는 건 물수리와 올빼미뿐이에요.</p>
+<p>발가락 밑의 작은 가시와 발톱의 뒤로 향한 비늘이 갈고리처럼 작용해요. 잠수할 때는 콧구멍도 닫을 수 있어요.</p>
+<p>다시 말해, 발이 낚시 장갑을 끼고 태어난 셈이에요.</p>
+<hr />
+<h2>5. 🪶 뱀목가마우지는 뱀 같은 목만 내놓고 헤엄쳐요</h2>
+<p><img alt="물고기를 찌른 뱀목가마우지와 날개를 말리는 뱀목가마우지들" src="../images/05.jpg" />
+뱀목가마우지가 헤엄칠 때는 길고 가는 목만 물 밖으로 나와서, 꼭 공격하려는 뱀처럼 보여요. 별명은 "뱀새"이고, 영어 이름 anhinga는 브라질 투피어로 "악마 새" 또는 "뱀 새"라는 뜻의 말에서 왔어요.</p>
+<p>오리와 달리 몸의 깃털이 <strong>방수가 안 돼요</strong>. 깃털이 물을 흠뻑 먹고 뼈도 무거워서, 물속으로 가라앉아 헤엄치면서 뾰족한 부리로 물고기를 찔러 잡아요.</p>
+<p>문제는 뭘까요? 흠뻑 젖은 뱀목가마우지는 멀리 날지 못해요. 그래서 나뭇가지에 앉아 날개를 활짝 펴고 해를 등진 채 몸을 말리고 데워요.</p>
+<p>빨래처럼 날개를 널어 말리는 거예요.</p>
+<hr />
+<h2>6. 🌊 갈색사다새는 머리부터 바다에 뛰어들어 물고기를 잡아요</h2>
+<p><img alt="바다 위를 낮게 날고 바다로 다이빙하는 갈색사다새들" src="../images/06.jpg" />
+대부분의 사다새는 물에 둥둥 떠서 물고기를 떠먹어요. 그런데 갈색사다새는 바다 위 18~21m, 6층 건물쯤 되는 높이까지 날아올라 물고기 떼를 찾고, <strong>부리부터</strong> 물에 뛰어들어요. 몸이 완전히 잠길 때도 많아요.</p>
+<p>다시 올라오면 늘어나는 목주머니에서 물을 쏟아 낸 다음 잡은 물고기를 삼켜요.</p>
+<p>1903년, 시어도어 루스벨트 대통령은 이 새들을 사냥꾼으로부터 지키려고 플로리다의 펠리컨섬을 미국 최초의 국립 야생동물 보호구역으로 정했어요.</p>
+<p>입을 크게 벌리고 "풍덩" 다이빙하는 모습을 떠올려 보세요.</p>
+<hr />
+<h2>7. 🐊 악어 알의 온도가 아들인지 딸인지를 정해요</h2>
+<p><img alt="어른 악어 위에서 쉬는 새끼 악어들과 입을 벌린 악어" src="../images/07.jpg" />
+엄마 앨리게이터는 알을 20~50개 낳는데, 알 하나가 거위알만 해요. 엄마는 썩으면서 따뜻해지는 식물로 알을 덮어요. 퇴비 더미처럼요.</p>
+<p>32.5~33.5 °C에서 지낸 알에서는 <strong>수컷</strong>이 나와요. 31.5 °C보다 차갑거나 34.5 °C보다 뜨거우면 암컷이 나와요. 딱 1~2도 차이로 결과가 달라지는 거예요.</p>
+<p>새끼들은 나올 준비가 되면 둥지 안에서 높은 소리로 "깩깩" 울어서 엄마에게 알려요.</p>
+<p>쉽게 말해, 둥지의 온도 조절기가 아들인지 딸인지 고르는 거예요.</p>
+<hr />
+<h2>8. 🐬 돌고래는 서로 이름을 불러요</h2>
+<p><img alt="배가 만든 물결을 타고, 뛰어오르고, 물 위로 나온 큰돌고래들" src="../images/08.jpg" />
+큰돌고래는 저마다 자기만의 특별한 휘파람 소리를 만들어요. 이걸 <strong>시그니처 휘슬</strong>이라고 하는데, 보통 태어난 첫해에 생겨요. 과학자들은 이게 사람 말고 다른 동물에게서 찾은 소리 중 가장 이름에 가까운 소리라고 생각해요.</p>
+<p>친구를 부르고 싶으면 돌고래는 그 친구의 휘파람 소리를 따라 해요. 이름을 부르는 것처럼요. 20년 넘게 떨어져 지낸 뒤에도 서로의 휘파람 소리를 알아본 돌고래들도 있어요.</p>
+<p>탬파베이에도 큰돌고래가 살아요. 2009년 연구에서는 이 만에 따로따로 지내는 돌고래 무리가 다섯 개 있다는 게 밝혀졌어요.</p>
+<p>귀로 듣는 이름표인 셈이에요.</p>
+<hr />
+<h2>9. 🐢 고퍼거북이 판 굴은 수백 종의 동물이 함께 써요</h2>
+<p><img alt="굴 근처에서 걷고 쉬는 고퍼거북들" src="../images/09.jpg" />
+플로리다주의 공식 거북인 고퍼거북은 납작한 삽 같은 앞다리로 땅을 파요. 굴은 평균 길이가 4.6m, 깊이가 2m예요. 자동차보다 길고, 키 큰 어른의 키보다 깊어요.</p>
+<p>굴속은 여름 더위, 겨울 추위, 산불, 천적으로부터 안전해서, 고퍼거북은 시간의 최대 80%를 굴속에서 보내요.</p>
+<p>그런데 혼자 사는 게 아니에요. <strong>적어도 360종의 다른 동물</strong>이 고퍼거북의 굴을 피난처로 써요.</p>
+<p>다시 말해, 아파트를 지었더니 온 동네가 이사 온 거예요.</p>
+<hr />
+<h2>10. 🎨 캐나다두루미는 진흙으로 깃털을 칠해요</h2>
+<p><img alt="잔디밭의 캐나다두루미들, 보송보송한 새끼, 녹슨 갈색의 어른 두루미" src="../images/10.jpg" />
+플로리다의 캐나다두루미는 이마에 빨간 부분이 있는 키 큰 회색 새예요. 키는 보통 80~136cm로, 어린아이 키쯤 돼요.</p>
+<p>어떤 두루미는 회색이 아니라 녹슨 갈색으로 보여요. 깃털을 다듬을 때 <strong>철분이 많은 진흙</strong>을 깃털에 바르는데, 그 철분이 녹처럼 깃털을 물들이기 때문이에요.</p>
+<p>두루미 부부는 이중창도 불러요. 서로 바짝 붙어 서서 박자를 맞춰 나팔 같은 소리를 내는데, 수컷이 한 번 울 때 암컷은 두 번 울어요. 아주 멀리서도 들려요.</p>
+<p>녹슨 진흙으로 하는 바디 페인팅이에요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>매너티는 잘 움직이는 주둥이로 식물을 잡아요. 친척인 코끼리가 코로 하는 것과 조금 비슷하죠. 과학자들은 매너티를 코끼리, 바위너구리(작고 동글동글한 털복숭이 동물)와 같은 무리로 묶어요. 그러니까 "바다소"는 사실 코끼리의 사촌인 셈이에요. 겉모습만 봐서는 절대 짐작 못 할 친척을 가진 동물이 정말 많아서, 그것만으로 새로운 목록을 하나 만들 수 있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Manatees_in_water_near_Big_Bend_Power_Station,_Apollo_Beach,_Florida,_on_21_March_2024_(01).jpg">Manatees in water near Big Bend Power Station, Apollo Beach, Florida, on 21 March 2024 (01).jpg</a> by MatthewHoobin, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#1: <a href="https://www.inaturalist.org/photos/360443828">Trichechus manatus latirostris · Florida, US</a> by (c) Viktor, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#1: <a href="https://www.inaturalist.org/photos/441604313">Trichechus manatus latirostris · Florida, US</a> by (c) Richard Stovall, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#2: <a href="https://www.inaturalist.org/photos/377860082">Platalea ajaja · Alachua County, FL, USA</a> by (c) John Matthew Erickson, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#2: <a href="https://www.inaturalist.org/photos/35475101">Platalea ajaja · Bolivar Peninsula, TX, USA</a> by no rights reserved, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#2: <a href="https://www.inaturalist.org/photos/174351446">Platalea ajaja · Gilbert, AZ, USA</a> by (c) Jared Shorma, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Eudocimus_albus_(foraging).jpg">Eudocimus albus (foraging).jpg</a> by Hans Hillewaert, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#3: <a href="https://www.inaturalist.org/photos/460374864">Eudocimus albus · Wakulla County, FL, USA</a> by (c) elik03, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Eudocimus_albus_1.jpg">Eudocimus albus 1.jpg</a> by Ianaré Sévi, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/177173235">Pandion haliaetus carolinensis · Parque Nacional Cabo Pulmo, Cabo Pulmo, Los Cabos, Baja California Sur, Mexico</a> by (c) Bill Levine, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://www.inaturalist.org/photos/708734366">Pandion haliaetus carolinensis · EASTERN BLVD &amp; WOODWARD DR eb, Essex, MD 21221, USA</a> by (c) froggymum, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://www.inaturalist.org/photos/125559229">Pandion haliaetus carolinensis · Patuxent River, Lothian, MD, US</a> by (c) Matt Felperin, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#5: <a href="https://www.inaturalist.org/photos/177629323">Anhinga anhinga · Palm Beach County, FL, USA</a> by (c) Eridan Xharahi, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Anhinga.jpg">Anhinga.jpg</a> by Daniel Schwen, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Female_anhinga_(49831291276).jpg">Female anhinga (49831291276).jpg</a> by evergladesnps, Public domain</li><li>#6: <a href="https://www.inaturalist.org/photos/348929489">Pelecanus occidentalis · Brevard County, FL, USA</a> by (c) Laura Gaudette, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#6: <a href="https://www.inaturalist.org/photos/62548217">Pelecanus occidentalis · Santa Barbara County, CA, USA</a> by (c) Adam J. Searcy, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#6: <a href="https://www.inaturalist.org/photos/172548873">Pelecanus occidentalis · San José del Cabo, BCS, Mexico</a> by (c) Jay Pruett, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Alligator_mississippiensis_2_babies.jpg">Alligator mississippiensis 2 babies.jpg</a> by Ianaré Sévi, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#7: <a href="https://www.inaturalist.org/photos/113744549">Alligator mississippiensis · Okeechobee, Florida, United States</a> by no rights reserved, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Alligator_mississippiensis_yawn.jpg">Alligator mississippiensis yawn.jpg</a> by Ianaré Sévi, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg">Tursiops truncatus 01.jpg</a> by NASA, Public domain</li><li>#8: <a href="https://www.inaturalist.org/photos/50888296">Tursiops truncatus · Lee County, FL, USA</a> by (c) Dean Hester, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#8: <a href="https://www.inaturalist.org/photos/490604070">Tursiops truncatus · Marco Island, FL, USA</a> by (c) Robbie, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Egmont_Key06.jpg">Egmont Key06.jpg</a> by The original uploader was Dlohcierekim&#x27;s sock at English Wikipedia., <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li><li>#9: <a href="https://www.inaturalist.org/photos/118019897">Gopherus polyphemus · Florida, US</a> by (c) geosesarma, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Gopher_Tortoise_at_Smyrna_Dunes_Park_-_Andrea_Westmoreland.jpg">Gopher Tortoise at Smyrna Dunes Park - Andrea Westmoreland.jpg</a> by Andrea Westmoreland from DeLand, United States, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#10: <a href="https://www.inaturalist.org/photos/305918302">Antigone canadensis pratensis · Wesley Chapel Blvd, Lutz, FL, US</a> by (c) Taylor DiTarando, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#10: <a href="https://www.inaturalist.org/photos/259516402">Antigone canadensis pratensis · Orange County, FL, USA</a> by (c) Patrick Hanly, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#10: <a href="https://www.inaturalist.org/photos/196583323">Antigone canadensis pratensis · Alachua County, FL, USA</a> by (c) Siddarth Machado, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li></ol></details>
+</main>
+</body>
+</html>
