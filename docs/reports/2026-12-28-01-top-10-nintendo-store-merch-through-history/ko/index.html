@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 역사 속 닌텐도 스토어 굿즈</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 역사 속 닌텐도 스토어 굿즈</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 28일</span></p>
+<hr />
+<h2>1. 🇯🇵 닌텐도는 1889년에 카드를 팔면서 시작했어요</h2>
+<p><img alt="전시된 닌텐도 화투와 펼쳐 놓은 화투" src="../images/01.jpg" />
+닌텐도는 1889년 9월 23일 일본 교토에서 야마우치 후사지로가 <strong>하나후다</strong>, 즉 일본의 "꽃 카드"를 만들려고 세운 회사예요. 카드에는 숫자 대신 식물, 동물, 새가 그려져 있고, 한 장 크기가 겨우 5.4 × 3.2cm로 성냥갑만 해요.</p>
+<p>카드가 너무 인기가 많아서 야마우치는 일손을 고용해 대량으로 만들었어요.</p>
+<p>1959년에 닌텐도는 자기네 트럼프 카드에 디즈니 캐릭터를 넣기로 계약했어요. 그리고 1년 만에 적어도 60만 팩을 팔았어요.</p>
+<p>한마디로, 이 게임 대기업은 카드 회사로 시작했어요.</p>
+<hr />
+<h2>2. 🔫 닌텐도는 1970년에 태양광 장난감 광선총을 팔았어요</h2>
+<p><img alt="회색과 주황색 NES 재퍼 광선총" src="../images/02.jpg" />
+1970년에 닌텐도와 샤프는 닌텐도 빔 건을 내놓았어요. <strong>태양광으로 작동하는 최초의 광선총</strong>이자, 사람들이 집에서 쓰려고 살 수 있는 최초의 광선총이었어요. 디자인은 옛날 카우보이 권총인 콜트 싱글 액션 아미를 바탕으로 했어요.</p>
+<p>이 기술은 1984년 일본 패미컴의 광선총으로 이어졌고, 1985년에는 북미의 NES 재퍼가 됐어요. 재퍼를 TV 화면에 겨누고 덕 헌트 같은 게임에서 목표물을 쏘는 거예요.</p>
+<p>1988년 미국에서 장난감 총은 진짜 총과 달라 보여야 한다는 법이 생긴 뒤, 1989년에 주황색 재퍼가 나왔어요.</p>
+<p>다시 말해, 덕 헌트 총의 할아버지는 1970년생이에요.</p>
+<hr />
+<h2>3. 🧩 텐 빌리언 배럴 퍼즐은 게임보이를 만든 사람이 만들었어요</h2>
+<p><img alt="투명한 원통 속에 색깔 공이 든 텐 빌리언 배럴 퍼즐" src="../images/03.jpg" />
+나중에 게임보이를 디자인한 닌텐도 발명가 요코이 군페이가 이 퍼즐을 만들었고, 1980년에 나왔어요. 여섯 층으로 나뉜 투명 플라스틱 통 안에 <strong>색깔 공</strong>들이 들어 있어요.</p>
+<p>가운데 부분을 돌리고 틀을 위아래로 밀어서 공을 칸 사이로 옮겨요. 목표는 다섯 줄이 각각 한 가지 색깔 공만 갖도록 정리하는 거예요.</p>
+<p>이 퍼즐은 미국 특허를 받았지만, 수수료를 내지 않아서 1995년 3월에 특허가 끝났어요. 비디오 게임 메트로이드 프라임에도 몰래 등장해요.</p>
+<p>통 모양의 루빅스 큐브라고 생각해 보세요.</p>
+<hr />
+<h2>4. ✚ 동키콩 게임 &amp; 워치가 십자 버튼을 탄생시켰어요</h2>
+<p><img alt="펼친 모습과 닫힌 모습의 동키콩 게임 &amp; 워치" src="../images/04.jpg" />
+1982년에 닌텐도는 책처럼 펼쳐지는 화면 두 개짜리 게임 &amp; 워치를 만들기 시작했어요. 인기 오락실 게임 동키콩을 여기에 넣으려니, 그렇게 작은 기계에 조이스틱은 너무 컸어요.</p>
+<p>그래서 닌텐도는 <strong>십자 버튼</strong>을 생각해 냈어요. 납작한 십자 모양 버튼 하나로 네 방향을 움직일 수 있고, 자리도 거의 차지하지 않아요.</p>
+<p>2008년에 십자 버튼 디자인은 기술·공학 에미상을 받았어요.</p>
+<p>게임 컨트롤러에 있는 모든 십자 버튼은 이 작은 주황색 조개 모양 기계에서 시작됐어요.</p>
+<hr />
+<h2>5. 📷 게임보이 카메라는 1998년에 벌써 셀카를 찍었어요</h2>
+<p><img alt="게임보이 카메라, 게임보이 컬러에 끼운 모습, 일본판 포켓 카메라" src="../images/05.jpg" />
+게임보이 카메라는 1998년 2월 21일 일본에서 "포켓 카메라"라는 이름으로 나왔어요. 게임보이에 꽂아서 흑백 사진을 찍었고, 렌즈를 <strong>빙 돌려서</strong> 자기 얼굴도 찍을 수 있었어요.</p>
+<p>게임보이 프린터가 있으면, 아이들은 사진을 감열지에 뽑을 수 있었어요. 가게 영수증을 뽑는 바로 그 종이예요.</p>
+<p>일본에서 나온 지 3주 만에 50만 대 가까이 팔렸어요.</p>
+<p>1998년 아이들을 위한 주머니 속 스티커 사진기였던 셈이에요.</p>
+<hr />
+<h2>6. ⚡ 작디작은 포켓몬 미니는 처음에 딱 한 가게에서만 팔았어요</h2>
+<p><img alt="포켓몬 미니 게임기들과 록펠러 센터의 뉴욕 매장" src="../images/06.jpg" />
+포켓몬 미니는 2001년 11월 16일에 판매를 시작했는데, 처음에는 같은 날 문을 연 <strong>포켓몬 센터 뉴욕</strong>에서만 살 수 있었어요.</p>
+<p>카트리지를 바꿔 끼울 수 있는 닌텐도 게임기 중에서 가장 작아요. 크기가 겨우 74 × 58mm예요. 카트리지와 건전지를 넣으면 무게가 70g으로, 달걀 하나보다 조금 무거워요.</p>
+<p>가격은 45달러로, 닌텐도 역사상 가장 싼 게임기이기도 했어요. 게임은 10개밖에 안 나왔어요.</p>
+<p>손바닥 위에 쏙 들어오는 완전한 게임기예요.</p>
+<hr />
+<h2>7. 🇺🇸 닌텐도 뉴욕 위층에는 작은 박물관이 있어요</h2>
+<p><img alt="록펠러 센터의 닌텐도 매장, 패미컴과 NES가 든 진열장, 옷 진열대" src="../images/07.jpg" />
+록펠러 플라자 10번지 같은 자리에서, 포켓몬 센터는 2005년 5월 14일에 닌텐도 월드 매장으로 새로 문을 열었어요. 지금 이름은 닌텐도 뉴욕이고, 두 층을 합치면 약 <strong>930제곱미터</strong>로 농구 코트 두 개쯤 돼요.</p>
+<p>게임, 옷, 그리고 여기서만 살 수 있는 물건을 팔고, 위층에는 포켓몬 코너가 따로 있어요.</p>
+<p>2층에는 옛날 닌텐도 기계를 모아 둔 작은 박물관도 있어요. 파워 글러브, 초기 NES, 일본 패미컴이 전시돼 있어요.</p>
+<p>위층에 박물관이 딸린 장난감 가게라고 생각해 보세요.</p>
+<hr />
+<h2>8. 🇯🇵 일본에는 2019년이 돼서야 공식 닌텐도 매장이 생겼어요</h2>
+<p><img alt="닌텐도 도쿄 매장, 알록달록한 조이콘 진열대, 티셔츠" src="../images/08.jpg" />
+닌텐도는 1889년에 교토에서 카드를 팔기 시작했지만, <strong>일본 최초의 공식 매장</strong>인 닌텐도 도쿄는 2019년 11월 22일에야 문을 열었어요. 무려 130년 뒤예요.</p>
+<p>매장은 도쿄 시부야 파르코 쇼핑센터 6층에 있어요.</p>
+<p>정식 개장 전에 닌텐도는 손님 500명을 미리 들여보냈어요. 하루에 250명씩이었어요.</p>
+<p>다시 말해, 일본은 자기 나라 공식 닌텐도 매장을 130년이나 기다렸어요.</p>
+<hr />
+<h2>9. 🧸 아미보는 게임 속 무언가를 풀어 주는 장난감이에요</h2>
+<p><img alt="판매 중인 아미보 피규어, 마리오 아미보, 아미보 리더기" src="../images/09.jpg" />
+아미보는 2014년 11월에 나왔어요. 피규어마다 교통카드처럼 갖다 대면 읽히는 작은 무선 칩이 들어 있어서, 게임기에 올려놓으면 게임이 이걸 읽고 <strong>추가 요소를 열어 줘요</strong>.</p>
+<p>2022년 9월까지 닌텐도는 아미보를 7,700만 개나 팔았어요. 프랑스 사람 한 명당 하나씩 주고도 남는 숫자예요.</p>
+<p>닌텐도의 미야모토 시게루는 이렇게 말했어요. "닌텐도는 비디오 게임 회사로 알려져 있지만, 사실은 장난감 회사이기도 합니다."</p>
+<p>쉽게 말해, 게임 열쇠 역할도 하는 장난감이에요.</p>
+<hr />
+<h2>10. 🍄 1980년대 게임 &amp; 워치가 마리오 35번째 생일에 돌아왔어요</h2>
+<p><img alt="상자에 든 2020년 게임 &amp; 워치: 슈퍼 마리오브라더스와 옛날 게임 &amp; 워치와의 비교" src="../images/10.jpg" />
+2020년 11월 13일, 닌텐도는 <strong>슈퍼 마리오 35주년</strong>과 게임 &amp; 워치 40주년을 맞아 게임 &amp; 워치: 슈퍼 마리오브라더스를 내놓았어요. 가격은 50달러였어요.</p>
+<p>슈퍼 마리오브라더스, 그 일본판 후속작, 그리고 1980년 게임 볼의 마리오 버전이 들어 있었어요. 시계 모드에는 작은 애니메이션과 깜짝 요소가 35개 숨어 있어요.</p>
+<p>아주 잠깐만 팔았어요. 닌텐도는 2021년 3월 31일에 판매를 끝냈는데, 나온 지 다섯 달도 안 됐을 때예요.</p>
+<p>1980년대 장난감을 2020년 부품으로 다시 만든 거예요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>비디오 게임을 만들기 전에 닌텐도는 전혀 다른 사업도 해 봤어요. 1960년에는 교토에서 다이야 택시라는 택시 회사를 운영했고, 1960년대에는 즉석 밥과 "치리토리"라는 청소기도 팔았어요. 유명한 회사 중에는 지금 알려진 것과 완전히 다른 걸 만들면서 시작한 곳이 많아서, 그것만으로 새로운 목록을 하나 만들 수 있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg">Nintendo Hanafuda.jpg</a> by fuzzcat, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#1: <a href="https://www.flickr.com/photos/68532869@N08/16015085648">Nintendo Hanafuda (flickr)</a> by Japanexperterna.se, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Mushibana_by_Nintendo_(early_Sh%C5%8Dwa_era).jpg">Mushibana by Nintendo (early Shōwa era).jpg</a> by Nintendo, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg">Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg</a> by Evan-Amos, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg">Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg</a> by Evan-Amos, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Zapper_(7973428618).jpg">Nintendo Zapper (7973428618).jpg</a> by Digital Game Museum, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Ten_Billion_Barrels_puzzle.jpg">Ten Billion Barrels puzzle.jpg</a> by KENPEI at Japanese Wikipedia, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Star_Ten_Billion_puzzle.jpg">Star Ten Billion puzzle.jpg</a> by Mapio, Public domain</li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Rubikscube-teufelstonne.jpg">Rubikscube-teufelstonne.jpg</a> by Roland Frisch, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Game_and_watch_donkey_kong.JPG">Game and watch donkey kong.JPG</a> by Orlando105, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Donkey_kong_game_and_watch_closed_(cropped).jpg">Donkey kong game and watch closed (cropped).jpg</a> by Donkey_kong_game_and_watch_closed.jpg: The original uploader was Tomhannen at English Wikipedia. (Original text: Flickr User Frenkieb) derivative work: Hic et nunc, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#4: <a href="https://commons.wikimedia.org/wiki/File:Game_%26_Watch_DK.jpg">Game &amp; Watch DK.jpg</a> by Alvaro Marques Hijazo, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Game-Boy-Camera.jpg">Game-Boy-Camera.jpg</a> by Evan-Amos, Public domain</li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Game_Boy_Camera_7996.jpg">Game Boy Camera 7996.jpg</a> by Ashley Pomeroy, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_PocketCamera.JPG">Nintendo PocketCamera.JPG</a> by Nmaeda, Public domain</li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_mini_system.jpg">Pokémon mini system.jpg</a> by Sesu Prime, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:PokemonMini.JPG">PokemonMini.JPG</a> by unknown, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Store_NYC_at_night_20100213.jpg">Nintendo Store NYC at night 20100213.jpg</a> by David Long, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_World_Store,_nachts_20120224.jpg">Nintendo World Store, nachts 20120224.jpg</a> by Jamal Fanaian, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_world_store_-_Famicom_and_NES.jpg">Nintendo world store - Famicom and NES.jpg</a> by Russell Bernice, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#7: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_Store_-_4429035853.jpg">Nintendo Store - 4429035853.jpg</a> by MARCUS NUNES, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_2024.JPG">Nintendo TOKYO 2024.JPG</a> by Fotointheworld, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_(52505483447).jpg">Nintendo TOKYO (52505483447).jpg</a> by Dick Thomas Johnson from Tokyo, Japan, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_TOKYO_(52505969681).jpg">Nintendo TOKYO (52505969681).jpg</a> by Dick Thomas Johnson from Tokyo, Japan, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:PAX_South_2016_-_Amiibo_for_sale_(24603425902).jpg">PAX South 2016 - Amiibo for sale (24603425902).jpg</a> by Daniel Benavides from Austin, TX, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://www.flickr.com/photos/24802751@N06/15285962904">Mario Amiibo (アミーボ ) (flickr)</a> by jtjdt, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Nintendo_3DS_NFC_Reader_Writer.jpg">Nintendo 3DS NFC Reader Writer.jpg</a> by SysLINK, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Game_%26_Watch_Super_Mario_Bros_2020.jpg">Game &amp; Watch Super Mario Bros 2020.jpg</a> by Gravitest, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Game_%26_Watch_Super_Mario_Bros_-_Color_Screen_(1).jpg">Game &amp; Watch Super Mario Bros - Color Screen (1).jpg</a> by Artistosteles, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#10: <a href="https://commons.wikimedia.org/wiki/File:Game_%26_Watch_Super_Mario_Bros_and_Parachute_comparison.jpeg">Game &amp; Watch Super Mario Bros and Parachute comparison.jpeg</a> by IanTEB, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li></ol></details>
+</main>
+</body>
+</html>

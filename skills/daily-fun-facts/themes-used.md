@@ -94,3 +94,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-25 · Wildlife Around Tampa Bay · 2026-12-25-01-top-10-wildlife-around-tampa-bay
 - 2026-12-26 · Saltwater Fish Around Tampa Bay · 2026-12-26-01-top-10-saltwater-fish-around-tampa-bay
 - 2026-12-27 · Most Calorie-Packed Sweets and Treats · 2026-12-27-01-top-10-most-calorie-packed-sweets-and-treats
+- 2026-12-28 · Nintendo Store Merch Through History · 2026-12-28-01-top-10-nintendo-store-merch-through-history
