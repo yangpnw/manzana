@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>톱 10 물고기의 이상한 몸 부위</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f5; --page: #ffffff; --text: #1f1e1d; --muted: #6b6a66; --rule: #e8e6dc;
+  --chip-bg: #f0eee6; --chip-text: #3d3929; --accent: #c96442; --shadow: 0 1px 3px rgba(31,30,29,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+    --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1e1d; --page: #262624; --text: #f5f4ef; --muted: #a3a29c; --rule: #3a3936;
+  --chip-bg: #34332f; --chip-text: #e8e6dc; --accent: #d97757; --shadow: none;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 760px; margin: 40px auto; padding: 56px 64px 64px;
+  background: var(--page); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow);
+}
+h1, h2, h3 { font-family: "Source Serif 4", "Tiempos Text", Georgia, serif; font-weight: 600; line-height: 1.25; }
+:lang(zh) body, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3 {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+}
+:lang(zh) body, :lang(ko) body { line-height: 1.8; }
+h1 { font-size: 2.25rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin: 0 0 16px; }
+h3 { font-size: 1.2rem; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+strong { font-weight: 600; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 4px 0 20px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip-bg); color: var(--chip-text); font-size: 0.85rem; font-weight: 500;
+}
+.chip svg { width: 14px; height: 14px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; margin: -24px 0 16px; font-size: 0.85rem; }
+.site-nav a { color: var(--muted); text-decoration: none; }
+.site-nav a:hover { color: var(--accent); }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
+.lang-switch [aria-current] { color: var(--text); font-weight: 500; }
+ul.archive { list-style: none; padding: 0; margin: 24px 0 0; }
+ul.archive li { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+ul.archive a.sheet { display: flex; gap: 16px; padding: 14px 0; color: var(--text); text-decoration: none; flex: 1 1 320px; }
+ul.archive a.sheet:hover { color: var(--accent); }
+ul.archive .date { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+ul.archive .langs { display: flex; gap: 10px; font-size: 0.8rem; padding-bottom: 12px; }
+ul.archive .langs a { color: var(--muted); text-decoration: none; }
+ul.archive .langs a:hover { color: var(--accent); }
+details.credits { margin-top: 40px; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+details.credits summary { cursor: pointer; font-weight: 500; }
+details.credits ol { padding-left: 1.4em; }
+details.credits a { color: inherit; }
+@media (max-width: 720px) {
+  main { margin: 0; padding: 32px 16px 40px; border: 0; border-radius: 0; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.25rem; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  main { margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  hr { margin: 20px 0; }
+  h2, img { break-after: avoid; }
+  details.credits, .site-nav, ul.archive .langs { display: none; }
+}
+</style>
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+</head>
+<body>
+<main>
+<nav class="site-nav"><span class="lang-switch"><a href="../" hreflang="en" lang="en">English</a> · <a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../es-419/" hreflang="es-419" lang="es-419">Español</a> · <span aria-current="page">한국어</span> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></span><a href="../../../archive.html">전체 보기</a></nav>
+<h1>🌍 톱 10 물고기의 이상한 몸 부위</h1>
+<p><span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/></svg>2026년 12월 29일</span></p>
+<hr />
+<h2>1. 🇺🇸 찬넬메기 수염은 무섭게 생겼지만 쏘지 않아요</h2>
+<p><img alt="입 주위에 긴 수염이 있는 찬넬메기" src="../images/01.jpg" />
+그 이상한 수염의 이름은 <strong>바벨</strong>이에요. 찬넬메기는 입 주위에 수염이 네 쌍, 모두 여덟 가닥 있고, 수염에는 맛봉오리가 빽빽해요. 1제곱밀리미터마다 약 25개나 있어요.</p>
+<p>수염 덕분에 메기는 거의 앞이 안 보이는 어둡고 흙탕물 같은 물속에서도 먹이를 찾아요. 말하자면 맛을 보면서 저녁밥까지 찾아가는 거예요.</p>
+<p>많은 사람이 수염이 쏜다고 생각하지만, 그렇지 않아요. 진짜로 찌르는 건 지느러미의 단단한 가시이고, 거기에 찔려도 모기에 물린 정도예요.</p>
+<p>수염을 국수 모양 혀라고 생각해 보세요.</p>
+<hr />
+<h2>2. 🗣️ 낚인 메기는 지느러미 가시를 비벼서 "끽끽" 소리를 내요</h2>
+<p><img alt="그물에 잡히고 손에 들린 찬넬메기" src="../images/02.jpg" />
+메기를 낚았을 때 나는 "게게게" 소리는 진짜예요. 양옆 지느러미 맨 앞에 있는 단단한 가시에서 나는 소리예요. 물고기가 지느러미를 움직이면 가시 밑동의 울퉁불퉁한 줄이 <strong>어깨뼈의 거친 홈을 긁으면서</strong> 딸깍딸깍 소리가 연달아 나요.</p>
+<p>과학자들은 큰입우럭(배스)이 찬넬메기의 꼬리를 물었을 때, 메기가 똑같은 가시 움직임을 보이는 것을 관찰했어요.</p>
+<p>이 가시는 큰 도움이 돼요. 한 연구에서는 가시가 있는 메기가 가시를 잘라 낸 메기보다 배스의 공격에서 살아남을 확률이 약 세 배 높았어요. 연구자들은 이 소리가 구조 요청이나 경고 신호일 수 있다고 보지만, 아직 연구 중이에요.</p>
+<p>손톱으로 빗을 긁는 것과 비슷해요.</p>
+<hr />
+<h2>3. 👀 네눈박이물고기는 물 위와 물속을 동시에 봐요</h2>
+<p><img alt="눈을 물 위로 내밀고 수면에 떠 있는 네눈박이물고기" src="../images/03.jpg" />
+네눈박이물고기는 사실 눈이 네 개가 아니에요. 두 개뿐인데, 머리 위쪽으로 높이 솟아 있어요.</p>
+<p>그런데 눈 하나하나가 <strong>두 부분으로 나뉘어 있어요</strong>. 수면에서 헤엄칠 때 각 눈의 위쪽 절반은 공기 중을 올려다보고, 아래쪽 절반은 물속을 내려다봐요. 둘 다 동시에요.</p>
+<p>최대 약 32cm까지 자라는데, 학교 자 길이쯤이에요.</p>
+<p>한마디로, 물안경과 선글라스를 하나로 합쳐 낀 셈이에요.</p>
+<hr />
+<h2>4. 🔨 귀상어의 넓은 머리는 주변을 다 보게 도와줘요</h2>
+<p><img alt="모래와 해초 위를 헤엄치는 귀상어들" src="../images/04.jpg" />
+귀상어의 납작하고 넓은 T자 모양 머리에는 이름도 있어요. "두익(세팔로포일)"이라고 해요. 눈은 그 양 끝에 멀찍이 붙어 있어요.</p>
+<p>덕분에 위아래로 <strong>360도</strong>를 볼 수 있어서, 언제나 자기 위와 아래를 다 지켜봐요. 두 눈 사이가 멀어서 거리도 더 잘 가늠해요.</p>
+<p>넓은 머리에는 전기 감각 기관이 들어갈 자리도 더 많아요. 숨어 있는 동물이 내는 약한 전기를 잡아내는 아주 작은 센서예요.</p>
+<p>다시 말해, 머리가 광각 카메라와 금속 탐지기를 합쳐 놓은 거예요.</p>
+<hr />
+<h2>5. 🪚 톱가오리는 연골과 피부로 된 톱으로 사냥해요</h2>
+<p><img alt="이빨 달린 긴 주둥이를 가진 톱가오리" src="../images/05.jpg" />
+톱가오리는 사실 가오리의 한 종류이고, "톱"은 양쪽에 이빨이 줄지어 난 긴 주둥이예요. 이 주둥이는 연골(코와 귀에 있는 말랑하게 휘는 부분)에 피부가 덮인 거예요.</p>
+<p>아기 톱가오리가 태어나기 전에는 톱이 <strong>말랑말랑하게 휘어요</strong>. 태어나기 직전에야 단단해져요.</p>
+<p>톱가오리는 약 40cm 떨어진 먹잇감의 전기를 느낄 수 있어요. 그다음 톱을 옆으로 휘둘러 물고기를 기절시켜요. 예전에는 흔했지만, 지금은 호주 북부와 미국 플로리다가 마지막 남은 근거지예요.</p>
+<p>긴 코 하나가 사냥 도구이자 센서인 거예요.</p>
+<hr />
+<h2>6. 🐸 짱뚱어는 땅 위를 걷고 피부로 숨 쉬어요</h2>
+<p><img alt="바위와 갯벌 위에 앉아 있는 짱뚱어" src="../images/06.jpg" />
+짱뚱어는 물 밖에서 시간을 많이 보내는 물고기예요. 옆 지느러미에 관절이 있어서 다리처럼 쓸 수 있어요. 그래서 기어 다니고, <strong>갯벌 위를 통통 뛰고</strong>, 낮은 나뭇가지에도 올라가요.</p>
+<p>땅 위에서는 커다란 아가미 방에 담아 둔 물로 숨을 쉬어요. 피부와 입, 목 안쪽으로도 산소를 받아들일 수 있어요.</p>
+<p>단, 피부 호흡은 몸이 젖어 있을 때만 돼요. 그래서 짱뚱어는 늘 촉촉하게 있어야 해요.</p>
+<p>자기 물병을 들고 땅 위로 올라온 물고기라고 생각해 보세요.</p>
+<hr />
+<h2>7. 🫣 넙치의 눈 하나는 머리 반대편으로 미끄러져 가요</h2>
+<p><img alt="두 눈이 몸 한쪽에 몰려 있는 넙치" src="../images/07.jpg" />
+넙치나 광어, 큰넙치 같은 가자미류는 처음엔 보통 물고기처럼 생겨서 양쪽에 눈이 하나씩 있어요.</p>
+<p>어린 물고기가 어른으로 변하는 동안, 눈 하나가 <strong>머리 위를 넘어 이동해서</strong> 두 눈이 같은 쪽에 모여요. 그다음 "안 보이는 쪽"을 바닥에 대고 바다 밑에 납작하게 누워서, 두 눈으로 위를 봐요.</p>
+<p>종류마다 고르는 쪽이 달라요. 어떤 건 두 눈이 오른쪽에, 어떤 건 왼쪽에 있어요.</p>
+<p>네 왼쪽 눈이 오른쪽 눈 옆으로 이사 가는 것과 같아요.</p>
+<hr />
+<h2>8. 🌞 개복치는 꼬리 없는 커다란 머리처럼 생겼어요</h2>
+<p><img alt="파란 바다와 수면에서 헤엄치는 개복치" src="../images/08.jpg" />
+오랜 진화를 거치면서 개복치는 꼬리를 잃었어요. 그 자리에는 <strong>"키지느러미(클라부스)"라는 울퉁불퉁한 지느러미</strong>가 있어서, 마치 반으로 잘린 물고기처럼 보여요.</p>
+<p>폴란드어로 개복치 이름은 "머리만"이라는 뜻이에요.</p>
+<p>다 자란 개복치는 보통 247~1,000kg으로, 작은 자동차만큼 무거울 수도 있어요.</p>
+<p>쉽게 말해, 자동차만큼 무거운 헤엄치는 머리예요.</p>
+<hr />
+<h2>9. 🦈 빨판상어는 머리에 빨판이 있어요</h2>
+<p><img alt="머리에 빨판이 있는 빨판상어와 바다거북에 붙은 빨판상어" src="../images/09.jpg" />
+빨판상어는 첫 번째 등지느러미가 머리 위의 타원형 <strong>빨판</strong>으로 바뀌었어요. 작은 판들이 줄지어 열렸다 닫혔다 하면서 빨아들이는 힘을 만들어요.</p>
+<p>덕분에 상어, 고래, 거북, 가오리 같은 큰 동물에게 착 달라붙어 평생 대부분을 함께 다녀요. 그래서 영어로는 "상어 빨판이"라고도 불러요.</p>
+<p>빨판상어는 가끔 작은 배에 붙기도 하고, 잠수부에게 달라붙은 적도 있어요.</p>
+<p>빨판으로 히치하이크하는 물고기예요.</p>
+<hr />
+<h2>10. ⭐ 통구멍은 눈이 머리 꼭대기에 있어요</h2>
+<p><img alt="눈과 입만 내놓고 모래에 묻혀 있는 통구멍" src="../images/10.jpg" />
+통구멍(별바라기)은 <strong>머리 꼭대기에 있는 눈</strong> 때문에 영어로 "별을 보는 물고기"라고 불려요. 입도 위를 향해 있어요.</p>
+<p>모래 속에 몸을 묻고 눈만 내놓고 있다가, 머리 위로 헤엄쳐 지나가는 물고기나 작은 동물을 펄쩍 뛰어올라 잡아요. 어떤 종류는 입 바닥에서 자라난 지렁이 모양 미끼를 꼼지락거리기도 해요.</p>
+<p>그리고 조심하세요. 통구멍에게는 독가시가 두 개 있고, 어떤 종류는 전기 충격까지 줄 수 있어요.</p>
+<p>다시 말해, 하늘을 올려다보는 모래 함정이에요.</p>
+<hr />
+<h3>재미있는 사실</h3>
+<p>찬넬메기는 북미에서 가장 흔한 메기이고, 미국 네 개 주의 공식 주(州) 물고기예요. 캔자스, 미주리, 네브래스카, 테네시예요. 국수 수염을 단 물고기치고는 꽤 유명하죠. 미국 주들은 이 밖에도 깜짝 놀랄 만한 공식 동물, 음식, 심지어 돌까지 정해 두었어요. 그것만으로 새로운 목록을 하나 만들 수 있을 거예요.</p>
+<details class="credits"><summary>사진 출처 (Wikimedia Commons)</summary><ol><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Channel_catfish_held_by_USFWS.jpg">Channel catfish held by USFWS.jpg</a> by USFWS, Public domain</li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Channel_Catfish_(Ictalurus_punctatus)_Gavins_Point.jpg">Channel Catfish (Ictalurus punctatus) Gavins Point.jpg</a> by USFWS Mountain Prairie, Public domain</li><li>#1: <a href="https://commons.wikimedia.org/wiki/File:Channel_Catfish.jpg">Channel Catfish.jpg</a> by Ryan Somma, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Channel_Catfish_in_a_Fishing_Net.jpg">Channel Catfish in a Fishing Net.jpg</a> by USFWS Mountain-Prairie, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Catfish_ictalurus_punctatus_catched.jpg">Catfish ictalurus punctatus catched.jpg</a> by U.S. Fish and Wildlife Service, Public domain</li><li>#2: <a href="https://commons.wikimedia.org/wiki/File:Channel_catfish_odfw_(50090880182).jpg">Channel catfish odfw (50090880182).jpg</a> by Oregon Department of Fish &amp;amp; Wildlife, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Anableps_anableps_01.jpg">Anableps anableps 01.jpg</a> by H. Zell, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Anableps_anableps_D%C3%A9grad_des_Cannes_French_Guiana_2013.jpg">Anableps anableps Dégrad des Cannes French Guiana 2013.jpg</a> by Cayambe, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li><li>#3: <a href="https://commons.wikimedia.org/wiki/File:Anableps_anableps_Submerged.png">Anableps anableps Submerged.png</a> by Bloodshot20, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#4: <a href="https://www.inaturalist.org/photos/637896484">Sphyrna mokarran · </a> by (c) Dan Schofield, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://www.inaturalist.org/photos/660420100">Sphyrna mokarran · Bahamas</a> by (c) Devin Kellar, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#4: <a href="https://www.inaturalist.org/photos/353767237">Sphyrna mokarran · </a> by (c) Robin White, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pristis_pectinata_juvenile.jpg">Pristis pectinata juvenile.jpg</a> by NOAA, Public domain</li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pristis_pectinata_SI4.jpg">Pristis pectinata SI4.jpg</a> by Sandra Raredon/Smithsonian Institution, Public domain</li><li>#5: <a href="https://commons.wikimedia.org/wiki/File:Pristis_pristis_-_Georgia_Aquarium_Jan_2006.jpg">Pristis pristis - Georgia Aquarium Jan 2006.jpg</a> by Diliff, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:GambianMudskippers.jpg">GambianMudskippers.jpg</a> by Bjørn Christian Tørrissen, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Schlammspringer_Periophthalmus_sp.jpg">Schlammspringer Periophthalmus sp.jpg</a> by Holger Krisp, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li><li>#6: <a href="https://commons.wikimedia.org/wiki/File:Periophthalmus_in_Gaomei_Wetland_1.jpg">Periophthalmus in Gaomei Wetland 1.jpg</a> by Rick888chen, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li>#7: <a href="https://www.inaturalist.org/photos/777565957">Paralichthys albigutta · St Pete Beach, FL, USA</a> by (c) Quinn, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#7: <a href="https://www.inaturalist.org/photos/479919875">Paralichthys albigutta · Crescent Beach, FL 32080, USA</a> by (c) Sawyer Hess, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#7: <a href="https://www.inaturalist.org/photos/255551866">Paralichthys dentatus · Wattsville, VA, USA</a> by no rights reserved, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Mola_mola.jpg">Mola mola.jpg</a> by U.S. National Oceanic and Atmospheric Administration, Public domain</li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Sunfish_In_Blue_Water.jpg">Sunfish In Blue Water.jpg</a> by Photoabc, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li>#8: <a href="https://commons.wikimedia.org/wiki/File:Ocean_Sunfish_-_Flickr_-_GregTheBusker.jpg">Ocean Sunfish - Flickr - GregTheBusker.jpg</a> by Greg Schechter from San Francisco, USA, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Echeneis_naucrates.jpg">Echeneis naucrates.jpg</a> by Richard ling, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li>#9: <a href="https://commons.wikimedia.org/wiki/File:Echeneis_naucrates_40792644.jpg">Echeneis naucrates 40792644.jpg</a> by desertnaturalist, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li><li>#9: <a href="https://www.inaturalist.org/photos/236925950">Echeneis naucrates · Cayman Islands</a> by (c) Dan Schofield, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#10: <a href="https://www.inaturalist.org/photos/456484139">Uranoscopus scaber · Puerto del Carmen, Las Palmas, Spain</a> by (c) Donald Davesne, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#10: <a href="https://www.inaturalist.org/photos/149502866">Uranoscopus scaber · Corse-du-Sud, Corse, FR</a> by (c) Julien Renoult, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li><li>#10: <a href="https://www.inaturalist.org/photos/306392573">Uranoscopus scaber · 66650 Banyuls-sur-Mer, Frankreich</a> by (c) F. Bemmerlein-Lux, some rights reserved (CC BY), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a></li></ol></details>
+</main>
+</body>
+</html>
