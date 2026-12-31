@@ -96,3 +96,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-27 · Most Calorie-Packed Sweets and Treats · 2026-12-27-01-top-10-most-calorie-packed-sweets-and-treats
 - 2026-12-28 · Nintendo Store Merch Through History · 2026-12-28-01-top-10-nintendo-store-merch-through-history
 - 2026-12-29 · Weird Fish Body Parts · 2026-12-29-01-top-10-weird-fish-body-parts
+- 2026-12-30 · Fortune Cookie History and Funny Fortunes · 2026-12-30-01-top-10-fortune-cookie-history-and-funny-fortunes
