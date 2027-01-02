@@ -99,3 +99,4 @@ One line per sheet: date · theme · base (older lines may end with a doc link).
 - 2026-12-30 · Fortune Cookie History and Funny Fortunes · 2026-12-30-01-top-10-fortune-cookie-history-and-funny-fortunes
 - 2026-12-31 · Year-End Facts and Why We Say Happy New Year · 2026-12-31-01-top-10-year-end-facts-and-why-we-say-happy-new-year
 - 2027-01-01 · Most Hilarious New Year's Resolutions · 2027-01-01-01-top-10-most-hilarious-new-year-s-resolutions
+- 2027-01-02 · Chess Tricks for Kids to Beat Adults · 2027-01-02-01-top-10-chess-tricks-for-kids-to-beat-adults
